@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sard Uniapp"
+  short_description: "Sard Uniapp UI component reference"
+  default_prompt: "Use $sard-uniapp to build or debug a uni-app Vue 3 interface with Sard Uniapp components."
