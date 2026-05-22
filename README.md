@@ -21,6 +21,7 @@
 | 技能 | 分类 | 目录 | 说明 |
 | --- | --- | --- | --- |
 | sard-uniapp | 前端 | [01-前端/sard-uniapp](./01-前端/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
+| wechat-miniprogram-design | 前端 | [01-前端/wechat-miniprogram-design](./01-前端/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
 
 ## 使用说明
 
