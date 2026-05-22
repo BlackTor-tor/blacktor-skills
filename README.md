@@ -1,56 +1,24 @@
 # blacktor-skills
 
-Public skills repository for BlackTor.
+本仓库用于整理和沉淀各类技能、方案、规范、脚本与资料。内容按领域分类存放，根目录 README 作为总索引。
 
-## Repository layout
+## 总索引
 
-This repository stores skills under a fixed path convention:
+| 分类 | 目录 | 内容范围 |
+| --- | --- | --- |
+| 前端 | [前端](./前端/) | 前端开发、页面交互、组件、样式、构建与性能优化相关内容 |
+| 后端 | [后端](./后端/) | 后端服务、接口、业务逻辑、框架实践与服务端开发相关内容 |
+| 数据库 | [数据库](./数据库/) | 数据库设计、SQL、迁移、备份、性能优化与数据治理相关内容 |
+| 运维 | [运维](./运维/) | 部署、服务器、容器、CI/CD、监控、日志与环境维护相关内容 |
+| 测试 | [测试](./测试/) | 单元测试、集成测试、端到端测试、测试策略与质量保障相关内容 |
+| 产品 | [产品](./产品/) | 产品需求、原型、流程、规划、用户体验与功能设计相关内容 |
+| 运营 | [运营](./运营/) | 内容运营、活动运营、增长、数据分析与用户运营相关内容 |
+| 通用 | [通用](./通用/) | 跨领域通用规范、模板、方法论、工具与常用资料 |
+| 其它 | [其它](./其它/) | 暂未归类或临时沉淀的内容 |
 
-- `.agent/skills/<category>/<skill-name>/`
+## 使用说明
 
-Examples:
-
-- `.agent/skills/backup/openclaw-git-backup/`
-- `.agent/skills/coding/code/codeview.md`
-
-A skill may be either:
-
-- a folder containing `SKILL.md`, scripts, references, and related files
-- a standalone file when the skill is intentionally lightweight
-
-## Current categories
-
-- `backup`
-
-See `.agent/skills/README.md` for the skills index.
-
-## Adding a new skill
-
-When uploading a new skill to this repository, follow these rules:
-
-1. Put it under `.agent/skills/<category>/`
-2. Prefer one dedicated folder per skill
-3. Use lowercase kebab-case for folder names
-4. Keep scripts under `scripts/`
-5. Keep references or notes under `references/`
-6. Put the main spec in `SKILL.md` when it is a full skill
-7. Use a single markdown file only for very lightweight skills
-8. Update `.agent/skills/README.md`
-9. Update the category README such as `.agent/skills/backup/README.md`
-
-## Naming rules
-
-- category: short, generic, lowercase
-- skill name: lowercase kebab-case
-- avoid spaces
-- avoid machine-specific names unless they are intentionally product-specific
-
-## Repository helpers
-
-To keep future uploads consistent, also see:
-
-- `.agent/skills/CHECKLIST.md`
-- `.agent/skills/CATEGORIES.md`
-- `.agent/skills/_templates/README.md`
-- `.agent/skills/METADATA.md`
-- `.agent/skills/REVIEW.md`
+1. 新增内容时优先放入对应分类目录。
+2. 如果内容跨多个领域，优先放入主要使用场景对应的目录。
+3. 暂时无法判断分类的内容可先放入 `其它`，后续再整理迁移。
+4. 重要文档建议在对应目录内建立 README 或索引文件，方便继续扩展。
