@@ -23,6 +23,29 @@
 | sard-uniapp | 前端 | [01-前端/sard-uniapp](./01-前端/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
 | wechat-miniprogram-design | 前端 | [01-前端/wechat-miniprogram-design](./01-前端/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
 
+## 安装说明
+
+当前仓库中的 skills 按 Codex skills 目录结构维护，主要兼容 Codex 使用。其它 IDE、Agent 工具或插件系统如需使用，请自行处理目录结构、元数据读取、触发规则和资源加载等兼容性问题。
+
+安装到 Codex 时，请复制具体 skill 目录到本机 Codex skills 目录，不要复制上层分类目录。
+
+Windows 示例：
+
+```powershell
+git clone https://github.com/BlackTor-tor/blacktor-skills.git
+Copy-Item ".\blacktor-skills\01-前端\sard-uniapp" "$env:USERPROFILE\.codex\skills\sard-uniapp" -Recurse -Force
+Copy-Item ".\blacktor-skills\01-前端\wechat-miniprogram-design" "$env:USERPROFILE\.codex\skills\wechat-miniprogram-design" -Recurse -Force
+```
+
+安装后目录结构应类似：
+
+```text
+%USERPROFILE%\.codex\skills\sard-uniapp\SKILL.md
+%USERPROFILE%\.codex\skills\wechat-miniprogram-design\SKILL.md
+```
+
+安装完成后，重启 Codex 或开启新会话，让 skills 元数据重新加载。
+
 ## 使用说明
 
 1. 新增内容时优先放入对应分类目录。
