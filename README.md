@@ -46,6 +46,13 @@ Copy-Item ".\blacktor-skills\01-前端\codex\wechat-miniprogram-design" "$env:US
 
 安装完成后，重启 Codex 或开启新会话，让 skills 元数据重新加载。
 
+## 使用说明
+
+1. 新增内容时优先放入对应分类目录。
+2. 如果内容跨多个领域，优先放入主要使用场景对应的目录。
+3. 暂时无法判断分类的内容可先放入 `其它`，后续再整理迁移。
+4. 重要文档建议在对应目录内建立 README 或索引文件，方便继续扩展。
+
 ## Star History
 
 <p align="center">
@@ -57,10 +64,3 @@ Copy-Item ".\blacktor-skills\01-前端\codex\wechat-miniprogram-design" "$env:US
   </picture>
  </a>
 </p>
-
-## 使用说明
-
-1. 新增内容时优先放入对应分类目录。
-2. 如果内容跨多个领域，优先放入主要使用场景对应的目录。
-3. 暂时无法判断分类的内容可先放入 `其它`，后续再整理迁移。
-4. 重要文档建议在对应目录内建立 README 或索引文件，方便继续扩展。
