@@ -12,7 +12,7 @@ Use this skill for Sard Uniapp UI work in `uni-app + Vue 3` projects. It bundles
 1. Identify whether the request is about setup, a component, theming, or a utility.
 2. Search the bundled docs before answering or editing code:
    ```bash
-   node C:\Users\Administrator\.codex\skills\sard-uniapp\scripts\find-docs.mjs <query> [--section guide|components|utilities] [--limit 10] [--show]
+   node scripts/find-docs.mjs <query> [--section guide|components|utilities] [--limit 10] [--show]
    ```
 3. Read only the relevant reference pages from `references/docs/`.
 4. Apply the docs to the user's project, matching existing `uni-app`, Vue, TypeScript, Sass, and `easycom` conventions.
@@ -83,8 +83,4 @@ node scripts/build-index.mjs
 node scripts/validate-skill.mjs
 ```
 
-Then run the system validator:
-
-```bash
-python C:\Users\Administrator\.codex\skills\.system\skill-creator\scripts\quick_validate.py C:\Users\Administrator\.codex\skills\sard-uniapp
-```
+When working inside a Codex skills environment, you can also run the system skill validator against this skill directory.
