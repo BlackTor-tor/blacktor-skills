@@ -20,7 +20,7 @@
 
 | 技能 | 分类 | 目录 | 说明 |
 | --- | --- | --- | --- |
-| sard-uniapp | 前端 | [01-前端/sard-uniapp](./01-前端/sard-uniapp/) | Sard Uniapp 在 uni-app + Vue 3 项目中的组件、主题、工具、配置与文档检索技能 |
+| sard-uniapp | 前端 | [01-前端/sard-uniapp](./01-前端/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
 
 ## 使用说明
 
