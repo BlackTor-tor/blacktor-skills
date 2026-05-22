@@ -46,6 +46,18 @@ Copy-Item ".\blacktor-skills\01-前端\codex\wechat-miniprogram-design" "$env:US
 
 安装完成后，重启 Codex 或开启新会话，让 skills 元数据重新加载。
 
+## Star History
+
+<p align="center">
+ <a href="https://www.star-history.com/BlackTor-tor/blacktor-skills">
+  <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=BlackTor-tor/blacktor-skills&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=BlackTor-tor/blacktor-skills&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/image?repos=BlackTor-tor/blacktor-skills&type=Date" />
+  </picture>
+ </a>
+</p>
+
 ## 使用说明
 
 1. 新增内容时优先放入对应分类目录。
