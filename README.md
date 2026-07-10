@@ -2,6 +2,9 @@
 
 本仓库用于整理和沉淀各类技能、方案、规范、脚本与资料。内容按领域分类存放，根目录 README 作为总索引。
 
+- `原创`：源码已收录在本仓库，并由本仓库维护。
+- `收藏`：收录第三方项目、Skill 或资料的说明与链接，不复制其源码。
+
 ## 总索引
 
 | 分类 | 目录 | 内容范围 |
@@ -16,16 +19,32 @@
 | 通用 | [08-通用](./08-通用/) | 跨领域通用规范、模板、方法论、工具与常用资料 |
 | 其它 | [09-其它](./09-其它/) | 暂未归类或临时沉淀的内容 |
 
-## 技能索引
+## 原创技能索引
 
-| 技能 | 分类 | IDE/工具 | 目录 | 说明 |
-| --- | --- | --- | --- | --- |
-| sard-uniapp | 前端 | Codex | [01-前端/codex/sard-uniapp](./01-前端/codex/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
-| wechat-miniprogram-design | 前端 | Codex | [01-前端/codex/wechat-miniprogram-design](./01-前端/codex/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
+| 技能 | 分类 | IDE/工具 | 标记 | 目录 | 说明 |
+| --- | --- | --- | --- | --- | --- |
+| sard-uniapp | 前端 | Codex | 原创 | [01-前端/codex/sard-uniapp](./01-前端/codex/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
+| wechat-miniprogram-design | 前端 | Codex | 原创 | [01-前端/codex/wechat-miniprogram-design](./01-前端/codex/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
+
+## 收藏导航
+
+第三方资源按主要使用场景归类。一个项目可能同时适用于多个平台或领域，此处只保留一个主要入口。
+
+| 分类 | 收藏内容 |
+| --- | --- |
+| [前端](./01-前端/README.md) | UI/UX、设计系统、前端工程、组件库、图标、动效与视频界面 |
+| [后端](./02-后端/README.md) | 工程方法、调试、TDD、架构、规范驱动开发与开发工作流 |
+| [数据库](./03-数据库/README.md) | 数据库相关 Skills，等待继续补充 |
+| [运维](./04-运维/README.md) | Git 高级工作流、提交规范与工程维护 |
+| [测试](./05-测试/README.md) | Web 自动化测试、Playwright 与质量验证 |
+| [产品](./06-产品/README.md) | PRD、功能拆解、产品规划与实施计划 |
+| [运营](./07-运营/README.md) | 营销、内容、自媒体、视频、PPT 与办公交付 |
+| [通用](./08-通用/README.md) | Skill 发现、浏览器、搜索、记忆、任务管理与通用工程能力 |
+| [其它](./09-其它/README.md) | Agent Skills 标准、官方文档与社区资源索引 |
 
 ## 安装说明
 
-当前仓库按「分类 / IDE 或工具 / skill」组织，例如 `01-前端/codex/sard-uniapp`。目前已上传的 skills 主要兼容 Codex 使用。其它 IDE、Agent 工具或插件系统如需使用，请自行处理目录结构、元数据读取、触发规则和资源加载等兼容性问题。
+当前仓库按「分类 / IDE 或工具 / skill」组织，例如 `01-前端/codex/sard-uniapp`。目前仓库内的原创 skills 主要兼容 Codex 使用。其它 IDE、Agent 工具或插件系统如需使用，请自行处理目录结构、元数据读取、触发规则和资源加载等兼容性问题。
 
 安装到 Codex 时，请复制具体 skill 目录到本机 Codex skills 目录，不要复制上层分类目录。
 
@@ -52,6 +71,7 @@ Copy-Item ".\blacktor-skills\01-前端\codex\wechat-miniprogram-design" "$env:US
 2. 如果内容跨多个领域，优先放入主要使用场景对应的目录。
 3. 暂时无法判断分类的内容可先放入 `其它`，后续再整理迁移。
 4. 重要文档建议在对应目录内建立 README 或索引文件，方便继续扩展。
+5. 标记为 `收藏` 的第三方资源仅提供索引，安装或使用前请自行检查许可证、脚本、依赖、网络访问、凭据读取和平台兼容性。
 
 ## Star History
 
