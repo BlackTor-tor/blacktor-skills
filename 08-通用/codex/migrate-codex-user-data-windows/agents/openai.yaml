@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migrate Codex User Data (Windows)"
+  short_description: "Safely move Codex user data to another NTFS drive"
+  default_prompt: "Use $migrate-codex-user-data-windows to relocate Codex durable user data on Windows with validation and rollback."

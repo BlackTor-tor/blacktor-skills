@@ -13,6 +13,7 @@
 | Claude-to-IM-skill | 消息渠道集成 | 将 Claude/Codex 等 Agent 与飞书、Telegram 等渠道连接。 | 收藏 | [GitHub](https://github.com/op7418/Claude-to-IM-skill) |
 | web-access | 浏览器 Skill | 为 Agent 提供浏览器访问能力，安装前需要按本机架构适配。 | 收藏 | [GitHub](https://github.com/eze-is/web-access) |
 | AnySearch | 搜索 Skill | 为 Agent 增加统一搜索能力。 | 收藏 | [安装说明](https://anysearch.com/install/skill-install.md) |
+| migrate-codex-user-data-windows | Codex / Windows | 安全迁移 Codex 持久用户数据到本地 NTFS 卷，保留验证与回滚路径。 | 原创 | [Skill](./codex/migrate-codex-user-data-windows/) |
 
 `find-skills` 安装示例：
 

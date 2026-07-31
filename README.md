@@ -25,6 +25,7 @@
 | --- | --- | --- | --- | --- | --- |
 | sard-uniapp | 前端 | Codex | 原创 | [01-前端/codex/sard-uniapp](./01-前端/codex/sard-uniapp/) | 适用于 uni-app + Vue 3 的 H5、微信小程序、支付宝小程序、App Vue 等前端项目开发，覆盖 Sard Uniapp 组件、主题、工具、配置与文档检索 |
 | wechat-miniprogram-design | 前端 | Codex | 原创 | [01-前端/codex/wechat-miniprogram-design](./01-前端/codex/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
+| migrate-codex-user-data-windows | 通用 | Codex | 原创 | [08-通用/codex/migrate-codex-user-data-windows](./08-通用/codex/migrate-codex-user-data-windows/) | 适用于 Windows 上将 Codex 持久用户数据安全迁移到本地 NTFS 卷，覆盖进程锁、SQLite WAL、目录联接、验证与回滚 |
 
 ## 收藏导航
 
