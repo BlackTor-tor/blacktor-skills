@@ -2,6 +2,12 @@
 
 本目录收录后端工程、调试、测试驱动开发、架构分析、规范驱动开发和 Agent 开发工作流。
 
+## 原创
+
+| 名称 | IDE/工具 | 标记 | 目录 |
+| --- | --- | --- | --- |
+| jvm-tuning | Codex / Claude Code | 原创 | [codex/jvm-tuning](./codex/jvm-tuning/) |
+
 ## 收藏项目
 
 | 名称 | 类型/平台 | 说明 | 标记 | 链接 |

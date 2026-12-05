@@ -1,0 +1,4 @@
+interface:
+  display_name: "JVM 调优与排障"
+  short_description: "按证据排查 OOM、Full GC、CPU 飙高并给出可启动的 JVM 参数"
+  default_prompt: "使用 $jvm-tuning 分析这段 GC 日志和 jstat 输出，找出频繁 Full GC 的原因并给出 JDK 17 可用的参数。"

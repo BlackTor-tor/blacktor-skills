@@ -27,6 +27,7 @@
 | wechat-miniprogram-design | 前端 | Codex | 原创 | [01-前端/codex/wechat-miniprogram-design](./01-前端/codex/wechat-miniprogram-design/) | 适用于微信小程序前端页面设计、组件规范、rpx 尺寸、胶囊/安全区适配、隐私授权、审核合规和上线前 UI 自查 |
 | migrate-codex-user-data-windows | 通用 | Codex | 原创 | [08-通用/codex/migrate-codex-user-data-windows](./08-通用/codex/migrate-codex-user-data-windows/) | 适用于 Windows 上将 Codex 持久用户数据安全迁移到本地 NTFS 卷，覆盖进程锁、SQLite WAL、目录联接、验证与回滚 |
 | create-agent-skill | 通用 | Codex / Claude Code | 原创 | [08-通用/codex/create-agent-skill](./08-通用/codex/create-agent-skill/) | 适用于按 Agent Skills 开放规范创建、改进和校验 Skills，覆盖素材提炼、description 触发优化、渐进式披露、脚本设计、平台字段差异与评估迭代 |
+| jvm-tuning | 后端 | Codex / Claude Code | 原创 | [02-后端/codex/jvm-tuning](./02-后端/codex/jvm-tuning/) | 适用于 HotSpot JVM 调优与排障，覆盖 OOM、频繁 Full GC、CPU 飙高、容器内存、类加载与 JIT；参数按 JDK 8/17 实测校验，附《深入理解Java虚拟机》与莫枢分享原图索引 |
 
 ## 收藏导航
 

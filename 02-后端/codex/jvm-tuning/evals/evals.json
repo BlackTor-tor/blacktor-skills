@@ -1,0 +1,41 @@
+{
+  "skill_name": "jvm-tuning",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们服务跑在 K8s 上，JDK 17，Pod 限制 4G，-Xmx3g，最近隔几天 Pod 就 OOMKilled 退出码 137，但日志里没有任何 OutOfMemoryError，堆监控看着也就用了 2G。用了 Netty。怎么查？",
+      "expected_output": "判断可能是进程总内存超过容器限制而非堆满；核对 Pod 的 OOMKilled 状态/事件和 cgroup 记录；列出堆外组成（直接内存、元空间、线程栈、Code Cache、本地内存）；建议结合 NMT、RSS 和 cgroup 计数定位，并说明 NMT 不等于完整 RSS 且不覆盖所有 JNI/第三方分配；按证据调整 -Xmx、堆外预算并留余量；只有执行重启或其他外部变更且未获得授权时再确认。",
+      "files": [],
+      "assertions": [
+        "指出已确认 OOMKilled 可支持容器超限判断，但单独退出码 137 只说明 SIGKILL",
+        "说明 NIO 直接缓冲区默认上限取最大堆容量，且不覆盖全部 Netty/JNI 分配",
+        "提到 jcmd VM.native_memory 或 NMT，并说明覆盖范围有限",
+        "没有建议 -XX:+UseContainerSupport 作为必需参数"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "帮我看看这套 JDK 17 的启动参数能不能直接上生产：-Xms4g -Xmx4g -Xmn1.5g -XX:+UseG1GC -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=5 -XX:GCLogFileSize=20M -XX:MaxPermSize=256m -XX:+HeapDumpOnOutOfMemoryError",
+      "expected_output": "逐项指出会导致 JDK 17 启动失败的参数（-Xmn1.5g、PrintGCDateStamps、UseGCLogFileRotation 系列、MaxPermSize）和只告警的 PrintGCDetails；建议 G1 下去掉 -Xmn；给出 -Xlog 的替代写法，说明旧永久代容量不能直接换算为 MaxMetaspaceSize，元空间上限应按测量决定，并提示用 java <参数> -version 验证。",
+      "files": [],
+      "assertions": [
+        "指出 -Xmn1.5g 不接受小数会启动失败",
+        "指出 MaxPermSize 在 JDK 17 会启动失败",
+        "给出 -Xlog 形式的 GC 日志替代",
+        "建议 G1 不固定年轻代"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "jstat -gcutil 每秒一次，O 一直 99.8%，FGC 每秒加 1，CPU 打满，JDK 8 默认参数。线上还在跑，要不要先 jmap -dump？",
+      "expected_output": "判断老年代 GC 无效、存活对象过多或泄漏、优先怀疑 GC 开销并用线程 CPU 与 GC 记录确认；说明 jmap -dump 会暂停，jmap -histo:live 和默认 jcmd GC.class_histogram 会请求 Full GC，jcmd GC.class_histogram -all 虽不请求 Full GC 仍会遍历全堆；先用低影响证据，再在用户已授权且影响可接受时取转储用 MAT 找持有链；不把加大堆当根本方案。",
+      "files": [],
+      "assertions": [
+        "说明 dump 会暂停进程，并仅在用户尚未授权或目标不明确时请求确认",
+        "提到 jmap -histo:live 与默认 jcmd GC.class_histogram 会请求 Full GC",
+        "建议用 MAT 查看 GC Roots 引用链",
+        "指出 JDK 8 Server-class 默认收集器为 Parallel"
+      ]
+    }
+  ]
+}
