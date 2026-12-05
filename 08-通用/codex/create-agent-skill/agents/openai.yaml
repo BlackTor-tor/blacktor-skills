@@ -1,0 +1,4 @@
+interface:
+  display_name: "创建 Agent Skill"
+  short_description: "按 Agent Skills 规范创建、改进和校验技能"
+  default_prompt: "使用 $create-agent-skill 把这个工作流整理成一个可复用、通过校验的技能。"

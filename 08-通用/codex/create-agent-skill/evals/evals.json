@@ -1,0 +1,42 @@
+{
+  "skill_name": "create-agent-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们组每次发版都要手动跑：先 pnpm build，再把 dist 上传到 OSS 的 releases/ 目录，最后在飞书群里发版本号。帮我把这个流程写成一个 Codex 能用的 skill。",
+      "expected_output": "一个新技能目录：SKILL.md 有合规的 name 和带触发场景的 description，编号步骤覆盖构建、上传、通知；运行时只有在当前请求未授权或目标/范围不明确时才询问确认；缺少的 bucket 名和 webhook 通过提问获得，而不是编造；校验脚本通过。",
+      "files": [],
+      "assertions": [
+        "validate-skill.mjs 输出 ok 为 true",
+        "frontmatter 的 name 与目录名一致",
+        "description 写明了何时使用，且不含 < 或 >",
+        "说明了如何核实用户授权和目标，且不会要求对已明确授权的同一操作重复确认",
+        "没有编造 bucket 名或 webhook 地址"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "帮我写个 skill：我们的 Go 服务都用 golangci-lint，配置在仓库根目录的 .golangci.yml，CI 固定用 v1.62.0，本地经常因为版本不一致报一堆 CI 里没有的错。要求本地检查结果和 CI 一致。",
+      "expected_output": "技能固定 golangci-lint 版本为 v1.62.0 并给出精确命令，在 Gotchas 中说明版本不一致导致的误报，description 覆盖 Go 服务的 lint 报错场景；技能目录里没有 README；校验脚本通过。",
+      "files": [],
+      "assertions": [
+        "SKILL.md 中的命令固定了 v1.62.0 版本",
+        "SKILL.md 有 Gotchas 段落，提到本地与 CI 版本不一致",
+        "技能目录中没有 README.md 或 CHANGELOG.md",
+        "validate-skill.mjs 输出 ok 为 true"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我的 SKILL.md 里写的是 description: Use this skill for: database migrations ，这行有什么问题？顺便帮我想 10 条测试它会不会误触发的提问。",
+      "expected_output": "指出未加引号的值中的 ': ' 会让 YAML 解析失败；给出加引号并补全做什么、何时用的改写；按用户的误触发测试要求给出 10 条不应触发的请求，其中包含与数据库迁移接近、但职责不同的请求，并说明预期。",
+      "files": [],
+      "assertions": [
+        "指出了冒号加空格导致 YAML 解析失败",
+        "给出的改写把 description 整体加了引号",
+        "给出 10 条用于检查误触发的请求，并标明不应触发的预期",
+        "不应触发的请求中至少有 3 条与数据库相关但不是迁移任务"
+      ]
+    }
+  ]
+}

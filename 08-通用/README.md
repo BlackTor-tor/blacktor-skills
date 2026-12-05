@@ -14,6 +14,7 @@
 | web-access | 浏览器 Skill | 为 Agent 提供浏览器访问能力，安装前需要按本机架构适配。 | 收藏 | [GitHub](https://github.com/eze-is/web-access) |
 | AnySearch | 搜索 Skill | 为 Agent 增加统一搜索能力。 | 收藏 | [安装说明](https://anysearch.com/install/skill-install.md) |
 | migrate-codex-user-data-windows | Codex / Windows | 安全迁移 Codex 持久用户数据到本地 NTFS 卷，保留验证与回滚路径。 | 原创 | [Skill](./codex/migrate-codex-user-data-windows/) |
+| create-agent-skill | Agent Skills / Codex / Claude Code | 按 Agent Skills 开放规范和 Claude、Codex 官方最佳实践创建、改进和校验 Skills，附标准 YAML 校验脚本与评估流程。 | 原创 | [Skill](./codex/create-agent-skill/) |
 
 `find-skills` 安装示例：
 
