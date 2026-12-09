@@ -10,6 +10,7 @@
 | agent-skills | 工程 Skills | 用 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/code-simplify`、`/ship` 覆盖开发生命周期。 | 收藏 | [GitHub](https://github.com/addyosmani/agent-skills) |
 | MinMax Skills | 多端开发 Skills | 提供前端、全栈、Android、iOS 和着色器的结构化工程指导。 | 收藏 | [GitHub](https://github.com/MiniMax-AI/skills) |
 | codex-skills | Codex Skills | 面向 Codex 的通用 Skills 集合。 | 收藏 | [GitHub](https://github.com/am-will/codex-skills) |
+| microwind/ai-skills | 编程知识与工具 Skills | 完整收录 201 个技能，覆盖 19 个分类。附全部技能索引、来源快照与安装脚本。 | 第三方收录 | [本仓库收录](./third-party/microwind-ai-skills/) · [GitHub](https://github.com/microwind/ai-skills) |
 | Claude-to-IM-skill | 消息渠道集成 | 将 Claude/Codex 等 Agent 与飞书、Telegram 等渠道连接。 | 收藏 | [GitHub](https://github.com/op7418/Claude-to-IM-skill) |
 | web-access | 浏览器 Skill | 为 Agent 提供浏览器访问能力，安装前需要按本机架构适配。 | 收藏 | [GitHub](https://github.com/eze-is/web-access) |
 | AnySearch | 搜索 Skill | 为 Agent 增加统一搜索能力。 | 收藏 | [安装说明](https://anysearch.com/install/skill-install.md) |

@@ -1,0 +1,1922 @@
+{
+  "repository": "https://github.com/microwind/ai-skills",
+  "commit": "9713b5c33f308fdaa3a2ac468d200a3e87265111",
+  "skill_count": 201,
+  "category_count": 19,
+  "file_count": 668,
+  "upstream_python_syntax_errors": [
+    {
+      "path": "code-quality/code-review/scripts/check_security.py",
+      "line": 14,
+      "error": "closing parenthesis ']' does not match opening parenthesis '('"
+    },
+    {
+      "path": "design-patterns/chain-of-responsibility-pattern/scripts/analyze_chain_of_responsibility.py",
+      "line": 107,
+      "error": "unterminated triple-quoted string literal (detected at line 118)"
+    },
+    {
+      "path": "design-patterns/interpreter-pattern/scripts/analyze_interpreter.py",
+      "line": 115,
+      "error": "unterminated triple-quoted string literal (detected at line 126)"
+    },
+    {
+      "path": "design-patterns/mediator-pattern/scripts/analyze_mediator.py",
+      "line": 107,
+      "error": "unterminated triple-quoted string literal (detected at line 118)"
+    },
+    {
+      "path": "design-patterns/strategy-pattern/scripts/analyze_strategy.py",
+      "line": 103,
+      "error": "unterminated triple-quoted string literal (detected at line 114)"
+    },
+    {
+      "path": "design-patterns/template-method-pattern/scripts/analyze_template_method.py",
+      "line": 103,
+      "error": "unterminated triple-quoted string literal (detected at line 114)"
+    },
+    {
+      "path": "tools/security-scanner/scripts/scan_security.py",
+      "line": 19,
+      "error": "unexpected character after line continuation character"
+    }
+  ],
+  "skills": [
+    {
+      "path": "backend/api-validator",
+      "installed_name": "microwind-api-validator",
+      "title": "API验证器",
+      "description": "当验证API实现、检查REST约定、分析API设计或调试API问题时使用。验证API结构、设计和最佳实践。"
+    },
+    {
+      "path": "backend/async-tasks",
+      "installed_name": "microwind-async-tasks",
+      "title": "异步任务与消息队列",
+      "description": "当设计异步任务系统时，分析消息队列策略，优化任务处理性能，解决异步通信问题。验证任务架构，设计消息模式，和最佳实践。"
+    },
+    {
+      "path": "backend/caching-strategies",
+      "installed_name": "microwind-caching-strategies",
+      "title": "缓存策略与实现",
+      "description": "当设计和实现缓存系统时，分析缓存策略，优化缓存性能，解决缓存相关问题。验证缓存架构，设计缓存模式，和最佳实践。"
+    },
+    {
+      "path": "backend/data-validation",
+      "installed_name": "microwind-data-validation",
+      "title": "数据验证与序列化",
+      "description": "当处理数据验证和序列化时，分析验证策略，优化数据完整性，解决数据格式问题。验证数据架构，设计验证规则，和最佳实践。"
+    },
+    {
+      "path": "backend/database-query-analyzer",
+      "installed_name": "microwind-database-query-analyzer",
+      "title": "数据库查询分析器",
+      "description": "当分析数据库查询性能时，优化SQL查询，解决性能瓶颈，监控数据库负载。验证查询计划，优化索引设计，和最佳实践。"
+    },
+    {
+      "path": "backend/error-handling-logging",
+      "installed_name": "microwind-error-handling-logging",
+      "title": "错误处理与日志系统",
+      "description": "当设计错误处理和日志系统时，分析异常处理策略，优化日志记录性能，解决系统监控问题。验证错误架构，设计日志模式，和最佳实践。"
+    },
+    {
+      "path": "backend/file-upload",
+      "installed_name": "microwind-file-upload",
+      "title": "文件上传处理",
+      "description": "当处理文件上传功能时，分析上传策略，优化文件处理性能，解决文件安全问题。验证上传架构，设计文件管理，和最佳实践。"
+    },
+    {
+      "path": "backend/graphql-api",
+      "installed_name": "microwind-graphql-api",
+      "title": "GraphQL API开发",
+      "description": "当开发GraphQL API时，分析查询策略，优化API性能，解决数据获取问题。验证GraphQL架构，设计查询模式，和最佳实践。"
+    },
+    {
+      "path": "backend/jwt-authentication",
+      "installed_name": "microwind-jwt-authentication",
+      "title": "JWT身份验证",
+      "description": "当实现JWT身份验证时，设计令牌生成策略，优化身份验证流程，解决令牌安全问题。验证身份验证架构，设计授权机制，和最佳实践。"
+    },
+    {
+      "path": "backend/request-debugger",
+      "installed_name": "microwind-request-debugger",
+      "title": "HTTP请求调试器",
+      "description": "当调试HTTP请求时，分析请求/响应对，排查API问题，理解请求流程。调试请求并分析响应，解决网络通信问题。"
+    },
+    {
+      "path": "backend/restful-api-design",
+      "installed_name": "microwind-restful-api-design",
+      "title": "RESTful API设计",
+      "description": "当设计RESTful API时，分析资源模型，优化接口设计，解决性能问题。验证API架构，设计版本控制，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/cloud-config-analyzer",
+      "installed_name": "microwind-cloud-config-analyzer",
+      "title": "云配置分析器",
+      "description": "当分析云配置、审查基础设施、优化成本或审计安全时，在部署前验证云资源配置。"
+    },
+    {
+      "path": "cloud-native/container-registry",
+      "installed_name": "microwind-container-registry",
+      "title": "容器镜像管理",
+      "description": "当管理容器镜像仓库时，分析镜像存储策略，优化镜像分发性能，解决镜像安全问题。验证镜像架构，设计CI/CD流水线，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/docker-containerization",
+      "installed_name": "microwind-docker-containerization",
+      "title": "Docker容器化",
+      "description": "当实施Docker容器化时，分析容器架构设计，优化容器性能，解决容器相关问题。验证容器配置，设计微服务架构，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/kubernetes-basics",
+      "installed_name": "microwind-kubernetes-basics",
+      "title": "Kubernetes编排",
+      "description": "当实施Kubernetes编排时，分析集群架构设计，优化容器编排性能，解决K8s相关问题。验证资源配置，设计服务部署策略，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/kubernetes-validator",
+      "installed_name": "microwind-kubernetes-validator",
+      "title": "Kubernetes验证器",
+      "description": "当验证Kubernetes配置时，分析YAML清单语法，检查资源定义规范，验证部署配置。验证集群资源，设计安全策略，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/networking-policies",
+      "installed_name": "microwind-networking-policies",
+      "title": "网络策略配置",
+      "description": "当配置Kubernetes网络策略时，分析网络流量控制，优化安全隔离策略，解决网络通信问题。验证网络规则，设计微服务安全架构，和最佳实践。"
+    },
+    {
+      "path": "cloud-native/serverless-functions",
+      "installed_name": "microwind-serverless-functions",
+      "title": "无服务器函数",
+      "description": "当开发无服务器函数时，分析函数架构设计，优化冷启动性能，解决函数扩展问题。验证事件处理，设计微服务架构，和最佳实践。"
+    },
+    {
+      "path": "code-quality/code-optimization",
+      "installed_name": "microwind-code-optimization",
+      "title": "代码优化技巧",
+      "description": "当优化代码性能时，分析算法复杂度，优化数据结构，解决性能瓶颈。验证优化效果，设计高效代码，和最佳实践。"
+    },
+    {
+      "path": "code-quality/code-review",
+      "installed_name": "microwind-code-review",
+      "title": "代码审查与标准",
+      "description": "当进行代码审查时，分析代码质量，检查编码规范，发现潜在问题。验证代码架构，设计审查流程，和最佳实践。"
+    },
+    {
+      "path": "code-quality/documentation-generator",
+      "installed_name": "microwind-documentation-generator",
+      "title": "文档生成器",
+      "description": "当生成文档时，分析代码结构，提取API信息，生成完整文档。验证文档质量，设计文档模板，和最佳实践。"
+    },
+    {
+      "path": "code-quality/performance-profiler",
+      "installed_name": "microwind-performance-profiler",
+      "title": "性能分析器",
+      "description": "当分析代码性能时，识别性能瓶颈，测量执行时间，优化慢查询。检测内存泄漏，分析资源使用，和性能优化策略。"
+    },
+    {
+      "path": "code-quality/refactoring-patterns",
+      "installed_name": "microwind-refactoring-patterns",
+      "title": "重构模式",
+      "description": "当重构代码时，分析代码结构，识别重构机会，应用重构模式。验证重构效果，设计重构策略，和最佳实践。"
+    },
+    {
+      "path": "code-quality/test-generation",
+      "installed_name": "microwind-test-generation",
+      "title": "测试生成",
+      "description": "当生成测试时，分析代码结构，设计测试用例，编写单元测试、集成测试，提高测试覆盖率。验证测试质量，设计测试策略，和最佳实践。"
+    },
+    {
+      "path": "code-quality/testing-strategies",
+      "installed_name": "microwind-testing-strategies",
+      "title": "测试策略与覆盖",
+      "description": "当设计测试策略时，分析测试需求，制定测试计划，实现测试覆盖。验证测试质量，设计测试框架，和最佳实践。"
+    },
+    {
+      "path": "data-engineering/data-pipeline",
+      "installed_name": "microwind-data-pipeline",
+      "title": "数据流水线",
+      "description": "当设计、构建或维护数据流水线，以及规划数据集成、ETL、批处理、流式处理或数据质量时使用。"
+    },
+    {
+      "path": "database/backup-recovery",
+      "installed_name": "microwind-backup-recovery",
+      "title": "备份与恢复",
+      "description": "当处理数据备份时，设计备份策略，实现自动备份，验证数据完整性。管理存储空间，制定恢复计划，和灾难恢复。"
+    },
+    {
+      "path": "database/connection-pooling",
+      "installed_name": "microwind-connection-pooling",
+      "title": "数据库连接池管理",
+      "description": "当设计数据库连接池时，分析连接池策略，优化性能配置，解决连接泄漏。验证连接池架构，设计监控方案，和最佳实践。"
+    },
+    {
+      "path": "database/migration-validator",
+      "installed_name": "microwind-migration-validator",
+      "title": "数据库迁移验证",
+      "description": "当执行数据库迁移时，验证迁移脚本安全性，分析性能影响，检查数据完整性。制定回滚策略，评估风险，和最佳实践应用。"
+    },
+    {
+      "path": "database/nosql-databases",
+      "installed_name": "microwind-nosql-databases",
+      "title": "NoSQL数据库应用",
+      "description": "当设计NoSQL数据库时，选择合适的数据库类型，设计数据模型，优化查询性能。处理分布式事务，实现数据一致性，和扩展性设计。"
+    },
+    {
+      "path": "database/sql-optimization",
+      "installed_name": "microwind-sql-optimization",
+      "title": "SQL优化与索引",
+      "description": "当优化数据库性能时，分析查询执行计划，设计高效索引，优化SQL语句。调整数据库配置，监控性能指标，和实施最佳实践。"
+    },
+    {
+      "path": "database/sql-optimizer",
+      "installed_name": "microwind-sql-optimizer",
+      "title": "SQL优化器",
+      "description": "当优化SQL查询时，分析执行计划，检查索引使用，优化查询性能。验证SQL语法，分析查询复杂度，和最佳实践。"
+    },
+    {
+      "path": "database/transaction-management",
+      "installed_name": "microwind-transaction-management",
+      "title": "事务管理",
+      "description": "当处理数据库事务时，管理事务边界，处理并发冲突，实现死锁检测。优化事务性能，保证数据一致性，和实现分布式事务。"
+    },
+    {
+      "path": "design-patterns/abstract-factory-pattern",
+      "installed_name": "microwind-abstract-factory-pattern",
+      "title": "抽象工厂模式",
+      "description": "为一族相关对象的创建提供一致的接口，无需指定其具体类。"
+    },
+    {
+      "path": "design-patterns/adapter-pattern",
+      "installed_name": "microwind-adapter-pattern",
+      "title": "适配器模式",
+      "description": "将一个类的接口转换为客户端期望的另一个接口，解决不兼容问题。"
+    },
+    {
+      "path": "design-patterns/bridge-pattern",
+      "installed_name": "microwind-bridge-pattern",
+      "title": "Bridge",
+      "description": "将抽象与实现分离，使二者可独立变化"
+    },
+    {
+      "path": "design-patterns/builder-pattern",
+      "installed_name": "microwind-builder-pattern",
+      "title": "建造者模式",
+      "description": "分步骤构建复杂对象。在对象有很多可选参数或构建步骤复杂时使用。"
+    },
+    {
+      "path": "design-patterns/chain-of-responsibility-pattern",
+      "installed_name": "microwind-chain-of-responsibility-pattern",
+      "title": "Chain of Responsibility",
+      "description": "将请求沿着处理者链进行传递，直到有处理者处理该请求"
+    },
+    {
+      "path": "design-patterns/command-pattern",
+      "installed_name": "microwind-command-pattern",
+      "title": "命令模式",
+      "description": "将请求封装为对象。在需要参数化请求或支持撤销/重做时使用。"
+    },
+    {
+      "path": "design-patterns/composite-pattern",
+      "installed_name": "microwind-composite-pattern",
+      "title": "组合模式",
+      "description": "以树形结构组织对象，使客户端可以统一处理个体对象和组合对象。"
+    },
+    {
+      "path": "design-patterns/decorator-pattern",
+      "installed_name": "microwind-decorator-pattern",
+      "title": "装饰器模式",
+      "description": "动态给对象添加职责。在需要为对象增加功能但又不想改变类本身时使用。"
+    },
+    {
+      "path": "design-patterns/facade-pattern",
+      "installed_name": "microwind-facade-pattern",
+      "title": "Facade",
+      "description": "为复杂的系统提供统一的、简化的接口"
+    },
+    {
+      "path": "design-patterns/factory-pattern",
+      "installed_name": "microwind-factory-pattern",
+      "title": "工厂模式",
+      "description": "使用工厂创建对象而不指定具体类。通过定义创建接口，让子类决定实例化哪个类，实现对象创建与使用的解耦。"
+    },
+    {
+      "path": "design-patterns/flyweight-pattern",
+      "installed_name": "microwind-flyweight-pattern",
+      "title": "Flyweight",
+      "description": "使用共享来有效支持大量细粒度的对象"
+    },
+    {
+      "path": "design-patterns/interpreter-pattern",
+      "installed_name": "microwind-interpreter-pattern",
+      "title": "Interpreter",
+      "description": "定义语言的文法表示，并定义一个解释器来处理该表示"
+    },
+    {
+      "path": "design-patterns/iterator-pattern",
+      "installed_name": "microwind-iterator-pattern",
+      "title": "Iterator",
+      "description": "提供一种方法顺序访问容器中的各个元素"
+    },
+    {
+      "path": "design-patterns/mediator-pattern",
+      "installed_name": "microwind-mediator-pattern",
+      "title": "Mediator",
+      "description": "定义一个对象封装一组对象之间的交互"
+    },
+    {
+      "path": "design-patterns/memento-pattern",
+      "installed_name": "microwind-memento-pattern",
+      "title": "备忘录模式",
+      "description": "当设计对象状态快照、撤销与重做、历史恢复或比较备忘录模式的实现方案时使用。"
+    },
+    {
+      "path": "design-patterns/observer-pattern",
+      "installed_name": "microwind-observer-pattern",
+      "title": "观察者模式",
+      "description": "定义对象间一对多的依赖关系，当对象状态改变时通知所有依赖者。在设计事件系统、MVC框架、响应式编程等场景中使用。"
+    },
+    {
+      "path": "design-patterns/prototype-pattern",
+      "installed_name": "microwind-prototype-pattern",
+      "title": "Prototype",
+      "description": "通过克隆现有实例来创建对象"
+    },
+    {
+      "path": "design-patterns/proxy-pattern",
+      "installed_name": "microwind-proxy-pattern",
+      "title": "Proxy Pattern",
+      "description": "为其他对象提供代理以控制其访问和行为。支持延迟加载、权限控制、远程访问和监控。"
+    },
+    {
+      "path": "design-patterns/singleton-pattern",
+      "installed_name": "microwind-singleton-pattern",
+      "title": "单例模式",
+      "description": "确保类只有一个实例，并提供全局访问点。在设计全局配置、日志系统、连接池等单一实例应用时使用。"
+    },
+    {
+      "path": "design-patterns/state-pattern",
+      "installed_name": "microwind-state-pattern",
+      "title": "状态模式",
+      "description": "对象状态变化时改变行为。在需要根据状态改变行为时使用。"
+    },
+    {
+      "path": "design-patterns/strategy-pattern",
+      "installed_name": "microwind-strategy-pattern",
+      "title": "策略模式",
+      "description": "定义一族可互换的算法。在需要灵活选择算法时使用。"
+    },
+    {
+      "path": "design-patterns/template-method-pattern",
+      "installed_name": "microwind-template-method-pattern",
+      "title": "模板方法模式",
+      "description": "在基类中定义算法骨架，由子类实现具体步骤。"
+    },
+    {
+      "path": "design-patterns/visitor-pattern",
+      "installed_name": "microwind-visitor-pattern",
+      "title": "访问者模式",
+      "description": "在不改变对象结构的前提下，为对象添加新的操作。"
+    },
+    {
+      "path": "design-principles/abstraction-principle",
+      "installed_name": "microwind-abstraction-principle",
+      "title": "抽象原则",
+      "description": "提取事物的本质特征，忽略非本质细节，通过抽象层简化复杂系统的理解和使用。"
+    },
+    {
+      "path": "design-principles/availability-principle",
+      "installed_name": "microwind-availability-principle",
+      "title": "可用性原则",
+      "description": "设计系统使其在各种条件下都能持续提供服务，最大化正常运行时间和服务质量。"
+    },
+    {
+      "path": "design-principles/composition-over-inheritance",
+      "installed_name": "microwind-composition-over-inheritance",
+      "title": "组合优于继承",
+      "description": "优先使用对象组合而非类继承来实现代码复用，获得更灵活的设计。"
+    },
+    {
+      "path": "design-principles/consistency-principle",
+      "installed_name": "microwind-consistency-principle",
+      "title": "一致性原则",
+      "description": "在整个系统中保持设计、命名、模式和行为的一致性，降低认知负担，提高可维护性。"
+    },
+    {
+      "path": "design-principles/dependency-inversion-principle",
+      "installed_name": "microwind-dependency-inversion-principle",
+      "title": "依赖倒置原则",
+      "description": "高层模块不应依赖低层模块，两者都应依赖于抽象。通过依赖抽象而非具体实现，降低模块间耦合。"
+    },
+    {
+      "path": "design-principles/dry-principle",
+      "installed_name": "microwind-dry-principle",
+      "title": "DRY原则",
+      "description": "Don't Repeat Yourself - 系统中每一个知识点都应该有唯一、权威的表示，避免重复代码和重复逻辑。"
+    },
+    {
+      "path": "design-principles/encapsulation-principle",
+      "installed_name": "microwind-encapsulation-principle",
+      "title": "封装原则",
+      "description": "隐藏对象的内部实现细节，只通过公共接口暴露必要的操作，保护数据完整性。"
+    },
+    {
+      "path": "design-principles/fault-tolerance-principle",
+      "installed_name": "microwind-fault-tolerance-principle",
+      "title": "容错性原则",
+      "description": "设计系统使其在部分组件失败时仍能继续提供服务，优雅地处理和恢复错误。"
+    },
+    {
+      "path": "design-principles/interface-segregation-principle",
+      "installed_name": "microwind-interface-segregation-principle",
+      "title": "接口隔离原则",
+      "description": "客户端不应该被迫依赖它不使用的接口。多个专用接口优于一个通用接口。"
+    },
+    {
+      "path": "design-principles/kiss-principle",
+      "installed_name": "microwind-kiss-principle",
+      "title": "KISS原则",
+      "description": "Keep It Simple, Stupid - 保持简单，避免不必要的复杂性。简单的设计更易理解、维护和扩展。"
+    },
+    {
+      "path": "design-principles/layered-architecture-principle",
+      "installed_name": "microwind-layered-architecture-principle",
+      "title": "分层架构原则",
+      "description": "将系统划分为职责明确的层次，每层只与相邻层交互，实现关注点分离和独立变化。"
+    },
+    {
+      "path": "design-principles/least-knowledge-principle",
+      "installed_name": "microwind-least-knowledge-principle",
+      "title": "最少知识原则",
+      "description": "一个对象应该对其他对象有尽可能少的了解，只与直接朋友通信，不与陌生人说话。又称迪米特法则。"
+    },
+    {
+      "path": "design-principles/liskov-substitution-principle",
+      "installed_name": "microwind-liskov-substitution-principle",
+      "title": "里氏替换原则",
+      "description": "子类型必须能够替换其基类型而不改变程序的正确性。所有引用基类的地方必须能透明地使用其子类对象。"
+    },
+    {
+      "path": "design-principles/modularity-principle",
+      "installed_name": "microwind-modularity-principle",
+      "title": "模块化原则",
+      "description": "将系统分解为独立、可替换的模块，每个模块高内聚低耦合，可独立开发、测试和部署。"
+    },
+    {
+      "path": "design-principles/open-closed-principle",
+      "installed_name": "microwind-open-closed-principle",
+      "title": "开闭原则",
+      "description": "软件应该对扩展开放，对修改关闭。通过抽象和多态，支持通过添加新代码而非修改现有代码来扩展功能。"
+    },
+    {
+      "path": "design-principles/performance-first-principle",
+      "installed_name": "microwind-performance-first-principle",
+      "title": "性能优先原则",
+      "description": "在性能关键路径上，以性能为首要考量进行设计和优化，同时避免过早优化。"
+    },
+    {
+      "path": "design-principles/scalability-principle",
+      "installed_name": "microwind-scalability-principle",
+      "title": "可扩展性原则",
+      "description": "设计系统使其能够通过增加资源来应对负载增长，支持水平和垂直扩展。"
+    },
+    {
+      "path": "design-principles/separation-of-concerns",
+      "installed_name": "microwind-separation-of-concerns",
+      "title": "关注点分离",
+      "description": "将程序分解为不同的部分，每个部分处理一个单独的关注点，减少耦合提高内聚。"
+    },
+    {
+      "path": "design-principles/single-responsibility-principle",
+      "installed_name": "microwind-single-responsibility-principle",
+      "title": "单一职责原则",
+      "description": "一个类应该只有一个职责，只有一个改变的理由。通过聚焦单一职责，提高代码的可维护性和复用性。"
+    },
+    {
+      "path": "design-principles/yagni-principle",
+      "installed_name": "microwind-yagni-principle",
+      "title": "YAGNI原则",
+      "description": "You Aren't Gonna Need It - 不要实现当前不需要的功能。专注于当前需求，避免推测性设计。"
+    },
+    {
+      "path": "devops/ci-cd-pipeline",
+      "installed_name": "microwind-ci-cd-pipeline",
+      "title": "CI/CD流水线",
+      "description": "当构建CI/CD流水线时，分析构建流程，优化部署策略，解决集成问题。验证自动化测试，设计持续集成，和最佳实践。"
+    },
+    {
+      "path": "devops/cicd-validator",
+      "installed_name": "microwind-cicd-validator",
+      "title": "CI/CD验证器",
+      "description": "当验证CI/CD流水线时，检查配置正确性，验证安全策略，分析性能瓶颈。审查工作流配置，检查部署流程，和最佳实践。"
+    },
+    {
+      "path": "devops/infrastructure-analyzer",
+      "installed_name": "microwind-infrastructure-analyzer",
+      "title": "基础设施分析器",
+      "description": "当分析基础设施时，检查系统架构，优化资源配置，审查安全策略。验证基础设施配置，分析性能瓶颈，和最佳实践。"
+    },
+    {
+      "path": "devops/infrastructure-as-code",
+      "installed_name": "microwind-infrastructure-as-code",
+      "title": "基础设施即代码",
+      "description": "当设计基础设施即代码时，管理云资源，自动化部署，版本控制基础设施。验证Terraform配置，优化CloudFormation模板，和最佳实践。"
+    },
+    {
+      "path": "devops/log-aggregation",
+      "installed_name": "microwind-log-aggregation",
+      "title": "日志聚合分析",
+      "description": "当设计日志聚合系统时，收集分布式日志，分析日志数据，监控系统状态。验证日志配置，优化存储策略，和最佳实践。"
+    },
+    {
+      "path": "devops/monitoring-alerting",
+      "installed_name": "microwind-monitoring-alerting",
+      "title": "监控与告警",
+      "description": "当设计监控系统时，收集系统指标，设置告警规则，分析性能数据。验证监控配置，优化告警策略，和最佳实践。"
+    },
+    {
+      "path": "domain-driven-design/aggregate",
+      "installed_name": "microwind-aggregate",
+      "title": "聚合 (Aggregate)",
+      "description": "以聚合根为边界，包含多个相关Entity和ValueObject的集合。保证数据一致性和事务边界。"
+    },
+    {
+      "path": "domain-driven-design/aggregate-root-design",
+      "installed_name": "microwind-aggregate-root-design",
+      "title": "聚合根设计",
+      "description": "聚合的入口点，外部只能通过聚合根访问聚合内部对象，保证数据一致性和业务不变量。"
+    },
+    {
+      "path": "domain-driven-design/application-service",
+      "installed_name": "microwind-application-service",
+      "title": "应用服务",
+      "description": "应用层的服务，负责用例编排、事务管理和协调领域对象，不包含业务逻辑。"
+    },
+    {
+      "path": "domain-driven-design/bounded-context",
+      "installed_name": "microwind-bounded-context",
+      "title": "限界上下文",
+      "description": "领域模型的明确边界，同一术语在不同上下文中可以有不同含义，是DDD战略设计的核心。"
+    },
+    {
+      "path": "domain-driven-design/clean-architecture",
+      "installed_name": "microwind-clean-architecture",
+      "title": "清洁架构",
+      "description": "通过依赖规则将系统分为同心圆层次，内层不依赖外层，实现业务逻辑与技术细节的完全分离。"
+    },
+    {
+      "path": "domain-driven-design/context-mapping",
+      "installed_name": "microwind-context-mapping",
+      "title": "上下文映射",
+      "description": "描述限界上下文之间的关系和集成方式，包括共享内核、防腐层、客户-供应商等模式。"
+    },
+    {
+      "path": "domain-driven-design/cqrs-pattern",
+      "installed_name": "microwind-cqrs-pattern",
+      "title": "CQRS模式",
+      "description": "命令查询责任分离，将数据的写入操作和读取操作分别用不同的模型处理，优化各自的性能。"
+    },
+    {
+      "path": "domain-driven-design/ddd-in-microservices",
+      "installed_name": "microwind-ddd-in-microservices",
+      "title": "微服务中的DDD",
+      "description": "将DDD战略设计应用于微服务架构，限界上下文指导服务拆分，领域事件实现服务间通信。"
+    },
+    {
+      "path": "domain-driven-design/ddd-vs-mvc",
+      "installed_name": "microwind-ddd-vs-mvc",
+      "title": "DDD 与 MVC 对比",
+      "description": "对比 MVC 模式与 DDD 方法论的差异，分析 MVC 在复杂业务下的局限性，帮助团队判断何时应采用 DDD。"
+    },
+    {
+      "path": "domain-driven-design/domain-events",
+      "installed_name": "microwind-domain-events",
+      "title": "领域事件",
+      "description": "表示领域中发生的重要业务事件，用于聚合间通信和实现最终一致性。"
+    },
+    {
+      "path": "domain-driven-design/domain-model",
+      "installed_name": "microwind-domain-model",
+      "title": "领域模型",
+      "description": "业务领域的抽象表示，捕获核心业务概念、规则和行为，是DDD的核心构建块。"
+    },
+    {
+      "path": "domain-driven-design/domain-modeling",
+      "installed_name": "microwind-domain-modeling",
+      "title": "领域建模",
+      "description": "DDD领域建模方法论总览：捕捉业务知识、形成统一语言、沉淀领域模型，通过事件风暴或四色建模等方法产出完整的架构交付物。"
+    },
+    {
+      "path": "domain-driven-design/domain-partitioning",
+      "installed_name": "microwind-domain-partitioning",
+      "title": "领域划分",
+      "description": "领域拆分的方法论：如何识别业务能力边界、按职责把复杂领域切分成可治理的子域，是 DDD 战略设计的第一步（子域类型分类详见 domain-types）。"
+    },
+    {
+      "path": "domain-driven-design/domain-service",
+      "installed_name": "microwind-domain-service",
+      "title": "领域服务",
+      "description": "封装不属于任何单个实体或值对象的领域逻辑，是无状态的纯业务操作。"
+    },
+    {
+      "path": "domain-driven-design/domain-types",
+      "installed_name": "microwind-domain-types",
+      "title": "核心域、支撑域、通用域",
+      "description": "按业务价值和差异化程度将子域分为核心域、支撑域和通用域，指导资源分配和技术决策。"
+    },
+    {
+      "path": "domain-driven-design/entity",
+      "installed_name": "microwind-entity",
+      "title": "实体 (Entity)",
+      "description": "在DDD中具有唯一身份标识和生命周期的对象，通过身份而非属性值相等判断。"
+    },
+    {
+      "path": "domain-driven-design/event-driven-architecture",
+      "installed_name": "microwind-event-driven-architecture",
+      "title": "事件驱动架构",
+      "description": "基于事件的异步通信架构，组件通过发布和订阅事件来交互，实现松耦合和高可扩展性。"
+    },
+    {
+      "path": "domain-driven-design/event-sourcing",
+      "installed_name": "microwind-event-sourcing",
+      "title": "事件溯源",
+      "description": "将状态变更存储为不可变的事件序列，通过重播事件重建状态，提供完整的审计追踪。"
+    },
+    {
+      "path": "domain-driven-design/event-storming",
+      "installed_name": "microwind-event-storming",
+      "title": "事件风暴建模",
+      "description": "通过多角色工作坊发散式探寻领域事件、命令和策略，快速建立业务共识并产出领域模型的轻量级建模方法。"
+    },
+    {
+      "path": "domain-driven-design/factory",
+      "installed_name": "microwind-factory",
+      "title": "DDD 工厂",
+      "description": "封装复杂对象和聚合的创建过程，将创建职责从领域对象中剥离，保证聚合创建时的不变量满足。"
+    },
+    {
+      "path": "domain-driven-design/four-color-modeling",
+      "installed_name": "microwind-four-color-modeling",
+      "title": "四色建模法",
+      "description": "从业务收入流和成本结构（现金流/KPI）出发，通过强分析逻辑推导凭证链与领域事件流，产出稳定的领域模型。"
+    },
+    {
+      "path": "domain-driven-design/hexagonal-architecture",
+      "installed_name": "microwind-hexagonal-architecture",
+      "title": "六边形架构",
+      "description": "通过端口和适配器将应用核心与外部技术隔离，使业务逻辑不依赖任何框架或基础设施。"
+    },
+    {
+      "path": "domain-driven-design/layered-architecture",
+      "installed_name": "microwind-layered-architecture",
+      "title": "DDD 分层架构 (COLA)",
+      "description": "以领域层为核心的应用分层架构，分为接口门面层、应用层、领域层、仓储层、基础设施层，保证高内聚低耦合和业务逻辑稳定。"
+    },
+    {
+      "path": "domain-driven-design/rabbitadvisors-case-study",
+      "installed_name": "microwind-rabbitadvisors-case-study",
+      "title": "RabbitAdvisors 知识付费案例研究",
+      "description": "以虚拟公司 RabbitTech 的知识付费产品 RabbitAdvisors 为例，完整演示从领域建模到微服务落地的全流程 DDD 实践。"
+    },
+    {
+      "path": "domain-driven-design/read-model-optimization",
+      "installed_name": "microwind-read-model-optimization",
+      "title": "读模型优化",
+      "description": "为查询场景专门设计的数据模型，通过反规范化、物化视图等技术优化读取性能。"
+    },
+    {
+      "path": "domain-driven-design/repository",
+      "installed_name": "microwind-repository",
+      "title": "仓储",
+      "description": "为聚合提供持久化抽象，隐藏数据访问细节，让领域层不依赖具体的存储技术。"
+    },
+    {
+      "path": "domain-driven-design/saga-pattern",
+      "installed_name": "microwind-saga-pattern",
+      "title": "Saga模式",
+      "description": "管理跨多个服务的分布式事务，通过编排或协调事件序列确保数据最终一致性。"
+    },
+    {
+      "path": "domain-driven-design/strategic-design",
+      "installed_name": "microwind-strategic-design",
+      "title": "战略设计",
+      "description": "DDD战略设计总览：从上帝视角规划系统，对领域进行分析、划分子域、确定限界上下文和上下文映射，回答'系统如何拆分'的顶层问题。"
+    },
+    {
+      "path": "domain-driven-design/tactical-design",
+      "installed_name": "microwind-tactical-design",
+      "title": "战术设计",
+      "description": "DDD战术设计总览：在限界上下文内部用实体、值对象、聚合、工厂、仓储、领域服务、领域事件等构件对业务进行精细化建模。"
+    },
+    {
+      "path": "domain-driven-design/ubiquitous-language",
+      "installed_name": "microwind-ubiquitous-language",
+      "title": "通用语言",
+      "description": "团队共享的业务语言，开发者与领域专家使用相同的术语沟通，代码直接反映业务概念。"
+    },
+    {
+      "path": "domain-driven-design/value-object",
+      "installed_name": "microwind-value-object",
+      "title": "值对象 (Value Object)",
+      "description": "没有身份标识，通过属性值判断相等的对象。不可变，通常代表领域中的度量或描述。"
+    },
+    {
+      "path": "frameworks/django-development",
+      "installed_name": "microwind-django-development",
+      "title": "Django Web框架",
+      "description": "当开发Django应用时，分析项目结构，优化ORM查询，解决性能问题。验证MVC架构，设计企业级Web应用，和最佳实践。"
+    },
+    {
+      "path": "frameworks/express-js",
+      "installed_name": "microwind-express-js",
+      "title": "Express.js服务",
+      "description": "当开发Express.js应用时，分析路由设计，优化中间件配置，解决性能问题。验证API架构，设计RESTful服务，和最佳实践。"
+    },
+    {
+      "path": "frameworks/fastapi-setup",
+      "installed_name": "microwind-fastapi-setup",
+      "title": "FastAPI高性能API",
+      "description": "当开发FastAPI应用时，分析路由设计，优化异步处理，解决性能问题。验证API架构，设计高性能服务，和最佳实践。"
+    },
+    {
+      "path": "frameworks/flask-django-analyzer",
+      "installed_name": "microwind-flask-django-analyzer",
+      "title": "Flask/Django分析器",
+      "description": "当审查Flask/Django代码、规划项目结构、调试框架问题或优化框架性能时，分析Flask/Django Web框架的最佳实践和架构模式。"
+    },
+    {
+      "path": "frameworks/flask-microframework",
+      "installed_name": "microwind-flask-microframework",
+      "title": "Flask轻量级应用",
+      "description": "当开发Flask应用时，分析路由设计，优化中间件配置，解决性能问题。验证API架构，设计RESTful服务，和最佳实践。"
+    },
+    {
+      "path": "frameworks/nestjs-architecture",
+      "installed_name": "microwind-nestjs-architecture",
+      "title": "NestJS企业架构",
+      "description": "当开发NestJS企业应用时，分析模块设计，优化依赖注入，解决架构问题。验证微服务架构，设计企业级应用，和最佳实践。"
+    },
+    {
+      "path": "frameworks/spring-analyzer",
+      "installed_name": "microwind-spring-analyzer",
+      "title": "Spring框架分析器",
+      "description": "当分析Spring框架应用时，检查Bean配置，优化性能，审查安全设置。验证Spring Boot配置，分析依赖注入，和最佳实践。"
+    },
+    {
+      "path": "frameworks/spring-boot",
+      "installed_name": "microwind-spring-boot",
+      "title": "Spring Boot应用开发",
+      "description": "当开发Spring Boot应用时，分析自动配置，优化依赖管理，解决启动问题。验证微服务架构，设计企业级应用，和最佳实践。"
+    },
+    {
+      "path": "frontend/bundle-analyzer",
+      "installed_name": "microwind-bundle-analyzer",
+      "title": "包分析器",
+      "description": "当优化包大小、性能预算、依赖分析或代码分割规划时，分析JavaScript包并优化加载性能。"
+    },
+    {
+      "path": "frontend/component-analyzer",
+      "installed_name": "microwind-component-analyzer",
+      "title": "组件分析器",
+      "description": "当审查React/Vue/Angular组件、规划组件架构、组件可重用性审计或性能优化时，分析前端组件设计。"
+    },
+    {
+      "path": "frontend/css-validator",
+      "installed_name": "microwind-css-validator",
+      "title": "CSS验证器",
+      "description": "当验证CSS代码时，分析CSS语法，检查样式规范，优化CSS性能。验证响应式设计，检查可访问性，和最佳实践。"
+    },
+    {
+      "path": "frontend/form-handling",
+      "installed_name": "microwind-form-handling",
+      "title": "表单处理与验证",
+      "description": "当处理表单时，设计表单结构，实现验证逻辑，处理用户输入。验证数据格式，管理表单状态，和用户体验优化。"
+    },
+    {
+      "path": "frontend/performance-optimization",
+      "installed_name": "microwind-performance-optimization",
+      "title": "前端性能优化",
+      "description": "当优化前端性能时，分析页面加载速度，识别性能瓶颈，实施优化策略。监控性能指标，优化资源加载，和用户体验提升。"
+    },
+    {
+      "path": "frontend/react-components",
+      "installed_name": "microwind-react-components",
+      "title": "React组件最佳实践",
+      "description": "当开发React组件时，设计组件架构，实现状态管理，优化性能。处理组件通信，实现复用逻辑，和最佳实践应用。"
+    },
+    {
+      "path": "frontend/responsive-design",
+      "installed_name": "microwind-responsive-design",
+      "title": "响应式设计",
+      "description": "当设计响应式网页时，分析设备适配需求，优化布局策略，解决跨设备兼容问题。验证响应式设计，优化用户体验，和最佳实践。"
+    },
+    {
+      "path": "frontend/state-management",
+      "installed_name": "microwind-state-management",
+      "title": "状态管理",
+      "description": "当设计前端状态管理时，分析状态结构，优化数据流，解决状态同步问题。验证状态管理架构，设计数据持久化，和最佳实践。"
+    },
+    {
+      "path": "frontend/testing-frontend",
+      "installed_name": "microwind-testing-frontend",
+      "title": "前端测试",
+      "description": "当编写前端测试时，设计测试策略，优化测试覆盖率，解决测试问题。验证测试架构，实施自动化测试，和最佳实践。"
+    },
+    {
+      "path": "languages/c",
+      "installed_name": "microwind-c",
+      "title": "C语言编程",
+      "description": "当进行C语言开发、性能优化、内存管理或系统编程时，分析代码质量、设计模式和最佳实践。"
+    },
+    {
+      "path": "languages/cpp",
+      "installed_name": "microwind-cpp",
+      "title": "C++编程",
+      "description": "当进行C++开发、性能优化、内存管理或现代C++应用时，分析代码质量、设计模式和最佳实践。"
+    },
+    {
+      "path": "languages/golang-patterns",
+      "installed_name": "microwind-golang-patterns",
+      "title": "Go语言模式",
+      "description": "当应用Go语言设计模式时，分析并发模式，优化性能策略，解决架构问题。验证模式实现，设计系统架构，和最佳实践。"
+    },
+    {
+      "path": "languages/java",
+      "installed_name": "microwind-java",
+      "title": "Java编程",
+      "description": "当进行Java开发、性能优化、并发编程或设计模式应用时，分析代码质量和最佳实践。"
+    },
+    {
+      "path": "languages/javascript-analyzer",
+      "installed_name": "microwind-javascript-analyzer",
+      "title": "JavaScript分析器",
+      "description": "当进行JavaScript代码审查、性能优化、浏览器兼容性检查或安全审计时，分析JavaScript代码质量和最佳实践。"
+    },
+    {
+      "path": "languages/javascript-es6",
+      "installed_name": "microwind-javascript-es6",
+      "title": "JavaScript ES6+特性",
+      "description": "当使用现代JavaScript时，分析ES6+特性，优化代码结构，解决兼容性问题。验证语法应用，设计模块化架构，和最佳实践。"
+    },
+    {
+      "path": "languages/kotlin",
+      "installed_name": "microwind-kotlin",
+      "title": "Kotlin编程",
+      "description": "当进行Kotlin开发、Android开发、性能优化或互操作性处理时，分析代码质量和最佳实践。"
+    },
+    {
+      "path": "languages/python-advanced",
+      "installed_name": "microwind-python-advanced",
+      "title": "Python高级特性",
+      "description": "当应用Python高级特性时，分析高级语法，优化代码结构，解决复杂问题。验证特性应用，设计优雅架构，和最佳实践。"
+    },
+    {
+      "path": "languages/python-analyzer",
+      "installed_name": "microwind-python-analyzer",
+      "title": "Python分析器",
+      "description": "当进行Python代码审查、性能优化、类型安全检查或测试策略规划时，分析Python代码质量和最佳实践。"
+    },
+    {
+      "path": "languages/rust-systems",
+      "installed_name": "microwind-rust-systems",
+      "title": "Rust系统编程",
+      "description": "当进行Rust系统编程时，分析内存管理，优化并发性能，解决安全问题。验证系统架构，设计高性能应用，和最佳实践。"
+    },
+    {
+      "path": "languages/swift",
+      "installed_name": "microwind-swift",
+      "title": "Swift 分析大师与苹果生态架构指南",
+      "description": "专为 iOS/macOS 现代开发打造的代码分析规范。全面剖析 SwiftUI 响应式模式、ARC 强引用循环破除、以及 Swift 5.5+ 下基于 Actor 与 async/await 的全新并发架构。"
+    },
+    {
+      "path": "languages/typescript",
+      "installed_name": "microwind-typescript",
+      "title": "TypeScript编程",
+      "description": "当使用TypeScript编程时，分析类型系统，优化代码结构，解决类型安全问题。验证类型设计，构建大型应用，和最佳实践。"
+    },
+    {
+      "path": "machine-learning/model-training",
+      "installed_name": "microwind-model-training",
+      "title": "机器学习模型训练",
+      "description": "当训练机器学习模型、优化超参数、评估模型性能、处理数据预处理或部署模型时，提供完整的机器学习工作流指导。"
+    },
+    {
+      "path": "microservices/api-contract-validator",
+      "installed_name": "microwind-api-contract-validator",
+      "title": "api-contract-validator",
+      "description": "Enhanced skill for api-contract-validator"
+    },
+    {
+      "path": "microservices/api-gateway",
+      "installed_name": "microwind-api-gateway",
+      "title": "API网关设计",
+      "description": "当设计API网关时，分析路由策略，优化性能负载，解决安全问题。验证网关架构，设计统一入口，和最佳实践。"
+    },
+    {
+      "path": "microservices/circuit-breaker",
+      "installed_name": "microwind-circuit-breaker",
+      "title": "熔断器模式",
+      "description": "当实现熔断器模式时，分析故障隔离，优化系统稳定性，解决级联故障问题。验证熔断策略，设计容错机制，和最佳实践。"
+    },
+    {
+      "path": "microservices/distributed-tracing",
+      "installed_name": "microwind-distributed-tracing",
+      "title": "分布式链路追踪",
+      "description": "当实现分布式链路追踪时，分析请求链路，优化系统监控，解决性能问题。验证追踪架构，设计监控系统，和最佳实践。"
+    },
+    {
+      "path": "microservices/service-communication",
+      "installed_name": "microwind-service-communication",
+      "title": "服务间通信",
+      "description": "当设计服务间通信时，分析通信协议，优化消息传递，解决网络问题。验证通信架构，设计可靠传输，和最佳实践。"
+    },
+    {
+      "path": "microservices/service-discovery",
+      "installed_name": "microwind-service-discovery",
+      "title": "服务治理与发现",
+      "description": "当实现服务发现时，分析注册机制，优化负载均衡，解决服务治理问题。验证服务架构，设计动态发现，和最佳实践。"
+    },
+    {
+      "path": "microservices/service-mesh-analyzer",
+      "installed_name": "microwind-service-mesh-analyzer",
+      "title": "服务网格分析器",
+      "description": "当分析服务网格时，检查微服务通信，优化流量管理，审查安全策略。验证服务网格配置，分析服务发现，和最佳实践。"
+    },
+    {
+      "path": "programming-paradigm/agent-oriented-programming",
+      "installed_name": "microwind-agent-oriented-programming",
+      "title": "面向代理编程",
+      "description": "以自主代理为基本单元的编程范式，代理具有感知、决策和行动能力，通过消息通信协作。"
+    },
+    {
+      "path": "programming-paradigm/aspect-oriented-programming",
+      "installed_name": "microwind-aspect-oriented-programming",
+      "title": "面向切面编程",
+      "description": "将横切关注点（日志、事务、安全等）从业务逻辑中分离，通过切面统一处理。"
+    },
+    {
+      "path": "programming-paradigm/concurrent-programming",
+      "installed_name": "microwind-concurrent-programming",
+      "title": "并发编程",
+      "description": "多线程、异步和并行处理的编程范式，解决并发安全、同步和协调问题。"
+    },
+    {
+      "path": "programming-paradigm/data-oriented-programming",
+      "installed_name": "microwind-data-oriented-programming",
+      "title": "面向数据编程",
+      "description": "以数据布局和访问模式为核心的编程范式，优化缓存利用率和内存访问性能。"
+    },
+    {
+      "path": "programming-paradigm/dataflow-programming",
+      "installed_name": "microwind-dataflow-programming",
+      "title": "数据流编程",
+      "description": "以数据流动为核心的编程范式，程序表示为节点间的数据转换图，天然支持并行执行。"
+    },
+    {
+      "path": "programming-paradigm/feature-oriented-programming",
+      "installed_name": "microwind-feature-oriented-programming",
+      "title": "面向特征编程",
+      "description": "以特征（Feature）为基本单元组织软件，每个特征封装完整的端到端功能切片。"
+    },
+    {
+      "path": "programming-paradigm/functional-programming",
+      "installed_name": "microwind-functional-programming",
+      "title": "函数式编程",
+      "description": "通过函数作为一等公民，强调不可变数据和纯函数，实现更可靠和可测试的代码。"
+    },
+    {
+      "path": "programming-paradigm/language-features",
+      "installed_name": "microwind-language-features",
+      "title": "语言特性对比",
+      "description": "对比主流编程语言对各种范式特性的支持程度，帮助技术选型和跨语言学习。"
+    },
+    {
+      "path": "programming-paradigm/logic-programming",
+      "installed_name": "microwind-logic-programming",
+      "title": "逻辑编程",
+      "description": "基于形式逻辑的编程范式，通过声明事实和规则，让推理引擎自动推导结论。"
+    },
+    {
+      "path": "programming-paradigm/object-oriented-programming",
+      "installed_name": "microwind-object-oriented-programming",
+      "title": "面向对象编程",
+      "description": "通过封装、继承、多态三大特性组织代码，将复杂问题分解为相互协作的对象。"
+    },
+    {
+      "path": "programming-paradigm/oop-vs-fp",
+      "installed_name": "microwind-oop-vs-fp",
+      "title": "OOP vs FP",
+      "description": "面向对象编程与函数式编程的深度对比，分析各自的优势、劣势和适用场景。"
+    },
+    {
+      "path": "programming-paradigm/paradigm-hybrid",
+      "installed_name": "microwind-paradigm-hybrid",
+      "title": "范式混合",
+      "description": "在同一项目中结合多种编程范式的优势，根据场景选择最合适的范式。"
+    },
+    {
+      "path": "programming-paradigm/paradigm-selection",
+      "installed_name": "microwind-paradigm-selection",
+      "title": "范式选择指南",
+      "description": "根据项目特征、团队能力和技术需求，系统性地选择最合适的编程范式。"
+    },
+    {
+      "path": "programming-paradigm/procedural-programming",
+      "installed_name": "microwind-procedural-programming",
+      "title": "过程式编程",
+      "description": "基于过程（函数）调用的编程范式，按照步骤顺序执行指令，是最直接的编程方式。"
+    },
+    {
+      "path": "programming-paradigm/protocol-oriented-programming",
+      "installed_name": "microwind-protocol-oriented-programming",
+      "title": "面向协议编程",
+      "description": "以协议（接口/trait）为核心的编程范式，通过协议定义行为契约，支持灵活的多态和代码复用。"
+    },
+    {
+      "path": "programming-paradigm/reactive-programming",
+      "installed_name": "microwind-reactive-programming",
+      "title": "响应式编程",
+      "description": "基于异步数据流和变化传播的编程范式，用声明式方式处理事件流和异步操作。"
+    },
+    {
+      "path": "project-management/agile-planning",
+      "installed_name": "microwind-agile-planning",
+      "title": "敏捷项目管理",
+      "description": "当实施敏捷开发、规划Sprint、管理产品待办列表、组织Scrum会议或优化团队协作流程时，提供完整的敏捷项目管理指导。"
+    },
+    {
+      "path": "security/network-security",
+      "installed_name": "microwind-network-security",
+      "title": "网络安全",
+      "description": "当保护网络基础设施、检测安全威胁、实施安全策略、进行漏洞评估或响应安全事件时，提供全面的网络安全防护指导。"
+    },
+    {
+      "path": "system-design/algorithm-advisor",
+      "installed_name": "microwind-algorithm-advisor",
+      "title": "algorithm-advisor",
+      "description": "为复杂的系统设计问题提供算法建议和优化方案。分析约束条件，评估不同算法方案，提供具体的实现策略。"
+    },
+    {
+      "path": "system-design/architecture-analyzer",
+      "installed_name": "microwind-architecture-analyzer",
+      "title": "架构分析器",
+      "description": "当分析系统架构时，理解设计模式，检查架构问题，或规划重构。分析和改进系统架构和设计质量。"
+    },
+    {
+      "path": "system-design/cache-invalidation",
+      "installed_name": "microwind-cache-invalidation",
+      "title": "缓存失效策略",
+      "description": "当设计缓存失效时，分析失效模式，优化数据一致性，解决缓存雪崩。验证缓存架构，设计失效策略，和最佳实践。"
+    },
+    {
+      "path": "system-design/cap-theorem",
+      "installed_name": "microwind-cap-theorem",
+      "title": "CAP定理应用",
+      "description": "当应用CAP定理时，分析一致性模型，优化可用性保证，解决分区容错。验证系统架构，设计权衡策略，和最佳实践。"
+    },
+    {
+      "path": "system-design/database-sharding",
+      "installed_name": "microwind-database-sharding",
+      "title": "数据库分片策略",
+      "description": "当设计数据库分片时，分析分片算法，优化查询性能，解决数据分布。验证分片架构，设计扩展策略，和最佳实践。"
+    },
+    {
+      "path": "system-design/distributed-consistency",
+      "installed_name": "microwind-distributed-consistency",
+      "title": "分布式一致性",
+      "description": "当实现分布式一致性时，分析一致性算法，优化数据同步，解决冲突处理。验证一致性模型，设计协调机制，和最佳实践。"
+    },
+    {
+      "path": "system-design/high-concurrency",
+      "installed_name": "microwind-high-concurrency",
+      "title": "高并发系统设计",
+      "description": "当设计高并发系统时，分析并发模式，优化系统性能，解决资源竞争。验证并发架构，设计扩展策略，和最佳实践。"
+    },
+    {
+      "path": "tools/api-documentation",
+      "installed_name": "microwind-api-documentation",
+      "title": "API文档生成与管理",
+      "description": "当生成API文档时，分析文档结构，优化文档质量，解决版本同步。验证文档架构，设计自动化流程，和最佳实践。"
+    },
+    {
+      "path": "tools/api-tester",
+      "installed_name": "microwind-api-tester",
+      "title": "API测试器",
+      "description": "当测试API、发送HTTP请求、调试响应或验证端点时，在集成前测试HTTP API并验证响应。"
+    },
+    {
+      "path": "tools/changelog-generator",
+      "installed_name": "microwind-changelog-generator",
+      "title": "变更日志生成器",
+      "description": "当生成变更日志时，创建发布说明，记录变更。从版本控制历史自动生成变更日志。"
+    },
+    {
+      "path": "tools/code-formatter",
+      "installed_name": "microwind-code-formatter",
+      "title": "代码格式化器",
+      "description": "当格式化代码时，修复缩进，应用代码样式。提交前格式化和标准化代码。"
+    },
+    {
+      "path": "tools/dependency-analyzer",
+      "installed_name": "microwind-dependency-analyzer",
+      "title": "依赖分析器",
+      "description": "当分析依赖时，检查漏洞，查找未使用的包，管理版本。分析和优化依赖。"
+    },
+    {
+      "path": "tools/docker-compose",
+      "installed_name": "microwind-docker-compose",
+      "title": "Docker Compose编排",
+      "description": "当编排容器时，分析服务依赖，优化配置管理，解决网络问题。验证容器架构，设计部署策略，和最佳实践。"
+    },
+    {
+      "path": "tools/dockerfile-analyzer",
+      "installed_name": "microwind-dockerfile-analyzer",
+      "title": "Dockerfile分析器",
+      "description": "当分析Dockerfile时，检查最佳实践，优化Docker配置，验证安全性。分析Dockerfile以优化和安全。"
+    },
+    {
+      "path": "tools/env-validator",
+      "installed_name": "microwind-env-validator",
+      "title": "环境验证器",
+      "description": "当验证环境变量时，检查配置，查找缺失变量，管理密钥。在部署前验证环境。"
+    },
+    {
+      "path": "tools/file-analyzer",
+      "installed_name": "microwind-file-analyzer",
+      "title": "文件分析器",
+      "description": "当分析文件时，分析文件结构，优化存储空间，解决重复文件。验证文件架构，设计清理策略，和最佳实践。"
+    },
+    {
+      "path": "tools/git-analysis",
+      "installed_name": "microwind-git-analysis",
+      "title": "Git分析器",
+      "description": "当分析Git仓库、检查提交历史、理解项目演进或查找问题时，分析Git历史和提交。"
+    },
+    {
+      "path": "tools/git-workflows",
+      "installed_name": "microwind-git-workflows",
+      "title": "Git工作流管理",
+      "description": "当管理Git工作流时，分析分支策略，优化协作流程，解决合并冲突。验证工作流架构，设计CI/CD集成，和最佳实践。"
+    },
+    {
+      "path": "tools/image-optimizer",
+      "installed_name": "microwind-image-optimizer",
+      "title": "图片优化器",
+      "description": "当压缩图片、优化Web性能、转换图片格式、批量处理图片或调整图片尺寸时，提供全面的图片优化和处理解决方案。"
+    },
+    {
+      "path": "tools/json-validator",
+      "installed_name": "microwind-json-validator",
+      "title": "JSON验证器",
+      "description": "当验证JSON文件、检查语法、调试JSON错误或格式化JSON时，在无效JSON到达下游之前捕获错误。"
+    },
+    {
+      "path": "tools/log-analyzer",
+      "installed_name": "microwind-log-analyzer",
+      "title": "日志分析器",
+      "description": "当分析日志、解析错误、查找模式或调试问题时，分析应用程序日志以识别问题和模式。"
+    },
+    {
+      "path": "tools/markdown-generator",
+      "installed_name": "microwind-markdown-generator",
+      "title": "Markdown生成器",
+      "description": "当生成Markdown文档、转换格式、创建技术文档、编写README文件或自动化文档生成时，提供完整的Markdown处理和生成解决方案。"
+    },
+    {
+      "path": "tools/markdown-validator",
+      "installed_name": "microwind-markdown-validator",
+      "title": "Markdown验证器",
+      "description": "当验证Markdown文件时，检查文档，查找损坏链接，改进文档。发布前验证Markdown。"
+    },
+    {
+      "path": "tools/package-manager",
+      "installed_name": "microwind-package-manager",
+      "title": "包管理器",
+      "description": "当管理软件包、处理依赖关系、版本控制、包发布或自动化包管理时，提供完整的包管理和依赖解决方案。"
+    },
+    {
+      "path": "tools/password-generator",
+      "installed_name": "microwind-password-generator",
+      "title": "密码生成器",
+      "description": "当生成安全密码、创建随机字符串、管理密码策略、验证密码强度或批量生成密码时，提供全面的密码生成和安全管理解决方案。"
+    },
+    {
+      "path": "tools/performance-monitor",
+      "installed_name": "microwind-performance-monitor",
+      "title": "性能监控器",
+      "description": "当监控系统性能、分析资源使用、检测性能瓶颈、优化系统性能或生成性能报告时，提供全面的性能监控和分析解决方案。"
+    },
+    {
+      "path": "tools/port-scanner",
+      "installed_name": "microwind-port-scanner",
+      "title": "端口扫描器",
+      "description": "当扫描网络端口、检测服务状态、进行安全审计、网络发现或漏洞评估时，提供全面的端口扫描和网络安全检测解决方案。"
+    },
+    {
+      "path": "tools/regex-tester",
+      "installed_name": "microwind-regex-tester",
+      "title": "正则表达式测试器",
+      "description": "当测试正则表达式、验证模式、调试正则表达式问题或优化正则表达式性能时，在生产环境使用前测试正则表达式。"
+    },
+    {
+      "path": "tools/security-scanner",
+      "installed_name": "microwind-security-scanner",
+      "title": "安全扫描器",
+      "description": "当扫描代码安全问题时，检测漏洞，分析安全。识别代码中的安全问题和漏洞。"
+    },
+    {
+      "path": "tools/sql-generator",
+      "installed_name": "microwind-sql-generator",
+      "title": "SQL生成器",
+      "description": "当生成SQL查询、验证SQL、优化查询或调试SQL错误时，在执行到生产数据库之前验证SQL。"
+    },
+    {
+      "path": "tools/stack-trace-analyzer",
+      "installed_name": "microwind-stack-trace-analyzer",
+      "title": "堆栈跟踪分析器",
+      "description": "当用户遇到堆栈跟踪、错误日志、崩溃报告或异常消息时，分析堆栈跟踪并提供调试指导。"
+    },
+    {
+      "path": "tools/version-manager",
+      "installed_name": "microwind-version-manager",
+      "title": "版本管理器",
+      "description": "当管理版本时，分析版本号，优化发布流程，解决依赖冲突。验证版本规范，设计发布策略，和最佳实践。"
+    },
+    {
+      "path": "tools/yaml-validator",
+      "installed_name": "microwind-yaml-validator",
+      "title": "YAML验证器",
+      "description": "当验证YAML文件、检查Kubernetes清单、调试Docker Compose或验证配置文件时，在部署前验证YAML。"
+    }
+  ],
+  "files_sha256": {
+    ".gitignore": "a218eeec146b4d084bf04570820b6947d690130fd372fc0cc2b10483d50c0f1c",
+    "COMPLETION_SUMMARY.md": "1caba8e125204d24ffe704f4860430470c3990c8e0d8fbed80508c04e0c35359",
+    "FAQ.md": "1654a786d3a0b8f0bcf64857db4cc28cab7e3071ce084159e5f08f277a5f1824",
+    "README.md": "8aee229e76a0c067114605ad4d8756839e0be184f7fab771b6dd755b24f3c4d2",
+    "SKILLS_INDEX.md": "86785ce44b33a71b3df5057a8ea632d9875228d2f794c1a97ca9da7ad35ce12c",
+    "STRUCTURE.md": "57a30c20579a3ed1f246efd41995822ecac7413d954b96443460833df8ede075",
+    "backend/README.md": "cc46eb22735488a42a74f362ec1ec4c31c9c23f65aeb69a4dda5fe1e03dde244",
+    "backend/api-validator/SKILL.md": "6a104db9bc516fe6a2ea6de0efdb3572f6f9ade6321363c19ea3cbde1a18237e",
+    "backend/api-validator/forms.md": "1311dc272d8db03d5d4acaece2c43c60083ffc4e85386faab7068a22bfc8d229",
+    "backend/api-validator/reference.md": "dff208a3d6836774e4662fccdb8d09a286777fcbd3abd86aa706c31cc5d31df1",
+    "backend/api-validator/scripts/analyze_api_validator.py": "fd49db091f3465ea82f74f4da675f20cf506b4d00b35d5ef7fec7e041064e939",
+    "backend/api-validator/scripts/validate_api.py": "b81a178533bf012271784fe2c865bf29a5c1c4912a02433cc1a14ccc00868ad2",
+    "backend/async-tasks/SKILL.md": "1b1550e4e77593991a7053bb4c5c7496c21645ce89e9d484d72ec30505e4d3b4",
+    "backend/async-tasks/forms.md": "815ca5a65736d96f42c69457d9b3797fddbe8b67270c8a5c66b146aa23a24b63",
+    "backend/async-tasks/reference.md": "176bc8e0236a15511dd6d544cb2f018e91b47c92e89d4e8ddb9f3eb5661178b6",
+    "backend/caching-strategies/SKILL.md": "8fb6fd96eb730c4679e3a2b82b78244c9ac2a8d17be117d23212fb0b2399177d",
+    "backend/caching-strategies/forms.md": "5497922f18490fffa602842617815fd9b7d46130a3fbaf5e8ac06ec59afa2ba9",
+    "backend/caching-strategies/reference.md": "9ce5b1c99283b2602af1a24b190123e3e024c74ea07a857dd89fca1688e28537",
+    "backend/caching-strategies/scripts/caching_strategies_demo.py": "4f426fd559625da9b13082a088d9830d4b032f394e786bec2a2db692f8b2687f",
+    "backend/data-validation/SKILL.md": "f59f7e83458287751fbeebb5e04e24467e51729ba6093ed8f33e7b0630432550",
+    "backend/data-validation/forms.md": "01357c6ab05e9ed774bc4f07bc904fe09082b6d0dd35d703671965d771b67b07",
+    "backend/data-validation/reference.md": "fcd2b76c4404c6281b532c57ed47eebf78d186a91703f2f2cd196e55e0c99fad",
+    "backend/database-query-analyzer/SKILL.md": "181f44a6d7795b8047e2fca06638239f4f3959f1e80c5f299e2dbd9f03dc3b6b",
+    "backend/database-query-analyzer/forms.md": "6c802428ab31e2ae83e673604bdf0b10bb016c27612a5d0cf2cbbb02ec37ace1",
+    "backend/database-query-analyzer/reference.md": "9e9a20e24197167ffefd0369fef621e3525f9466dc41256ed6afc1ac69dbaf43",
+    "backend/database-query-analyzer/scripts/analyze_database_query_analyzer.py": "c1df34a473cd0701474e6b0e1ab17bacb7575501700828a96566f67f17efd125",
+    "backend/database-query-analyzer/scripts/analyze_query.py": "af791c16752b607afe0f9ab11f977a51f3ce7a20dbeee316d258cd3579ed0815",
+    "backend/error-handling-logging/SKILL.md": "56dfc5f2f0f136b74fb93768b16709efc8a44ae5c71673a84c4fe68d01c18126",
+    "backend/error-handling-logging/forms.md": "9be22dce9c19d818931da65a6505818fdc9ea32d569891ab152e8113a69f37cc",
+    "backend/error-handling-logging/reference.md": "c3b2e19bd04b975e3977a1534b62166401600036f56214ddf8dcea14332d3270",
+    "backend/file-upload/SKILL.md": "fad21b4f26e5ae28e7449ade39e74fe1b3aa2d1b1cd1d2e704cba21ddd3fa8a9",
+    "backend/file-upload/forms.md": "fde5cfd5211836ea138aa5cc5ee6d68cf8b3e714c44e8083a83c608c8fbcd628",
+    "backend/file-upload/reference.md": "ad0f12756da1198c3b8848b851697bbf146b0e88a1e2cdd346d4122a4fd3a2d7",
+    "backend/graphql-api/SKILL.md": "dd389682f143b21199e89bd92146f37167599a7edcb04906976f9e75fdf71710",
+    "backend/graphql-api/forms.md": "516069cabcb5aeff832650249bae35687473d3d39159d23be7996420f1dc811e",
+    "backend/graphql-api/reference.md": "1a68bbaa6bdb2fb5e83003df5fee94f5bb51d411882d005c501210425f7e62a1",
+    "backend/jwt-authentication/SKILL.md": "d2881165f89a953f43a4eccd2b78e4bc8dc9717d8f478de091a7ed68af753baf",
+    "backend/jwt-authentication/forms.md": "e4618da62d80378631b3886b58c7728e1660d20390e59b8f81f11737d34e2934",
+    "backend/jwt-authentication/reference.md": "f8d3c3e09502ab8b5912a8a74a883934e56448edf1782feae7c225b3567eac04",
+    "backend/request-debugger/SKILL.md": "8e7a3d1f125f87b68f1b733c4984c72480e1ac6c41fcac0f9d90a15e940494fd",
+    "backend/request-debugger/forms.md": "2d591d9d92e6c7e90c39ddd687c413146b4c25194c57cc5942fd0fa8158163d0",
+    "backend/request-debugger/reference.md": "87e50473a8c14a6bd0428d64bac5dd677def71a9d4ff56de2c96e8b14fc22013",
+    "backend/request-debugger/scripts/analyze_request_debugger.py": "f31983fa0638882145a340043d3dddc64bb24d1f531d01d012b176385a0c1786",
+    "backend/request-debugger/scripts/debug_request.py": "6ac5d440d083934a91d6f81a4d02a04945df23c64eb382cc8dfdf43acfb11c05",
+    "backend/restful-api-design/SKILL.md": "adf8f3eae09bbf191909d0423b69feaad1de2a2eefccdcd8263efc05dd91bba2",
+    "backend/restful-api-design/forms.md": "a7c9fbf2c71443263680689c4ee8fff0da8004ba1d044e575ce73c49d1930dbf",
+    "backend/restful-api-design/reference.md": "257e433d5ff112f4055a34ec0d931803c1c53fc336437e7fd6d272b5d9f17441",
+    "cloud-native/README.md": "2d4562bdc0950da8cecaedb5f60dc16e0b3eaefd9f720c980ad85dc1545adbe3",
+    "cloud-native/cloud-config-analyzer/SKILL.md": "2f7cd42c259fad6d4c39a4dca6bb88a71a0af5102a22cc93cffe02311c75f1f6",
+    "cloud-native/cloud-config-analyzer/forms.md": "4d06861581043f4dc566b5f579e3d19464c176c1cc73f78194c02320aa05848d",
+    "cloud-native/cloud-config-analyzer/reference.md": "3b938ddb319469bb3c4e949b80215fcc4237f9710b7eda20bb6fa4fa78d7617b",
+    "cloud-native/cloud-config-analyzer/scripts/analyze_cloud_config.py": "d911a9f28b4c1c10ca81eec5cd79bf197b01289459defad21f36ae8ccfa8ee2f",
+    "cloud-native/cloud-config-analyzer/scripts/analyze_cloud_config_analyzer.py": "ade48f805c84d42ea279b668ea5c2f5e028c07eb492ccd0bcbf26ff7e1688ca0",
+    "cloud-native/container-registry/SKILL.md": "e9601868914c9a41477208fa474681c159c5a61ca34a62dc02ee1c8d667b3881",
+    "cloud-native/container-registry/forms.md": "f627a06d58d8679bdded2c2cdbbca082122a04190c8ebbff9b9b931323f3dbc7",
+    "cloud-native/container-registry/reference.md": "2e09bd9d175a877aa2fb477f38d955e2e8081ea1b522c45a20b6fd8f7d7b5ac6",
+    "cloud-native/docker-containerization/SKILL.md": "7d772a4f29abe2054e714619e3ed8a5fe33b3c8d8a7326a3dc436ba1ffc9c276",
+    "cloud-native/docker-containerization/forms.md": "e54bc89a518f1a65b14418527796efa817644dad37007b5e80f3cef113b3b422",
+    "cloud-native/docker-containerization/reference.md": "94cde2d5a885522638b932ab0d2474bd06e313cf0e2325f2e81a37e8de3f387b",
+    "cloud-native/kubernetes-basics/SKILL.md": "dd087096e8713b97d7a0f13c63b965825ad655e5b220af2b3828edb8abcf3b6a",
+    "cloud-native/kubernetes-basics/forms.md": "f31ce676cd7254fe7941d28fdae9ac43a8d70df6828f06fd9343c75866842ea4",
+    "cloud-native/kubernetes-basics/reference.md": "9d15454ac03662fcdb1b3e173bc73b4169fbc4bfd8c5e8505192cc8aaf8e8929",
+    "cloud-native/kubernetes-validator/SKILL.md": "8bbb394784f3e873e875abd028eae91e0f06546f57c0d8a6d5e5c7bcd6ced4d0",
+    "cloud-native/kubernetes-validator/forms.md": "b89d16c175a7751f00cf7bcb31b218f6f6271e8e795e4d5daa867c5ff5f260cb",
+    "cloud-native/kubernetes-validator/reference.md": "fc6a519ba4a3c0d35b46b2e2869f3278ece2088addd1eea10ddd25a5584fb3ae",
+    "cloud-native/kubernetes-validator/scripts/analyze_kubernetes_validator.py": "8321dc10f3b56383f10a6d9a7d14dccf2b1b19eba43037876d85c618503d19a9",
+    "cloud-native/kubernetes-validator/scripts/validate_k8s.py": "9e69dbe482e96a135066506bfc466f18bb681440d807e8749e04d90459a46c42",
+    "cloud-native/networking-policies/SKILL.md": "85c9da44c5da74c47adae81b2e6237e6dabbe62653b6f882df7c19d2b6346823",
+    "cloud-native/networking-policies/forms.md": "9843ce997f408d547c1354aa4d2e4d353e786cb744efe76f5d6874d29a7dcd02",
+    "cloud-native/networking-policies/reference.md": "253c80c02e9aa613f9121fd1e8308cc5c3e27cfe8ea7a38fdfd2b6c76ecd1638",
+    "cloud-native/serverless-functions/SKILL.md": "d815f00d9c0b878d562e6c154b1a8ecc539090516203cb6f6a5ae3b9e958997a",
+    "cloud-native/serverless-functions/forms.md": "49b8f162d4c4a330553a10db96d4214e4738ea2ec48a0f066d57a9ce4378cbaa",
+    "cloud-native/serverless-functions/reference.md": "890c103969942b1cc2ece5b502daf16c28ac864a82f4a825a9724d31f19eb0fb",
+    "code-quality/README.md": "f6bd2bea00798aa325b60fa1be1900a6ef784dd82903d4f863658020cd757553",
+    "code-quality/code-optimization/SKILL.md": "567714981a2df3d0c2c0cfbf6be272be6029457abddebcdab9749b2ca2ae0b46",
+    "code-quality/code-optimization/forms.md": "776c295ab93c9fab0b704ff929ac9aabecb747a9e75e01b26b09af5ecdf90995",
+    "code-quality/code-optimization/reference.md": "ccf13d67b7a4528aeb630d47b1d5f53b0a30211488b9920b708b371f6bb7fc9d",
+    "code-quality/code-review/SKILL.md": "d4b18ae2025a2a356ea6e6cf6a8bc09c16c67f9dab726c87568a4db689f4b6f1",
+    "code-quality/code-review/forms.md": "13a43101250d88bba010abd68ef509f6c4f1e798acfd3bd1723c4231856a6d5e",
+    "code-quality/code-review/reference.md": "2ab3405d94d9860eddd871040f52d0fd10faed951725e67d2e1276a6ac871ed6",
+    "code-quality/code-review/scripts/analyze_code_quality.py": "ce4319184264fc98304b5af021dd473d1457ffacbc89602a396e4df440fb8dc5",
+    "code-quality/code-review/scripts/check_security.py": "b206e0183f860a8ea5b2352cf8b26cf5d5ddf30722e415f2c1034bf994ac98f5",
+    "code-quality/documentation-generator/SKILL.md": "87d855af4d6538b54c5dc6e9578c7b778b899ee111ee0f3c96cf8fc063f46a62",
+    "code-quality/documentation-generator/forms.md": "6bf7d496ae97234471541a0fbaa2d9364512701a74a8c17e4a6012f9184fcbdf",
+    "code-quality/documentation-generator/reference.md": "dd17c50a89263fba866273784464b28f90024081cabdae7611a4383d080687e0",
+    "code-quality/performance-profiler/SKILL.md": "023680af9ff20021621a8604fcf7facef6387498ec41947ef486feb94cacf581",
+    "code-quality/performance-profiler/forms.md": "5a4da18031773823e51bddc01ff2236453bfb4cb37e130e81e5d3b143b5869d5",
+    "code-quality/performance-profiler/reference.md": "3907126d2ee258291e7a92892a43a3a3b1be30b09c06e8a1b7f396b3ce63cecf",
+    "code-quality/performance-profiler/scripts/profile_function.py": "54fb588bb55297753a52ec1053f391dbbd256c3111b8220fe0441c2e5b24d0bc",
+    "code-quality/refactoring-patterns/SKILL.md": "fd37af93ab4da4e3acb0e821c21a40272b7d8d2f576cd58d1c6355271dc00434",
+    "code-quality/refactoring-patterns/forms.md": "8e6147ec1aed1b899e770af989836e6dd04d6d2c9abf47a010702cf57395a733",
+    "code-quality/refactoring-patterns/reference.md": "8f1e3934fb1553af19b738699bca591739afb304d5244863897cf32e71477f2f",
+    "code-quality/test-generation/SKILL.md": "d8ae827eb0a5c40155dcc4a831c96d1fd5da3fc2e751b0e6afc4e680e16732b3",
+    "code-quality/test-generation/forms.md": "824bb015279caea4e5b8ee880547512758c41567102fc277b5fc8f33ae6c19aa",
+    "code-quality/test-generation/reference.md": "ec6ca4e13f518be3b571bc8edbef93020453ac34205449e85189f0c0183df709",
+    "code-quality/test-generation/scripts/generate_tests.py": "2791e29bfe7d47a646ee86d1df305491006f5d56e410d24b059fe269fb51f269",
+    "code-quality/testing-strategies/SKILL.md": "e16a5e61579ecc47c151926a9d9f09a95c0422c5ca5c5056eb1e17a4cbc0352a",
+    "code-quality/testing-strategies/forms.md": "758b586ee4402a1c85fd0390e3e3410cf20ba3aea4007be8487a5a78fb20ada3",
+    "code-quality/testing-strategies/reference.md": "bae45af2fcfcc2160308959bfb7e8e61fdf80d8884caa6267b8db608690acfc3",
+    "data-engineering/data-pipeline/SKILL.md": "1456f993c68443c89295ce278099fb981457a0401dd8e8a9c5b2bd6cdc59507a",
+    "data-engineering/data-pipeline/forms.md": "cd49d403b30cb16c5e61545dcc651f4deb23b3dd7f38d3b60e0f4a85f0539370",
+    "data-engineering/data-pipeline/reference.md": "cf924fae754071187103022aa5d9f326b3ae5f7fa67eb84bdddee9a3e2220e33",
+    "database/README.md": "4be6649c5ec6c3b9cca044bde1dd4ad508a2b38f4dd5e621126755b1b63841d6",
+    "database/backup-recovery/SKILL.md": "f75225142f87909be63158b306b0c815d40ea1ccdf41999c9405fb26722b6a55",
+    "database/backup-recovery/forms.md": "5f7e00a049d6b57e07574d332b8f591572bffdaf5365c5688d824a60714acdf8",
+    "database/backup-recovery/reference.md": "a2c3f00dfd4d6fb22fdc3f51f73e8eefa1b94165f6163a5f9f7aa9eec93ac882",
+    "database/backup-recovery/scripts/backup_recovery_demo.py": "031cdb9d1775ecb5a2918007c6a4d8bce4f82300f91c3f3e0e4d4371d338a88a",
+    "database/connection-pooling/SKILL.md": "478d334b9adcceffe330445f3ce5b3a6a20dc08423ee54cf2693668e61f74f5e",
+    "database/connection-pooling/forms.md": "698bbdef5ef519ccbd12b12138ff1a4dbf9436d20c314005a45e8bb47fcd5752",
+    "database/connection-pooling/reference.md": "2b873db230ff1d03d5e71f69a7a2fb66544a1420f7f741f0e150250ff1a5cd59",
+    "database/migration-validator/SKILL.md": "d0193b821137e60eb4da5b837af5887a42ba6cf8dcc20e51b7650ee3c4de213b",
+    "database/migration-validator/forms.md": "98e5510a9ec5cc610054a5e2c61340c37cccfcbca885f2e081b472d69e2ccad8",
+    "database/migration-validator/reference.md": "4378251619fd4325ab09e95cbb1b23ac9155bf6b32712d629a8be1e1252c15ba",
+    "database/migration-validator/scripts/analyze_migration_validator.py": "e7dad75db652ce8e9593bcf1c168a5431a4696e73525a5773ab36fc6e27a51c0",
+    "database/migration-validator/scripts/validate_migration.py": "35bf788366a64ec3f7cb48cf90c965f9d9e8a04f31621df19bcc7dcc63cd0989",
+    "database/nosql-databases/SKILL.md": "2ce392507d6d4c25726004b533237ae34be6fffcd8611ff85bbf79d3b693567a",
+    "database/nosql-databases/forms.md": "f8ad93aa35483b1eda2ff700b38da8309d2f61c407a33c2b40ec0e0cecf2aa64",
+    "database/nosql-databases/reference.md": "b5c6e0878e6905955877d5ebafe8d9f8618ce2ef849008fd9d8484d5715dd6e8",
+    "database/sql-optimization/SKILL.md": "0b92a6e22ea836632f76490dc20fb9aacf8376ca536b3b02bae0c602b3648330",
+    "database/sql-optimization/forms.md": "606f152d0f62568d98038661cdcd636e78d18ffc90ec733d8730cc47ad539d2d",
+    "database/sql-optimization/reference.md": "e0dda02f5efe3f6c0de8593b756227cc34cfde15e887d73b3b20ddc4c68a202c",
+    "database/sql-optimization/scripts/sql_optimization_demo.py": "68e1d891a95036f5f04784688cca6bf9c04399dea7a7fca1432abe02747b464d",
+    "database/sql-optimizer/SKILL.md": "4a9d09e278f9684df4a4885a9d0d16521f7fa0e584eec5442eaa4955a3e19564",
+    "database/sql-optimizer/forms.md": "7cd3a3c6e9af15f3588aac9f3b70d650452401e2ef1cff4d30b7327f0296ac34",
+    "database/sql-optimizer/reference.md": "cd544561db625f9cb1ca8d7ee278f6458443a9e9e2aea0ddc3eb933f20e95d44",
+    "database/sql-optimizer/scripts/analyze_sql_optimizer.py": "e6d6b4811476d0bca2d4b57e1ef1bcd090a06d2e35a2121e395cb1fdbe81175f",
+    "database/sql-optimizer/scripts/optimize_sql.py": "ab4f5561520c93c4113a1cd81fc9d719fb2c0fe05f4700a94d3d34a10686d363",
+    "database/transaction-management/SKILL.md": "0ca0f498c1cb7c2bc4f05e8856f98e24dd5fd31651e3d95a6c452b90425ca4cc",
+    "database/transaction-management/forms.md": "954963f9f6331b9fbcf1cf11b2f88b0dc1d8548d4704a769a25b438f4aebd1b9",
+    "database/transaction-management/reference.md": "46a2bee5fe9bf704192142a258b917a331d0cc777060aff740e87b5446c3518e",
+    "database/transaction-management/scripts/transaction_demo.py": "6e2a89abd1861a326c2624e88bec208aad2da42cf0ee9a248bffabf79cd510a7",
+    "design-patterns/README.md": "d79247a2e0c73666b19a369c9a5ef0153d4ac641f08b2f26d873928d5913c7d7",
+    "design-patterns/abstract-factory-pattern/SKILL.md": "42ddba12da4f2daf4631113c2f4ea33667581354e239b52626b161d81138cbe4",
+    "design-patterns/abstract-factory-pattern/forms.md": "30554c2502e20cebc36f961648fe97db3928faf949d710630fb64129ff7d49f1",
+    "design-patterns/abstract-factory-pattern/reference.md": "12e62835a712eb4db72faa2592efd68cfd767a247cc4030faef9334e4c787fd9",
+    "design-patterns/abstract-factory-pattern/scripts/analyze_abstract_factory.py": "b584c03f8ee67c9ff49ff400380e67b83eec01278cd6ac9707b7cb15b4bb7a5b",
+    "design-patterns/adapter-pattern/SKILL.md": "22dfb3a141272547e43c1c0012095bda0a557180cdb647d6d568c4b4347f8772",
+    "design-patterns/adapter-pattern/forms.md": "30c5b6ae78df5aa65e15faaff202c70dc3bc6b4fb472c2656a5a92120308093f",
+    "design-patterns/adapter-pattern/reference.md": "2d3baf6253761b5fdd8e90e4b65cd81eb8b3d5652df4a87891f3d765279c9382",
+    "design-patterns/adapter-pattern/scripts/analyze_adapter.py": "376c95e158ee2b15ee03993d59140b99db1dcccd7128ef804858b43a29dee616",
+    "design-patterns/bridge-pattern/SKILL.md": "d26b1672256c8a8e8e189745c4d631682d7e41ac45095a835343ab60ab8ce513",
+    "design-patterns/bridge-pattern/forms.md": "63b896fd29093204bd1a0be0f66e6ca2f619ec04318c1ecf4e91c84d754eb9f7",
+    "design-patterns/bridge-pattern/reference.md": "5f5b9db03bb54ec243912793b008bcf9eed3e8c1396e502aca2561a861c31c6c",
+    "design-patterns/bridge-pattern/scripts/analyze_bridge.py": "5f0ead12cca7969258e13baf2ef8a5f0bf3d0b478a66c5c80efe8d4a2f1b8d5b",
+    "design-patterns/builder-pattern/SKILL.md": "933a11be613a93265a231e5b58a506b91b0f916b2655b81a409788bad308b5f7",
+    "design-patterns/builder-pattern/forms.md": "9cc112384aa9fea88a6d4ae3d76defd348789399fee2ed1179e553e60aec0365",
+    "design-patterns/builder-pattern/reference.md": "f60fa4bb7c63003fc00a8d24cfc72521a962ed9a5826192a9d1ba6ddd96ba007",
+    "design-patterns/builder-pattern/scripts/analyze_builder.py": "55f39ca52da640f12bc7965b812a76ab9c688724aa56dbf5346c72b5deae65da",
+    "design-patterns/chain-of-responsibility-pattern/SKILL.md": "e9ca1360f1522ac766e199ba219b7765ab9ca5f694e4ee94f68846d2b9252c45",
+    "design-patterns/chain-of-responsibility-pattern/forms.md": "82e85de21b4f4eb75ac96da1be1992550bc63bc530e15ec8530b528bb00e824f",
+    "design-patterns/chain-of-responsibility-pattern/reference.md": "2711550433d2c4fbdd34e349eaed28d386a9667b82e390b0617e857a36d51ba3",
+    "design-patterns/chain-of-responsibility-pattern/scripts/analyze_chain_of_responsibility.py": "e7de3facb83d101c6c373eb7ad915dd0976319cb4d2a3fe80acfe4c770bf9adf",
+    "design-patterns/command-pattern/SKILL.md": "9fbb7c8ad045985a0438f5b4958714a4b0146375bba7b7284cc07c638828c68f",
+    "design-patterns/command-pattern/forms.md": "7867c8050400494e39d51ff05179af062b2e4661e3d46e2b3de1769a2374265c",
+    "design-patterns/command-pattern/reference.md": "a22664528c0e330f2991ea4c3f06d64baf0bc8acfd889f17c24ab5ac20e5e525",
+    "design-patterns/command-pattern/scripts/analyze_command.py": "13dc7688af61204e711a4ca11e7fbbce8c8227660d3c7b19c188130355af190f",
+    "design-patterns/composite-pattern/SKILL.md": "c63248293cf575327e7e5e610ea5ea29abb2819da3f21ca27ae140cb91cc0074",
+    "design-patterns/composite-pattern/forms.md": "19d367037fd5ac380df5ed8718fad27fda441146388644d2c10e908209c9ae2c",
+    "design-patterns/composite-pattern/reference.md": "d02c80dad021a1f5f00ed58e15672e854b7eed1b4940479b92fabb1ffcf48f8a",
+    "design-patterns/composite-pattern/scripts/analyze_composite.py": "dbfe3a3c22acb7bf9a35251b6d4e7e3b1ac0197dd512ee7de6873161d91c707c",
+    "design-patterns/decorator-pattern/SKILL.md": "f851fd9ef00689c78f5be7935ff6775972cc3c616f0ca3aef0b5c2c7b4286565",
+    "design-patterns/decorator-pattern/forms.md": "c34308ceccbadbcfa3a5e149cff77ae26738a8b8c7447947840d80e932a7c65b",
+    "design-patterns/decorator-pattern/reference.md": "b2707d568c0f787426082ac7e3a0bfdaaaf4193944e4720dfc2c3590fa12a4db",
+    "design-patterns/decorator-pattern/scripts/analyze_decorator.py": "3a2bec7c37a0d293e04773f3ce63fdf040aba4ea44dbdca627220fa68b74966a",
+    "design-patterns/facade-pattern/SKILL.md": "f422fd8ba223c380c4b8492f92236cb5ec63fb6b1be6d262be2368fe20688cb4",
+    "design-patterns/facade-pattern/forms.md": "78b9ea1d258514c1d563e5a8bf147251b2f9b19f3202c05539f9ef461fe9c2c2",
+    "design-patterns/facade-pattern/reference.md": "d2a4a4929168a914368f2b9af5f620b0b59d94159d646483f2a46b36317236eb",
+    "design-patterns/facade-pattern/scripts/analyze_facade.py": "49afa95f17bca12629ca3c03c03382cf7b335af59fae313480d14dd082c977b5",
+    "design-patterns/factory-pattern/SKILL.md": "152c51f2154ca8addbf6c33142776e5a63e09dc4a45251d20c60072b6dc3911c",
+    "design-patterns/factory-pattern/forms.md": "20c3ab1cd1ad5e384f44114b67e2caa4cf084eeed483784305c734eb50471c75",
+    "design-patterns/factory-pattern/reference.md": "5ced375707d8f35fc1d108e33fffd6186d68a5a8297a283f089b00cab49bac70",
+    "design-patterns/factory-pattern/scripts/analyze_factory.py": "d4a4db5320b0fc7936fe13b6f660ed9fd546843720ca25095b3c03423876a1c6",
+    "design-patterns/flyweight-pattern/SKILL.md": "a6c014a24ff5f1388bbb5dac71fb90517e81a7b02f9d36f30c5e4a4fdffa9242",
+    "design-patterns/flyweight-pattern/forms.md": "d9c4189815f8991258a73742447b01b108094abcd98576d04bb9487f92f80e6f",
+    "design-patterns/flyweight-pattern/reference.md": "5b30cf7060d390dd14d44aa979e43c71d12122ef1745f190fc64e25d2131c817",
+    "design-patterns/flyweight-pattern/scripts/analyze_flyweight.py": "474affbe8b2681cd55d87fecd24c3ad5895454fafa20a23bd226afe272c88fab",
+    "design-patterns/interpreter-pattern/SKILL.md": "ed719562012e76844a5c864d1d857e0c31a6fa7658b33ba97fa7f628b08b1995",
+    "design-patterns/interpreter-pattern/forms.md": "cb18559a90177512bfb8ad1fbbb08baee279ae5c812695953630fcd507d241ed",
+    "design-patterns/interpreter-pattern/reference.md": "b0dd3114cce2799570f9aac54801b0d47a666379d70d3d5146e0bc6253f3006f",
+    "design-patterns/interpreter-pattern/scripts/analyze_interpreter.py": "21238943bfbbb2ffa31abb8d12849d3265b8a60f41af2218d5dd97fd355a670d",
+    "design-patterns/iterator-pattern/SKILL.md": "52425d79407ef6179f6c8022e9d2d64df8d8c617e7dccc741b666707a9b1884a",
+    "design-patterns/iterator-pattern/forms.md": "9db0aabb5d1f246d04bf92a7d11c8400ddc6575e1cbc784de3f28f4858f430d9",
+    "design-patterns/iterator-pattern/reference.md": "ddef5a0750b2a7235244b4a63135fd27b53b973afae0833932302e38129f4a1f",
+    "design-patterns/iterator-pattern/scripts/analyze_iterator.py": "d0693a8391d525369e6c7d32edb98a58533145e3f2b356562b1639c931c3d400",
+    "design-patterns/mediator-pattern/SKILL.md": "658d067675f9609f0919cd52c9b8feba5ecd4e4e8836514ed849da4367743eed",
+    "design-patterns/mediator-pattern/forms.md": "3a17775aa44779f65effda8668d45b4a6b367a7008c283ea0e48c4021b885546",
+    "design-patterns/mediator-pattern/reference.md": "2b21170f3028d4184ed9032da4fa8f295f6672475a96d675bf0a414accdc0056",
+    "design-patterns/mediator-pattern/scripts/analyze_mediator.py": "34a8a4d59dc04e52766be390c962e52db51227ad1e0ca738fa93bf85cfb647ae",
+    "design-patterns/memento-pattern/SKILL.md": "ecf0290a7ee9829d229e65ead8a17e6714f3597e58840fd252f2b7b8014b845d",
+    "design-patterns/memento-pattern/forms.md": "3a17775aa44779f65effda8668d45b4a6b367a7008c283ea0e48c4021b885546",
+    "design-patterns/memento-pattern/reference.md": "7c9791bc20dda91482011a9e6369f60d2c33ced520762ec0a63e200a103625ce",
+    "design-patterns/memento-pattern/scripts/analyze_memento.py": "28399ce7f739aab5197f034ce6955011b37c51bdd4a103ca8b92d9869e0ef676",
+    "design-patterns/observer-pattern/SKILL.md": "ba2fbd004938d96fa248847ccb3da3e2cb8c97fabfb3b071fbd8cd99edb1fe87",
+    "design-patterns/observer-pattern/forms.md": "c981d960274a0cda3aa2e640aa1a1425ea59bc2a8e7e4e5a2c5d0b43305db6fc",
+    "design-patterns/observer-pattern/reference.md": "b7bdd4c405bf77e6f6db9bf911d2a64c76e72fdcda4ad390fdccd1197930ef57",
+    "design-patterns/observer-pattern/scripts/analyze_observer.py": "6a026c2e12d46a230e37ab2eadc507608cfb6f849cab40e19c192b9cf1f28daf",
+    "design-patterns/prototype-pattern/SKILL.md": "058ed003becd88c6894cb1431e20276da8e96561ad93f94562d9003988195cee",
+    "design-patterns/prototype-pattern/forms.md": "1994cdbf3051572edabaa75fcf9f88fef0f5945a90ae892d29797a2f3fb16a44",
+    "design-patterns/prototype-pattern/reference.md": "d29a24b97b3973bb2f0dbbe5b66b3fb1115687e7c4f5920fa4c43085146c2fed",
+    "design-patterns/prototype-pattern/scripts/analyze_prototype.py": "78e08e1831a2fe625e545c10a8112a15a0f8766b093b0f611833f370e2a80462",
+    "design-patterns/proxy-pattern/SKILL.md": "bf66560fe8a5419268193c7453a9ba81bcec368230de5ab5a1f947d3926abcaf",
+    "design-patterns/proxy-pattern/forms.md": "e1aa6827b197d1f71cdad3265136327347bda3ad87e4e55f146f655f0702f0ae",
+    "design-patterns/proxy-pattern/reference.md": "02338628056dc7e5b645af3f952800e8317f4f45922448e88abc83c9b4976549",
+    "design-patterns/proxy-pattern/scripts/analyze_proxy.py": "7a3d113c4b2a9f7abef82a6315a03c0a74747b27a8e492b5c2cd6b9524c25eca",
+    "design-patterns/singleton-pattern/SKILL.md": "27d30e4b4a730658e9e6a3a9430caf83a2268f77cda8d7f623c82b77ef8dc0ea",
+    "design-patterns/singleton-pattern/forms.md": "ba0d3cce056df617dc03770c9587e5212f9cee4c5baee37b51be33b213c0b666",
+    "design-patterns/singleton-pattern/reference.md": "aa24a8247b7c4e75a15301e8272f4ef2cc7bb1e239672471f083d82d9377b7aa",
+    "design-patterns/singleton-pattern/scripts/analyze_singleton.py": "82a60e020ae01a228b1c1e3520b7d860f17215df6d17e2d9462fb1819f74a8d5",
+    "design-patterns/state-pattern/SKILL.md": "54b609d77e5e2c45d5f3fffacc7afe778a8c140409a68c73afe23d24d198d245",
+    "design-patterns/state-pattern/forms.md": "930617600cd6f61617ec7b32a3231ac5afa40b24e16b25fc17fb1c83a8781284",
+    "design-patterns/state-pattern/reference.md": "7df585d038009ebacf346a7e7606965428b457596df1e53666f09ed6b3c74445",
+    "design-patterns/state-pattern/scripts/analyze_state.py": "9611fdc55c96e0b14f5bfdcfaed6d9fc862abf5f43314e9f39d155e904995fdb",
+    "design-patterns/strategy-pattern/SKILL.md": "bbe33a7bf7c22bc683e041e7550c14a922564b93e87973c6e1aa2e9e29e30ab9",
+    "design-patterns/strategy-pattern/forms.md": "2eb46f96e62b56445d8594500b22f850f1a045685abe2363518f4fba392c1c8c",
+    "design-patterns/strategy-pattern/reference.md": "08a6cf5848003530554242a7858c7f53a6e3f1cb98f5835f94a57a62cf95436b",
+    "design-patterns/strategy-pattern/scripts/analyze_strategy.py": "687d9da945e8ffad05aa32d5af304e08bf643588546a27b3fb802a360d535708",
+    "design-patterns/template-method-pattern/SKILL.md": "8afbbd1850f62f4515449a76b2c3fd743eb0776d10814c2bec34af7a88aff6cd",
+    "design-patterns/template-method-pattern/forms.md": "7f9606a7ca3063f846c083d9dd5c2a040a692625c628ad52c8dba44bc532baf6",
+    "design-patterns/template-method-pattern/reference.md": "2e90874544a2e56449b391e1123fbdd47dfbc46904968dcbd59cb812bd52fc02",
+    "design-patterns/template-method-pattern/scripts/analyze_template_method.py": "7d27abb9433fe887c0789c98e89725eb894945ff6b630c919712f7a972a5db95",
+    "design-patterns/visitor-pattern/SKILL.md": "62250b0680cc04e784e1846611c456690f1294683c64af1c8e1f0fc4dde6851f",
+    "design-patterns/visitor-pattern/forms.md": "c925001f8e59d7e6740dd6c32d1a3851185fe162a2b41079cb851e99f27ba5c5",
+    "design-patterns/visitor-pattern/reference.md": "ac81ccc42063b6d180f64ccc9d2cad7ceb4f82a0d1fbafe099fdfa2b732be25a",
+    "design-patterns/visitor-pattern/scripts/analyze_visitor.py": "79e36a5e140687e0c9253062e4fe2be49215b4c0eddf3a60dcd3c46fbc3d35fc",
+    "design-principles/README.md": "4edba4b52b3e9ce78c0e9f9bfcae54e2a367501a52722c6b79542b69286ff37c",
+    "design-principles/abstraction-principle/SKILL.md": "315852e98d5f8057352c429169b7952d27370899135e4d99c90d2ec6865beb45",
+    "design-principles/abstraction-principle/forms.md": "f240da6d0b4115adddca78a9cc0a0d4cd3c9073d33032757e676d45ba5c26305",
+    "design-principles/abstraction-principle/reference.md": "039d8f11677d8f348f4c9beb37d796d40bfe8cebfa5d56378265c95e627aa55f",
+    "design-principles/abstraction-principle/scripts/analyze_abstraction.py": "f52a9ef77f23576afc4a9fcc55351c22bd2f488faa2507b89103d104d6d11677",
+    "design-principles/availability-principle/SKILL.md": "810fa63392f2e9fac194ded5cca6ea8c9969e6399a9955fa43e1cac03c015cc2",
+    "design-principles/availability-principle/forms.md": "8f21565f0d51ad8edab2a55e48724077cb624a4391d660d50dd1bc013433becc",
+    "design-principles/availability-principle/reference.md": "75551a75853de2f98c580c33de2479ba482ecf932ad5ec1de51b994eb0b551f9",
+    "design-principles/composition-over-inheritance/SKILL.md": "d65418ccd867fd4518b29ca3dc62da86004c5710815c9ee237ff396ebceaf208",
+    "design-principles/composition-over-inheritance/forms.md": "50456a679f080c9f3f22b257578e87a045ef98cf08ad057e7dd928300d6d0a00",
+    "design-principles/composition-over-inheritance/reference.md": "a252a7be9cb13ca0b413d2ea45b2b0b42e42e13eb831b41a4ed0676e811a6ba6",
+    "design-principles/consistency-principle/SKILL.md": "d44f5df4a98ed3ed2d0a664d011fff74ef77af1764727aac89399365d0f85592",
+    "design-principles/consistency-principle/forms.md": "de118ed484512aae84f8a5004027ea000da74e19245819bdb60530e3dd3db093",
+    "design-principles/consistency-principle/reference.md": "08963ccadbe84961ecfed70ac310b77136974290be21888db3d9bed4080d0f33",
+    "design-principles/dependency-inversion-principle/SKILL.md": "00c78a72f97de4b7e32c5e45aedca2bab3cb46cd64601786444dc3bf528c1d31",
+    "design-principles/dependency-inversion-principle/forms.md": "d7de2f9bc16f8e137a2d52603da338659d2533415ac80032e5f5baa752490421",
+    "design-principles/dependency-inversion-principle/reference.md": "0b4e26b4ccae3df47129737a9396abddf57134d6f83ce6422121b53199ef99d9",
+    "design-principles/dry-principle/SKILL.md": "54f670bc6473d17ace23f523e45de693a57c047caa9c4f96bea5c8b5ec4b246c",
+    "design-principles/dry-principle/forms.md": "0cddf05397113290aadd26e7ec025200cd3a750bdd734e7251271b263b60cd65",
+    "design-principles/dry-principle/reference.md": "40163b5b5f6516a7400524c9b30553ce9e49a20470a9e7c4d7a459c6bea21210",
+    "design-principles/encapsulation-principle/SKILL.md": "7a4186b566d0f1c4a4ade69d61a0f873a89f22129bb79b827c6bda6ba197f9c7",
+    "design-principles/encapsulation-principle/forms.md": "1f1526fdbc03a574802265a870cb3211a20ec138ed043a3d9c0043c78df9eed9",
+    "design-principles/encapsulation-principle/reference.md": "23cb355b6ed59a4c9d3eaf92709f2cc280ee0598d4ca365fcafd7fa9e69220db",
+    "design-principles/fault-tolerance-principle/SKILL.md": "e0e0b184251936f89732fb99c7c9a3f99d65a3bb2caccd77ea2fdcc4678fbb2a",
+    "design-principles/fault-tolerance-principle/forms.md": "d2c9d6d5745fca5fa8b6ec5bc23fae86e3b598f5183ba27dc2e3292dce6cd581",
+    "design-principles/fault-tolerance-principle/reference.md": "7efbe0096c7e2a40d6d1b2bb3568d5b1764d19e9448c73e091ddc99bfdfcebd1",
+    "design-principles/interface-segregation-principle/SKILL.md": "cc5437b7beab350f1a42abe49aa3ac2d5ce646d9efc8693a3fc552097c609f8a",
+    "design-principles/interface-segregation-principle/forms.md": "fdff3be67e381245803980260b5dd1c4b2cc18d19eeb62b5dd788c9bb6d23afb",
+    "design-principles/interface-segregation-principle/reference.md": "0beb91b4e0be95effb3faaedbac7802d5dac2d4815b4bb6d87b4b469fe037f99",
+    "design-principles/kiss-principle/SKILL.md": "eee1e30e69fd302c0d782beeca2cfa931d952da6895e030fd1ccd162ee1238f5",
+    "design-principles/kiss-principle/forms.md": "1627c1409f7f5f42dce98f9820b8d21efec45d52815411f2327fae624b09d40f",
+    "design-principles/kiss-principle/reference.md": "20ca797bca7774b71b65be195a14deeb9dc2e4228b4c268d5dc8643d0991a8d8",
+    "design-principles/layered-architecture-principle/SKILL.md": "981814bea9dd228444d1bb90773c4578d5db9b5214b7fc45944707bc96d4fcdf",
+    "design-principles/layered-architecture-principle/forms.md": "20b11526a8af75c74081bc19ed321d1a427f234243c39ae3deef8d5d56c6857b",
+    "design-principles/layered-architecture-principle/reference.md": "906c00eb515ebc1452c52f89e67fe96a345ddca79c2ed30c086989170ca959f3",
+    "design-principles/least-knowledge-principle/SKILL.md": "98615ac189c420b0ae6e5ae8f78d64d3dfff68844f5ca3017e6fdcb4535afb31",
+    "design-principles/least-knowledge-principle/forms.md": "63f4ccab61fff49308e078298985363c0602e00579ba361651ec55cf779967d6",
+    "design-principles/least-knowledge-principle/reference.md": "b036b6836000d28c658a866b5797af3e35c302c652f2cf5ecc6fde7c0e6184ad",
+    "design-principles/liskov-substitution-principle/SKILL.md": "fbdf4d7e193438fb371a2ac5f00934584d43f7024658480e5f5c57a3b929b706",
+    "design-principles/liskov-substitution-principle/forms.md": "814bbed288443c08d293678c5a6b12265d4b079d40aa3c2ba9c88287a14762af",
+    "design-principles/liskov-substitution-principle/reference.md": "310808a6b6e81d70f51a5b376796d857ab4b3f6ce669daa315e80675b91174eb",
+    "design-principles/modularity-principle/SKILL.md": "c977c69a1ed7ed2423d676ff225814df0dd2fb5714e3e20164f754167a0f0e9b",
+    "design-principles/open-closed-principle/SKILL.md": "c641c5c292bd3f149b5b257af97b6cd2587b7cd4b0d98efbb8370506bcc442f6",
+    "design-principles/open-closed-principle/forms.md": "9e7f989a845a2cd37de8edd1c2918388132e4256c23a830cf13745fedd9602a2",
+    "design-principles/open-closed-principle/reference.md": "4466fdfcf0dd31f24e0b12a427f70e2c823e4962ca1356392bffae8aaf2df7d0",
+    "design-principles/performance-first-principle/SKILL.md": "71c08cf010eff532892d85c96ac8106e86694494ffc4ba0360753d666aabd88d",
+    "design-principles/scalability-principle/SKILL.md": "860b46923fab79af2ad0b390f05a9580ba099a6697265bd8b82bab79c4a36add",
+    "design-principles/separation-of-concerns/SKILL.md": "221e118e744011f46ff87f426da84bb0e1168fcceb7de95a0d89f5638944a6d7",
+    "design-principles/separation-of-concerns/forms.md": "0448a377a8a9747acff5b4ee8aff523456e2cee6dc78bd6fd3551dd3a540083b",
+    "design-principles/single-responsibility-principle/SKILL.md": "6421f5d026d71dd17d5db745ce5e8277c4c8ea8f484f8d85d24acd64ee6c6dc4",
+    "design-principles/single-responsibility-principle/forms.md": "b9f8f73ab2851521686ac80a72670fa06c97744ab99354a61511e0ac9625c458",
+    "design-principles/single-responsibility-principle/reference.md": "a760bdad39b8bf9e979840858b2b7cd4edac162b66aba8b50df1e49490c6f0db",
+    "design-principles/yagni-principle/SKILL.md": "d64c0c7c55ecb3f7877f8919800ef3a3682c415102cedc19bf108dcd2cd00bab",
+    "devops/README.md": "2e6303daee7a283134a659da861317604cb342e8aa9b17aa037435fa8e595cdd",
+    "devops/ci-cd-pipeline/SKILL.md": "8d3cb9fe12a860e19a2c140379df6304a9a1427553a3fd6531c2dcc42de0e957",
+    "devops/ci-cd-pipeline/forms.md": "ff1022015ed30f69c1340cb3b1b30f4624edf9ad5aedb32ff9362a4e8de6288a",
+    "devops/ci-cd-pipeline/reference.md": "0ea40c9d6623609baf337c38c5a1f17f2f8f4911945c7021b6f81ba8c0c632aa",
+    "devops/cicd-validator/SKILL.md": "9688e4088c3787bef458a2099802c46fec23d044a232a9d32b16808ea229866d",
+    "devops/cicd-validator/forms.md": "6eb674432322cf319feda1cbc1b24e5c15cbcb9be511bbdd58e9c9429d684198",
+    "devops/cicd-validator/reference.md": "08dcea1efb324f3ba469c464d696ae45d26b197152c00249958a1200b3da1bb1",
+    "devops/cicd-validator/scripts/analyze_cicd_validator.py": "e31b09f14cfda551030674de23d65b1dea48688173c69cf6df2600936985500b",
+    "devops/cicd-validator/scripts/validate_cicd.py": "46e1d93c6a94e53c4e98ef1c058390dc06b8dfb6a6033d96407924245fde0e81",
+    "devops/infrastructure-analyzer/SKILL.md": "04eb8d2a7be6d41a8713d31547f4a7687369b0fd56be2420a2433905214393d0",
+    "devops/infrastructure-analyzer/forms.md": "c084ca498557c5ad73e76f1d6f29fb15555bb53a5af95de96195f02991482965",
+    "devops/infrastructure-analyzer/reference.md": "27f8528212c55c42c13cc8183060f09b83ca01f34fcba00a18947bb5ed597371",
+    "devops/infrastructure-analyzer/scripts/analyze_infrastructure.py": "5f406c4822cb41d372e7fb0e7c8d2ef8d461b8d1900c23735286d460a6498c98",
+    "devops/infrastructure-analyzer/scripts/analyze_infrastructure_analyzer.py": "0c2b98c3d3785b6d19d6f22ad615908c1d191c2cf742b6b91c910b847c0e9743",
+    "devops/infrastructure-as-code/SKILL.md": "0a546656ff843c7bf177b4eb5bd60c95b6d57bda8369d3edcf2a93791f5f2c9c",
+    "devops/infrastructure-as-code/forms.md": "ec39d77b6a8951221450475f9f2e89b076c1575344ae6fd218e15c7502103c68",
+    "devops/infrastructure-as-code/reference.md": "7f8cbaeae51c77b6389a6937bfd15aa26c84838f0393c8c89b6c1afdc2b93cd1",
+    "devops/log-aggregation/SKILL.md": "8b47ee898ccac76b3d142e3e1d4ec59cc546213f825151c237cd2a2532cccf7d",
+    "devops/log-aggregation/forms.md": "da8e9f482e32eb22fd3a36f9caca6a366d390012c89573849a06f6fcf8606a88",
+    "devops/log-aggregation/reference.md": "faaff1ca57149832ea78874c5593de6555a7efe4d10cd607b9a7630fff3f6a88",
+    "devops/monitoring-alerting/SKILL.md": "c933f04a173a1c3ed41247ff56e8e25cfe15904213c2070e41c2344679d3976e",
+    "devops/monitoring-alerting/forms.md": "8be6a1477d8187b9ead0dc298b63e38a69fe57c0a54d794163e80c01fd063ccb",
+    "devops/monitoring-alerting/reference.md": "a2ff19d539da2ef69388bbe73dc9317dbb12ee3fd6d7df99e330b0c9b7d98fb6",
+    "docs/1-What-is-Agentic-Workflow.md": "71168442318a207a27358ed4c49274fe7cd854ccdd7fa1b4a94150268fd89436",
+    "docs/2-Agentic-Workflow-Design-Guide.md": "e60d10b22e9a65d7928c89272d37ebf3989745f4df0522341485eefb9732fc55",
+    "docs/3-Agentic-Progress.md": "1584c16a071f8d2eb871d05b010416f53468b57d195743da38806f1dfd40f467",
+    "docs/AI-Agent-Code-Generation-Part1-Core-Concepts.md": "04d03b5f3ca04800d9b17f06b49f1722ac38d7b54cc9e5efd27fd51d2c1239c7",
+    "docs/AI-Agent-Code-Generation-Part2-Practice.md": "c66a9b20ae521def4301603d4968e3cb155939e738604aa8905ce824a2afffb1",
+    "docs/AI-Agent-Code-Generation-Part3-Advanced.md": "21651f3fc752d175439571b21c13b324c481c7eedf5fbd86101272c0f2e6aafa",
+    "docs/AI-Agent-Code-Generation-README.md": "83f46ec33191cbf6d47ed534897d3cbe5a90ee279c60566e67b7f76e69419b0a",
+    "docs/AI-Agent-Code-Generation-System.md": "3a7dfe951eb6c611d9f5d1ca1b2ce4c4e7980b4f2f5b1b44fdce7ebf1f0efe71",
+    "docs/Rethinking-Core-Issues-of-AI.md": "c9f4d9ccb4eeee140fe237bbc0d72deaf6c6c7a017f566499feb8c9ed99ed04e",
+    "docs/carrer/ai-era-programmer-transformation-roadmap.md": "9e8d8c8677cc57556fef775f4fec60b0e001e6ae3ccb354050672711484bb22b",
+    "docs/claude/ClaudeCodeAI编程完全指南.md": "b4004eb149c3271612c7f192eb29e7d96e35962eaed2c63a6d6d57d352d3cfbc",
+    "docs/claude/ClaudeCode命令速查与实践手册.md": "79c60076b872c055167896cc9242f7bcfeb729574e778934bfdd271726ed2285",
+    "docs/claude/ClaudeCode实战指南.md": "d659201aef1b023ebce78536eca67188bb09d249453baeae8794871cb57f3c92",
+    "docs/claude/claude-code-guide/01-快速入门.md": "307bf8df4e0b8895be052af96c5c97784674c886d7f49d8ea325c16aebf1d56d",
+    "docs/claude/claude-code-guide/02-常用技巧.md": "20b0773f9107654e3d5ff3956fbf4d757eab013fcc2cef0340e5d31483ae6814",
+    "docs/claude/claude-code-guide/03-命令速查.md": "de7170bd8605dda0dae92589f972a597e8c237fd3006c4a6b6ad861d2110e5c9",
+    "docs/claude/claude-code-guide/04-实战例子/01-排序算法.md": "21ce848e7d27b1a739f0e7bf50fd790f8bc31e760ac45a8522d6309606ed0eca",
+    "docs/claude/claude-code-guide/04-实战例子/02-响应式页面.md": "f2df43e2d3c8534c7555ad9abb0ab3c5141497b837a377f148c551b5de834d68",
+    "docs/claude/claude-code-guide/04-实战例子/03-Bug定位修复.md": "cad4e9085c1cc03694a87840d7fb83f46adbfeca338f010ca748b0c628fc17ac",
+    "docs/claude/claude-code-guide/04-实战例子/04-生成文档.md": "5160ba850869e7264897ef0f9d411b65370aa7cfbc591ebec9911e2932ec3068",
+    "docs/claude/claude-code-guide/04-实战例子/05-测试用例.md": "cd5124ab30d7846dd031a8477ffe2deb7568e8de63dfa92411729e9fad4df79d",
+    "docs/claude/claude-code-guide/04-实战例子/README.md": "1d8792d97a50ad7faa6d225a3f678879f06a9cca899ba01ca6d8ecf5a1c853bd",
+    "docs/claude/claude-code-guide/05-工作流方法.md": "7b1f29f47aeafba4479e8af812a38f2a3da1c7aa3f49e62fb4b895af6b002cda",
+    "docs/claude/claude-code-guide/06-项目实战/01-Java登录系统.md": "1a29bbb07769b42613e5c0fad7394d56ed2fd15ca76f15048b8c99eead2503b2",
+    "docs/claude/claude-code-guide/06-项目实战/02-Go登录系统.md": "7312c5d31006a5f93ea21a27c9dc5901a14578f7baa6accca512a42808009b2b",
+    "docs/claude/claude-code-guide/06-项目实战/README.md": "6b99435c5129538354a99e1211f6e92ac0301ea2bf670f100279f4efe20d328a",
+    "docs/claude/claude-code-guide/README.md": "71d644129cf768a4550c1609cd8d938a1e53cf44baa4918a62fa35ea797b5c77",
+    "docs/claude/claude-code-guide/附录-最佳实践.md": "d7f2fdb66954c1d8381546cba9ebf7ff5d25307e007c831cb8142df19e6cc663",
+    "docs/index.html": "22e33331524483d1ca43decd5bcb2a53b1b5b19985f673c625f9d86ad6bf8d77",
+    "docs/skills/Claude-Code-10大Skills推荐.md": "40a9a4dcc857b940d5f29b43fb68f08cb9e0bb40f73ad972d6dc595026792bcd",
+    "domain-driven-design/README.md": "e7fe95b110ae08da3a91c1088125fe83f0d0211c330c859b02d7a055a1dbd1a3",
+    "domain-driven-design/aggregate-root-design/SKILL.md": "9e75cf2d4b37d3f8b4b7070e6198e51518b5ccda90426895e311f8b5b4daec92",
+    "domain-driven-design/aggregate/SKILL.md": "bc5a494e57a54b13de7561ebdc71130199f0c86e99a7991df0b1475e083ae48d",
+    "domain-driven-design/aggregate/forms.md": "278b5c62dfe818596f7bcbca326faaf9044c3d8c1b60b1fcee26ff8a145dd928",
+    "domain-driven-design/aggregate/reference.md": "75ed6427678689f4af59779d3ed3ea0a745b5176b8f5f7b904c84659bf750bd1",
+    "domain-driven-design/application-service/SKILL.md": "1b7f038dbc03cc49fd90fbaa13be6fe24442038e2a11c23df2c7f560193afb08",
+    "domain-driven-design/bounded-context/SKILL.md": "02a9e7328af506e2bbb5ae6f288c0e904199039d66b4dbf8a0be6768ff57c639",
+    "domain-driven-design/clean-architecture/SKILL.md": "b3e7a82c60d0a9935b4beb3181384a1a08269e335230cadfeedbde27eda71380",
+    "domain-driven-design/context-mapping/SKILL.md": "7aaf7c8dac252f960c1d68a84f723bbd8b7679721a1abab8c8a842c2aa1fc9c7",
+    "domain-driven-design/cqrs-pattern/SKILL.md": "f62602addcf72387125632d4fdc0e73fa1497fe2a2f57a1a2b6885596084d1a2",
+    "domain-driven-design/ddd-in-microservices/SKILL.md": "1639c4d9fea21ddc7d92ca24600a25650af41a7e991de4cb2beb79fcfc7eeb07",
+    "domain-driven-design/ddd-vs-mvc/SKILL.md": "10a0c0e193becbd39bdd6ff199f3a82aa81266af7da9b50f9bd0fb1516b3a548",
+    "domain-driven-design/domain-events/SKILL.md": "8ad922f55fec8f7991c4a84518d3b64f7b9b8e55ccfc1ba11d03db31a33ee745",
+    "domain-driven-design/domain-model/SKILL.md": "b33120919eb63a4b4a141c7e93dd59e7c5c5d9256e3e5de68af3a0e2dd0b82c2",
+    "domain-driven-design/domain-modeling/SKILL.md": "2527431a50a080c9720cedfe75d6f17e26b3c370ae1889b9b96ff1bfde92890e",
+    "domain-driven-design/domain-partitioning/SKILL.md": "0e028fdbed992f4c6baf7a39945e26147d7bdf018b7a21761ba1d219e860b20a",
+    "domain-driven-design/domain-service/SKILL.md": "b74a9adcc98df50e31a9fa8b2cf89bf609d2b3c81deddce246af0c0db9ca7259",
+    "domain-driven-design/domain-types/SKILL.md": "6cfd9a652a25b72f51c17483fc4786476c4a556b668c0b08b700f98cd3949448",
+    "domain-driven-design/entity/SKILL.md": "25d5e339ee7738ee7979859a1e8dd981c97d3c9a90b29006c9c6cde9543fef28",
+    "domain-driven-design/event-driven-architecture/SKILL.md": "603843d4acc0ee67f0c44470b24c3d818b568ec1db3804b11c29f77b3484633b",
+    "domain-driven-design/event-sourcing/SKILL.md": "5d97ef1395b5cc22083d7fed4001fc7cdcd5806b5a68026512ed6d92eef331e1",
+    "domain-driven-design/event-storming/SKILL.md": "e14bdde46f27df458313884b36fe934ef58cccfce3087da60a8d47fe5f818236",
+    "domain-driven-design/factory/SKILL.md": "70171fb3f06c1d43c8763096c089e9df9a61ccc31435a7b6d5e862b17a1c03c4",
+    "domain-driven-design/four-color-modeling/SKILL.md": "82b3a6eb31518e6621e4653cdd6aea8a980268e2ff8913ba8b1e79563f00cf81",
+    "domain-driven-design/hexagonal-architecture/SKILL.md": "a185658d83b193ae1330d36a9af3998b796a66e1aa7a9b3d739a1d75475e2285",
+    "domain-driven-design/layered-architecture/SKILL.md": "28f3bc6588327a617cb8003f8179d66c7df7fc7a7d8894f67df6aa6899684d78",
+    "domain-driven-design/rabbitadvisors-case-study/SKILL.md": "7c17200e332f9fd14ab1ff451ea12778573813ea12a134f378c697e6064ce992",
+    "domain-driven-design/read-model-optimization/SKILL.md": "8c2cd5e45086041bbde470f34a464c1a26e6f63e878e1ecbcf8844651cd3fc7c",
+    "domain-driven-design/repository/SKILL.md": "d20935ac4008256659ecee5ebb5fcaf7fd191dee3cf3a4a0ebd3c890fc283560",
+    "domain-driven-design/saga-pattern/SKILL.md": "5284789434832b1a3bae25894bca40fb0ea5184f5109df641459028bda309033",
+    "domain-driven-design/strategic-design/SKILL.md": "8727063b7019766fb7812249c35a500414d28e2a6a178b2b115e28d1f948407b",
+    "domain-driven-design/tactical-design/SKILL.md": "1602d40a040fc2b80aca12dd5ea03a75e4477339a351a7d1cfc5cabc98307d4e",
+    "domain-driven-design/ubiquitous-language/SKILL.md": "43c7867eee8f3a488405c8114873f1c9a9f4b5b0446ada1f409a0f9ad52ddcd3",
+    "domain-driven-design/value-object/SKILL.md": "dc9c426dde8a5c677ae0d62e4f7cb9007ac8a74b02e03524b811024c6354a4c7",
+    "domain-driven-design/value-object/forms.md": "65375d61e48e1bb1115a295d8ea062300a16a7fdaef18a843fc5991bc386f0c9",
+    "domain-driven-design/value-object/reference.md": "c7d94d4643f8b574ec3ffc2496a6c8bd20a6a88f5bd954f2008cc43a5ee4c29f",
+    "frameworks/README.md": "fad7ade61d0634c03ae242a146b7d2364c837dae2880c339c611532f5a071594",
+    "frameworks/django-development/SKILL.md": "a4622bb6c4f7573b724f9a057ced38ea3c358d98b5ae0c616a94cea72de48f28",
+    "frameworks/django-development/forms.md": "a9c8ffcdd60f82f45cfa8a9ebbbf0511b93d81b1a480e8c9014ef9d91b8f21ae",
+    "frameworks/django-development/reference.md": "45f564edfef3d9d03c4528aaa0f8687adb6f4364522dced81a285ed28323e398",
+    "frameworks/express-js/SKILL.md": "0819dd9c2680c599171cc1df7b28a924d3000ea79f35498c60e1400bc8883737",
+    "frameworks/express-js/forms.md": "236c03a611af4bf08bdebe1187946e8f9bbe5d376b2036d18c3162c7f72dc2e6",
+    "frameworks/express-js/reference.md": "b8230fb34d488ff70279fef86152066ffe2711971bc0538597ba5e9d4cefce8d",
+    "frameworks/fastapi-setup/SKILL.md": "d2e057e5022c5d9ecdffa51f74216137463501bb8111d94b836532fc1769e260",
+    "frameworks/fastapi-setup/forms.md": "66e91e57cf36b16e562eb6d98d83a233b54d4096bbc54d5505ab5fd9cfd96c50",
+    "frameworks/fastapi-setup/reference.md": "085ba20b42b24c5755ac7f910e81ecc7d0ce397a5afabc0d9afe2a8807ca09b1",
+    "frameworks/flask-django-analyzer/SKILL.md": "3f2c37258f3251de9245261ae9ed6d203e7fa77bcb0cf8cd8a50b3781cb2fdef",
+    "frameworks/flask-django-analyzer/forms.md": "8bf3548a2dc3ee14af6ef5e9b8a4e86eb526a940b3a0f7c012b8cff5dc51d759",
+    "frameworks/flask-django-analyzer/reference.md": "7a9fcda61f0637e96a558618570ffa42dd102923b153c4b0ff4bb657e69f126b",
+    "frameworks/flask-django-analyzer/scripts/analyze_flask_django_analyzer.py": "de6d0dcde910995034d1cf0d154ff2c55225637cc111ea17ec74c1e179d8d6e3",
+    "frameworks/flask-django-analyzer/scripts/analyze_framework.py": "ba43a37aad15c29532e5fea64418a8136a940416e5460457afdc30a1d20491aa",
+    "frameworks/flask-microframework/SKILL.md": "50292f26f0b9741017d024f8a520240cf9876c320c2c4457c54ac71baaca948f",
+    "frameworks/flask-microframework/forms.md": "f8e149bbfbee6ca44c122dd181f39bf1175d7163b2d510ab07970de8d538cac6",
+    "frameworks/flask-microframework/reference.md": "8531ea7496e8b3e0e77fe06c7d9b7ccca452418f8315c5ae134393a44752777f",
+    "frameworks/flask-microframework/scripts/flask_api_demo.py": "4b26d27ea1d6a765a4d77262208bce6cfe11bb1904c182bc64ec18704bbc8609",
+    "frameworks/nestjs-architecture/SKILL.md": "3bcdaaef4d6fdcb7c3aa8ae49b905f205027b1758c2f675e96afffbe84445113",
+    "frameworks/nestjs-architecture/forms.md": "abe775337c498d4ec091a0760539e6fe1aeee3be9a7a5272856720bb7edf226c",
+    "frameworks/nestjs-architecture/reference.md": "b4ab42c2b61625a5b2ad1ae30d7af70b5dbda7e1236630e530f056b0f28d3a24",
+    "frameworks/spring-analyzer/SKILL.md": "7011e320a52e09761814aa1bf42a65c28332b009796cc0fb64bc5bd1647a853e",
+    "frameworks/spring-analyzer/forms.md": "5326b03cfd54efd17e195c36b7c63bf081fbceccc047590c2c3d2c5784ee6971",
+    "frameworks/spring-analyzer/reference.md": "2d7430f010b314861948a10263c8db136d6a38a9a48e5d0723c9d8651bbcbd98",
+    "frameworks/spring-analyzer/scripts/analyze_spring.py": "5548e16e6a07247c17d98376068aa5e4867a6bd97efe31267184abce6e5c4b67",
+    "frameworks/spring-analyzer/scripts/analyze_spring_analyzer.py": "f1e7791372ba1d77243b9b9cfa2540d9e6b119218125c58a469c1509e6a9811a",
+    "frameworks/spring-boot/SKILL.md": "1da731129498bbecf00a66afc35dc586a068c8e339564c5a01aa7d52288eed32",
+    "frameworks/spring-boot/forms.md": "11ba18ae4c7e05cbb75b74eb5eec23ffd7d4710c09b3a45ccb3b43c7b01cea49",
+    "frameworks/spring-boot/reference.md": "3e68b31fc14877f05b4e68fd51ca1d192bd7bc1fccf2e0d9e3274848e18505b8",
+    "frontend/README.md": "406a98fc9a1eeda7d13b1c00ef93b1c9035c99542bf6756a00141dd6a52fd11e",
+    "frontend/bundle-analyzer/SKILL.md": "3e31000cb9c6b3d34337f71722a6aa90a4ea3e27648a7b4dc8d3d48150f8c5c7",
+    "frontend/bundle-analyzer/forms.md": "90b93f2dd67a8b47f5e9d2a8d1772fa3645e1a2b33c88bfd0b5799c55eb12b58",
+    "frontend/bundle-analyzer/reference.md": "f60b22f85806cea9ff1a4a2307b5fede2a5adf341b0a985786d7c7bc5caa49f3",
+    "frontend/bundle-analyzer/scripts/analyze_bundle.py": "909409d9568c52b71887eb5e36026f6b2fd39384d95d7dd10e5af07b3a99184d",
+    "frontend/bundle-analyzer/scripts/analyze_bundle_analyzer.py": "d9ea6c1771eee13448994626f95ee87ff5cd19910d2f7420c063c79119f75860",
+    "frontend/component-analyzer/SKILL.md": "6b8c3a766ced70765283214c5bfa5e5ef547f11a31f891bcad915854aa8541a7",
+    "frontend/component-analyzer/forms.md": "d9aeaf0daf0485359f0e1b0676ba36bc8d527e3fd79ccb65004ed49d09d052ee",
+    "frontend/component-analyzer/reference.md": "91ccb4a7bcd50800d52299b62f9b633e0446367af066925dee7bfffe7a24aeb8",
+    "frontend/component-analyzer/scripts/analyze_component.py": "66b3e80b896ad98e2f7163ba57193e0a7a67169ea59504bd14730209addea45e",
+    "frontend/component-analyzer/scripts/analyze_component_analyzer.py": "1ba683be9f3f0d069387e7fff812315235f9383b5f6e1fa468f609b928cbf720",
+    "frontend/css-validator/SKILL.md": "e8cfd58ae82e6d861f33d43aff1ab9d91e0b817c6b652e53dad73dc0cd60256c",
+    "frontend/css-validator/forms.md": "e37fbafc08154edc42b73fe7beed1076b784fec221301e6785477ae3eddf010e",
+    "frontend/css-validator/reference.md": "93928dc6e26dad5edfa47a1473457c3c40a3b5a1cf699346382146a7d39d1102",
+    "frontend/css-validator/scripts/analyze_css_validator.py": "7f7f25781f3664887e47500fd02b19350c864b571dcdfc2546f342ed9cb57c89",
+    "frontend/css-validator/scripts/validate_css.py": "0f4fcb9582f0ade33979666d67d0af16308c0d34b52da3325bada2260a912509",
+    "frontend/form-handling/SKILL.md": "13246364ea4ae7b6650195de4a8409e9deba5ac4dcc5dc12029cfa6c2d8008a1",
+    "frontend/form-handling/forms.md": "79d645794a4afb8c7d822632c7952a3b11b6b08281eacefb1b6bb9504d6a40ef",
+    "frontend/form-handling/reference.md": "aedf2862e924c994a2ca7c4f3729a361a9cd3b6cf269a37050a193023f1c45cd",
+    "frontend/performance-optimization/SKILL.md": "6b484d1405c2587047fbfa25db9d903f68644a1f665f02f547f798283b797bbe",
+    "frontend/performance-optimization/forms.md": "b1502984ace53fc341abbc9c836f20012268b827b1501b9cfd61665b5438a1f6",
+    "frontend/performance-optimization/reference.md": "2ef15afe910e07d763f0379e499452ca78b09096456fe93e2fb09e1648185c00",
+    "frontend/react-components/SKILL.md": "35d6dad5c38aa85041eafae2293d82e5468c16c259e385692714447f4b10acdb",
+    "frontend/react-components/forms.md": "11d68503917c22ae6d9bc588fa7b6b65923ed5ff6c1687731e5ff4c4231f7531",
+    "frontend/react-components/reference.md": "32db5f22eeff022b20080fa2c86e02429ba101fd3c9c60a59e5d67d9191fed00",
+    "frontend/react-components/scripts/react_components_demo.py": "b15a16f99159f6acc907910fb9862c47d97af4efb292fe96ffc02a307d1e03a7",
+    "frontend/responsive-design/SKILL.md": "64130acffa559c46280361708ff17c9630be3590fece5d6b09de29e4a043eccd",
+    "frontend/responsive-design/forms.md": "c4b3f836024495e95741afdcf6aa6cab846c47d8fcd0faa4c845b0e567a458c1",
+    "frontend/responsive-design/reference.md": "d459137d26545e78d474ab12389242775c62e9a15d35c5e73e182dda3da99ca7",
+    "frontend/state-management/SKILL.md": "aa1a873969ca562ed44a1ed66b645e495fc4b87731b1f8808c780c5655c67c13",
+    "frontend/state-management/forms.md": "160be8c6507f81f46fcd8d2c7df3290c1f90b37e2983a781a7175cbd1c9f4674",
+    "frontend/state-management/reference.md": "d20428695d4ddfe453c89c1db9e373ffd7169a3f375ffda8e60e78952f15f2d9",
+    "frontend/testing-frontend/SKILL.md": "a8f4a5912eb1d7cec9743edc8563d10580cf1a8ffd04aa070140d39f118c67fe",
+    "frontend/testing-frontend/forms.md": "4842fdd1e9cf4a3b2823e30da364a0c1532f5499e76d1361c6ae3ce19f9fd423",
+    "frontend/testing-frontend/reference.md": "0a6a8ae664adbaa19015e8030e9101a4f537156d8adbbaa54b216a6e07e947f0",
+    "languages/README.md": "9ecec6b072eeea16a703f8fc60cd7973301d22a3cb654ed2c4d57fbafceaa7ea",
+    "languages/c/SKILL.md": "cf2607c5740c99cc2d0cffcde5a9d48816c674ffd9fd22ffa3b3db6e87b84fdd",
+    "languages/c/forms.md": "45299e32f693c4c4cec8ac94a343f27e85f9524f7f8bdcbd22bcb40cf61156d5",
+    "languages/c/reference.md": "e77836112b2c7d8a4fabd9c46b61df2c39c9be2967df6369bd3f5773bc53d842",
+    "languages/c/scripts/analyze_c.py": "6b4b5e0ac4b995c7f9c9c7196b58345e595af5b73acfe8c16c304c062d3cfbd4",
+    "languages/cpp/SKILL.md": "9883c0cd9f47c724c829eb98adc5648631e36339ea4943fbec77cbf8957fa7cb",
+    "languages/cpp/forms.md": "b1810ed9abb459700cf118fbeb6210a248c11f342ae63911eb005011db29a33e",
+    "languages/cpp/reference.md": "b0965d3e02a4cf529ceb3224da6eedc7431b4ca32c507a037db57d12d2407deb",
+    "languages/cpp/scripts/analyze_cpp.py": "2d766e6374a35517ec415166d71846c5a9188a26d0b4ece05e95b522d811acdc",
+    "languages/golang-patterns/SKILL.md": "f9b9bbb1d8cde1f9f5a128c854726a83af0fdb5a6e873fc34c6d53656ef9f987",
+    "languages/golang-patterns/forms.md": "ff02b0fc912ea9bb6d65f5772080ba4b48fc51de53a4e6905444fe01608c788b",
+    "languages/golang-patterns/reference.md": "8711840ee9ecfe5609679ce04d3c07cedb104ab841db564564b9372bc9f6f6c3",
+    "languages/golang-patterns/scripts/analyze_golang.py": "d22365af9ac677a3be95b30018f4162c036fb9e9c13826eb99062c994a00eac6",
+    "languages/java/SKILL.md": "9c7195e440ad1d8c8f96f0d5602679296ec966ba3329311755a072e34676dee1",
+    "languages/java/forms.md": "74b39b3bd1e5fe194f878ce4a9caf9c25cb5fa48cd332d1c699c911dd586b1ca",
+    "languages/java/reference.md": "15243ed72416d8502ffb4a7deb846dd455ff089e25d19eea88242c5493546a26",
+    "languages/java/scripts/analyze_java.py": "74ac94290b9ccea32d56451a4eae2739eb194056b3171084580ae166817cb44d",
+    "languages/javascript-analyzer/SKILL.md": "91c17cfafc098847e2e3596e03896d9d67007a70d2badcf473b2fdf4076cb31b",
+    "languages/javascript-analyzer/forms.md": "479afbaccaade7e5b98aec147ff907c813243133c5da60783c7af59cd7691492",
+    "languages/javascript-analyzer/reference.md": "03d0ecf8f5b6be6ccacb15d6c26ad5ecef28ac17fcff491f62980f556bc3d3dc",
+    "languages/javascript-analyzer/scripts/analyze_javascript.py": "a97396dcdeef4c9d89b0f1544f28b9f5988d07a219a649c58868cdda893c2f8c",
+    "languages/javascript-analyzer/scripts/analyze_javascript_analyzer.py": "9df29d933c0395e0ad903370da719cc191ccdf07c1ce738ab35c090b443b176f",
+    "languages/javascript-es6/SKILL.md": "fe466089d7acdfa2f15de4cc6ab83fdc96bb125f094eef6150f36a810f11b8e2",
+    "languages/javascript-es6/forms.md": "569818798af3c02bddb483902a57095c83f432dd3a8efdd75aed5fb722bc5de2",
+    "languages/javascript-es6/reference.md": "1ecb66db05fb179fc1c8816bdcc8261611d1e6d26adde852db26d81ec0169fee",
+    "languages/javascript-es6/scripts/analyze_javascript_es6.py": "a5fd1091ae7a57cd1dd8c94e4dda2dd7b8f53328557f7764abf2cd3db01a3f29",
+    "languages/kotlin/SKILL.md": "eaddd8ffc92b8698b6ad57b99b92ee222c5d6acbf9ef908dd2cf314d174c9561",
+    "languages/kotlin/forms.md": "ade20e7d6639cb8fbb192503c77a7ef4527a99e1bf8fb4b4d4c56cf16ca5e922",
+    "languages/kotlin/reference.md": "debd9dd710fc270103b99d34b67868683df12f05db7277a11fae565dfd984c37",
+    "languages/kotlin/scripts/analyze_kotlin.py": "fce90380dbef84ed49e2b33e3e8490bae2c6a6b37716ea36b42454b7ff0b0c11",
+    "languages/python-advanced/SKILL.md": "e970dadd811d85ab27a036c5ac7f153f54eaafca4662a615f24f236f833f2bf6",
+    "languages/python-advanced/forms.md": "e0a4b4a80006289f08b72cee33014fef2f1298e7043a467cb18cab31f112d0a7",
+    "languages/python-advanced/reference.md": "d773313b1983bca7a61fceeafa7b995a49d6b0fe040049baabe9dbadc71a695a",
+    "languages/python-advanced/scripts/analyze_python_advanced.py": "42d6dc766e8f9013c7c3a21212b1d076393d4c15e4da28eebe82c66bbeffaf46",
+    "languages/python-analyzer/SKILL.md": "5b2bc3de6340efb83c324ad2121c21ffde0881f7a4dbbd5f3bfbdab7a5151700",
+    "languages/python-analyzer/forms.md": "dee5965ac5a3d5b17924d6063f7b82cfbc8e7f02f9aa72ed6050d3e1e4983683",
+    "languages/python-analyzer/reference.md": "2b39bd2ec1cc7931e12d02e659337ebd0c99238e61a1018e2c081bdbad61ad07",
+    "languages/python-analyzer/scripts/analyze_python.py": "daeb9212e15b8135c702c2636f4773a5c43c57ef44001d0436db7e5d00651042",
+    "languages/python-analyzer/scripts/analyze_python_analyzer.py": "2cd641da02b4c2bfbb90c88ef4d6c8ffa269bfb29412aa2844fe66065f5d6a95",
+    "languages/rust-systems/SKILL.md": "9f0ce3e6bee86dfe476bfcf73705245e79a7b92afc8fb6350ed25d8485afcef1",
+    "languages/rust-systems/forms.md": "03769d86732136c4d41d87712708675e2b13cb677afd814001f682fa9c15f74f",
+    "languages/rust-systems/reference.md": "dad8be359c95514f8a8e8c345f42f0b83fdd010b894a9780092ef2ecfa8610b8",
+    "languages/rust-systems/scripts/analyze_rust.py": "09857833fe15c6027fe76a2cc8f667a707e700af5b72f0587d0c26d31970f7f1",
+    "languages/swift/SKILL.md": "112c357359f0c80930db51bea09e837070dec4d43742c2d4c23a206dee7d5160",
+    "languages/swift/forms.md": "cf881b6f436c61843ca4d9fc6f52beecbd6aa20fda7e43349b07e1f980f498cc",
+    "languages/swift/reference.md": "b3e472a3c585d54b1e1aa67ae6afcf6d544ed6476d98d73da6e5ac7632d6eab8",
+    "languages/typescript/SKILL.md": "5d3e33952a23ae195a0a62bf6d7f491ae539659f1ae5e1d056e2f3b591fb526f",
+    "languages/typescript/forms.md": "57101c7df2137b047bfd61377b3bd530d1a70ae2c1057aea6f2670f1267bedfc",
+    "languages/typescript/reference.md": "3a4975345fe4540a8423e0906a573ba5f41ffa5ed593ac48c7d8c8d64d09ec57",
+    "languages/typescript/scripts/analyze_typescript.py": "7d0a1a8c37d0398b77a81f950795d4f83769e31624665f31ecba80e30e567db6",
+    "machine-learning/model-training/SKILL.md": "2d4c169553a0fc5537f4b108a2e8e5bba8ede01b6888014f7c2ecbc6eb665d91",
+    "machine-learning/model-training/forms.md": "801b889c0e7829352d292bdbd04d6801f16d7d60fe76941cd3aa540fbe821012",
+    "machine-learning/model-training/reference.md": "e6803f9390f3053e94e674357b264522442bd5ea6683ebf93ccbfd25e71859fc",
+    "microservices/README.md": "0e75d58ae328e369f766837b9b2b607b4915c7c6d4278b814eaa61578b35d00c",
+    "microservices/api-contract-validator/SKILL.md": "59611f8542f158d8e2d7f191cc8a652f9b08f58da3923760f590f72e07b9a47b",
+    "microservices/api-contract-validator/forms.md": "198bc5ad68526e1cbf34a4ea04b2d1adcb59c8b272313b066c875ef66ed58161",
+    "microservices/api-contract-validator/reference.md": "da42d7134fcce0e83b0698fdb5390680aed43a0bd2e2269d32197a735b2aa372",
+    "microservices/api-contract-validator/scripts/analyze_api_contract_validator.py": "be3d5e23be6aa5a0e586260dff896226a695320c48a994ac60b53ffd89ffa567",
+    "microservices/api-contract-validator/scripts/validate_api_contract.py": "fd8d2e90d3961a570a55d25016c303b56315c9fa7460efe2f46ab8827bdb51c8",
+    "microservices/api-gateway/SKILL.md": "b8d8fc896aac115c6e55f5c9be972aba37170119b7773b7ff25a8b9b915fa820",
+    "microservices/api-gateway/forms.md": "33a93d6cbf0764080bd7a303adc5225479e0e4830f2c9fd121e42b0a7f17559a",
+    "microservices/api-gateway/reference.md": "c22c1bd18b98c75c51caa7f582c5a1f782be7050e147ea429c9668fec010f043",
+    "microservices/api-gateway/scripts/api_gateway_demo.py": "ee2d57c8f5eb752764e548c6062e4aff9f1fce23028443917f28490e6cdb2269",
+    "microservices/circuit-breaker/SKILL.md": "88a9df8beffd068f9e9a618e61f254ec37cd1a3136cbe5d6c1bda40a86745ccc",
+    "microservices/circuit-breaker/forms.md": "3ba0c752ea15f43d833d71d40e699cf1969e16ce3446977c23b12d6e24ebe75a",
+    "microservices/circuit-breaker/reference.md": "d0e2e357ced5e55324d14e1b76743af64dce7ce03a6cbec5ef0d7708a46ae94d",
+    "microservices/circuit-breaker/scripts/circuit_breaker_demo.py": "00113a15cc4a94f2691c1541281217c1702a30f39cbb36f9e7ab8a73ffedf728",
+    "microservices/distributed-tracing/SKILL.md": "65319c9b4a0ed09d7e4d0be2e756836d2be95f63986e1e11443ba9ddebce23e2",
+    "microservices/distributed-tracing/forms.md": "9210adb38635cb67c3e3edc42752c9f4ef99e3a06e0c219df23ed3f2bb95c636",
+    "microservices/distributed-tracing/reference.md": "c3ba82c23809a28d336f6544db5fc2770a4131188a44c28493dc3215d3823662",
+    "microservices/distributed-tracing/scripts/distributed_tracing_demo.py": "801db406ba2ad78c5fd019faeb0cb12286d5ad9568636e0a7a43e7162acd77dd",
+    "microservices/service-communication/SKILL.md": "6effebad3e181b86df0c10bd8788766b5f9921a302fdcfac4624d2c8e955ff50",
+    "microservices/service-communication/forms.md": "d98ba8838168b9e6095c758e0b4da70634c13e6ed8d1368799001b20f2cba300",
+    "microservices/service-communication/reference.md": "23a67a7702620fe45829c409ba07d473b12883310d1a6a5bfe29573aece47fb3",
+    "microservices/service-communication/scripts/service_communication_demo.py": "3cc3992f822594a7fddb25d228b5e7444fb6e55ea1a9cf1806fd137ac51b4680",
+    "microservices/service-discovery/SKILL.md": "7a2e04050b8b8e3daef0c7321dc1df897f5f5f85d187d572b0a1bb23629727f1",
+    "microservices/service-discovery/forms.md": "c6a22e871a0580002c525f740a01d501001717ae1457d679a13e70518d7cacca",
+    "microservices/service-discovery/reference.md": "b1d73169c45e3ba1fecd27c99884f18c63869e927a79a0e444a1b5b876cb8e4c",
+    "microservices/service-discovery/scripts/service_discovery_demo.py": "99894c79592370ab173e17619eb01041db57b0e81f4b72feff9fae24154534e1",
+    "microservices/service-mesh-analyzer/SKILL.md": "2ae0b7524b9dfa1d3ff9e36ff099513f3b49e5b783bdc5e2689c69c8d26da982",
+    "microservices/service-mesh-analyzer/forms.md": "ecb93e892fe474fc59f8d840b68bc4faa6be6f1fe8a67a0a71158e0929c3fdd0",
+    "microservices/service-mesh-analyzer/reference.md": "9332a5419c2dd33dce8788795bf19540e4ae9d60c1f6a193681c5535f416990c",
+    "microservices/service-mesh-analyzer/scripts/analyze_service_mesh.py": "86e77fdf24055c6270179e3b86e28c08794719d2685ecbd4af2ced688772965b",
+    "microservices/service-mesh-analyzer/scripts/analyze_service_mesh_analyzer.py": "147df7a656843eb2b5e8d7749bd77589b744f6ac990312bc07a8def0fb622865",
+    "programming-paradigm/README.md": "d9fd1d1837e91475b69be9bfe6f799bec9c79ab96db30cd6b5b0e2de977549c1",
+    "programming-paradigm/agent-oriented-programming/SKILL.md": "8fb1600de22ac22de31c7db47c14d4e02ba032bf081aed33df38f7db270067df",
+    "programming-paradigm/aspect-oriented-programming/SKILL.md": "d4c63da961b943e6bf83fefc0e238d75606958b06c19d6fdbf0ab55169e3a206",
+    "programming-paradigm/concurrent-programming/SKILL.md": "b30f4c450ea91fe00864dd2c017df4d2efa99dbe87df920436e78809031ee98d",
+    "programming-paradigm/data-oriented-programming/SKILL.md": "38e200d46653e0f3557e83b16c5ed3067a61a77c4f93b3fd347799c25c8c39d1",
+    "programming-paradigm/dataflow-programming/SKILL.md": "f981643d93644d4d6deaf202bc2ce2adaa95427b9df6d09571a37bda5996a5c6",
+    "programming-paradigm/feature-oriented-programming/SKILL.md": "38812ece0b3f44d810cf1fd66c2522a5180853b6a852620e916a28665fc71ee7",
+    "programming-paradigm/functional-programming/SKILL.md": "1761d5f9990025d73b90446ad16dca1e1c1332aa9a6a5850f28e1ce54ad9ecb7",
+    "programming-paradigm/functional-programming/forms.md": "12d0d38abab721b0405ccc8ea71caf20e532ad902384933a318ce2fd579d5a1e",
+    "programming-paradigm/functional-programming/reference.md": "3e195d9dd3203a2e76c44f5b416fcadfa85439af8e0eba7d9c71ce3ef7a6383b",
+    "programming-paradigm/language-features/SKILL.md": "ae9a7c258aa14e5f434e0f0af26189df72a84b9d87146170a561ccb3797fd9f1",
+    "programming-paradigm/logic-programming/SKILL.md": "57d5423a459910e3df471af0402600fa30a326fbdefd4b43efe5079011dfbd86",
+    "programming-paradigm/object-oriented-programming/SKILL.md": "cb170f2bb80d709f306e1ac6cc864b621e5dc0da0a74a0aee9c7740836919e21",
+    "programming-paradigm/object-oriented-programming/forms.md": "20938f92dc3f05bd36ade6820e3699e7919f4fc64705dc84f84161705f894db9",
+    "programming-paradigm/object-oriented-programming/reference.md": "3aa5bf57af775e664fd595ffb8bf492548b20bc1bf0c678616ec84fddde98dcf",
+    "programming-paradigm/oop-vs-fp/SKILL.md": "0ebf1fb1c165f1a5880abe17c9917163d73bfa4ce3ad8d3d6b8e92e908266092",
+    "programming-paradigm/paradigm-hybrid/SKILL.md": "e226144fb5fc837cf2e87f0787a7f5ef305632ea106591498b0065f97312e705",
+    "programming-paradigm/paradigm-selection/SKILL.md": "dd9e488856847cd62e137da44e0ae14c0510f0b42bbfd88ba166bc7613ddb98e",
+    "programming-paradigm/procedural-programming/SKILL.md": "ca93aa037ac19a07b950854258e23edba913af96d084fc0fe3e23111d7b9d42d",
+    "programming-paradigm/protocol-oriented-programming/SKILL.md": "db9913bbb6af0484d2fbdf0b24b6491639dd5f0e41559100bffc1331d6c20727",
+    "programming-paradigm/reactive-programming/SKILL.md": "a728c9cb9f97b557c953ea538b4a43d494bca9399160ca778d8f44c3453b93da",
+    "project-management/agile-planning/SKILL.md": "11598202c69aaff9590c737e10c5a46fcf0bb7d7f1b8c50264c2470b100b4534",
+    "project-management/agile-planning/forms.md": "b8d7b99b0bc8971aaaafe4ad4921866439ef8360ce7927d45462baf694b73df7",
+    "project-management/agile-planning/reference.md": "7546cd25fa7cbbcdd74cc8b789b55270aad5ab16c79c2bddfab2cefeed1228ca",
+    "security/network-security/SKILL.md": "72d59c3339b45f3babdb70dfa6e1231aa34745a659ab5998e94f39b09208553d",
+    "security/network-security/forms.md": "585a5f136fecc47afb9f68722e71d14b7fad11e0f73b3ea81ec7c6b18ae4ebd5",
+    "security/network-security/reference.md": "c4fbf176e103fe501e756c62b4da7e4de3c8bb2bba992a50b2ad8cec54b5a2e7",
+    "system-design/README.md": "5aba2da31d826993f8190769b255b9e3633eb0fda378a8a4ca24da9d6823dde7",
+    "system-design/algorithm-advisor/PROJECT_GUIDE.md": "1828cb3335e49794abeeadd3bb351cd9697560f87df5868a1606c066dc309135",
+    "system-design/algorithm-advisor/QUICK_REFERENCE.md": "7f7e49cf72b3d1c55ce045a843ca262b7bbc14a1fdbd9d5975c0e3ee16c10f6e",
+    "system-design/algorithm-advisor/SKILL.md": "0e76be3eaf1f54d7300d02fe7e2190d9ce1751cf6e9dc00110603b9d20d4b073",
+    "system-design/algorithm-advisor/deployment-guide.md": "5a48e9288f473d79c068444b1707251fc1013e15b9c11b83af4060d4de5acb27",
+    "system-design/algorithm-advisor/forms.md": "a8781dcf61f9d7a0ce5b84fca37840f283b510ffd0a70b2e936f2fd9cbee75c0",
+    "system-design/algorithm-advisor/hybrid-recommendation-system.md": "45d2ff6f8d133dd9173fcbb59c4f5296506aca8e4d138e10ba966ef98ec995ff",
+    "system-design/algorithm-advisor/monitoring-and-testing.md": "8ed2f312f6317735cf102702b30589bd096c9b525d17a4dd106533bdf2ca21bd",
+    "system-design/algorithm-advisor/reference.md": "462732f7c53701a46117e58c2067a1612982e00822e1e87ab238bc3dd8e981b4",
+    "system-design/algorithm-advisor/scalability-and-optimization.md": "ff6ecc876556a202f2245ba7654b6f4242335723952027b4f9716e6e3df79695",
+    "system-design/algorithm-advisor/scripts/example.sh": "48ffab1f33b4a32cea7bd8234b77372f6f4a5fc5713173b62936392ab6477f1f",
+    "system-design/algorithm-advisor/scripts/hybrid_recommendation.py": "3f6d7edf10019a2a9255baf06a82c1716487579ab311d7b0a9579eb019b23cdb",
+    "system-design/architecture-analyzer/SKILL.md": "ec29d2c3ac67b78695d0c2db96095294883b466456b4207b32a5835ac9223ecf",
+    "system-design/architecture-analyzer/forms.md": "e5c8e36cf1dde10790f5c2df48123a9e8d7107ff570aaf9f77c0b154769bda79",
+    "system-design/architecture-analyzer/reference.md": "6b652304310a71a2958cbc8597c3bc82fb2c00bcab4f288d4ec2280dca865110",
+    "system-design/cache-invalidation/SKILL.md": "950d2cbe5c06e1a9e3a057623f0353f57af37e13b9bd71a75a1770fa39872335",
+    "system-design/cache-invalidation/forms.md": "2042d6451951621ef623332b4ae2248cd5e1c5bf62f23a0848d9a833140fa8e3",
+    "system-design/cache-invalidation/reference.md": "a765b7eae83dfb0bd0915cddca8e6c3a39ca7b6f25c9b2e511675a91030d1891",
+    "system-design/cap-theorem/SKILL.md": "16a88c8af5b4e37a888f07c0a1223d293d40ebb10b181ba8a80e48045867cc8d",
+    "system-design/cap-theorem/forms.md": "e928f1b7c214e2dcc29e2a6f69cb73a546c294ee972f634187807308bf71e6aa",
+    "system-design/cap-theorem/reference.md": "b617bdb6d0cbef5d6349822a00a7847e8f365721ff71c530c1857c73170f531f",
+    "system-design/database-sharding/SKILL.md": "deaffc658f2817b1cbb06ac9b716a9bdb62042f9ae2919a72b2fe2360f0e8e20",
+    "system-design/database-sharding/forms.md": "90a27d320a4665376af03e5b7de30a7fcdf67f12553acb21a8052f12585ff097",
+    "system-design/database-sharding/reference.md": "1e4f5ccf396d67c5a357b6fae47427d220a135078e3426bed0a4ad5ca5c87733",
+    "system-design/distributed-consistency/SKILL.md": "27914979b3ae19cfadf0b8515b53b5b46dbaf37b832e02e5948bf17fb86ceb6a",
+    "system-design/distributed-consistency/forms.md": "1298da47fac1123e58abc4c4563c3a66334ffa1a3af7e97a64b3e2f100628afa",
+    "system-design/distributed-consistency/reference.md": "bf94c480d4fd7c6270f1d8e2551b104cd0bc149ba8d356f3bab85ca808945c1a",
+    "system-design/high-concurrency/SKILL.md": "2653a4a6db8e26f02747d3a6f53593a1ff709f62c1e817d03bef27c997ff9984",
+    "system-design/high-concurrency/forms.md": "1298da47fac1123e58abc4c4563c3a66334ffa1a3af7e97a64b3e2f100628afa",
+    "system-design/high-concurrency/reference.md": "45bc842681528bd2922238b2b9da256d75b4526fc5de925ab0400913ecf120dc",
+    "tools/README.md": "2f4265ae0cb2f97d2e075d5829cf67f652cd39e4325d4a1e5e0e38abede1e2ba",
+    "tools/api-documentation/SKILL.md": "e197b6494e0b2751f5390dc970006ddecd4797919eaea8783898edcd3f624bfe",
+    "tools/api-documentation/forms.md": "e03bdc52cc9c74fd41c1b481fe826acc5c0505c3ae20c0ea63e3a881ff3a7915",
+    "tools/api-documentation/reference.md": "b0d0d96a9918f29b27c7670934aef1034ae3457a33ef2dd5e2183fe34aa38195",
+    "tools/api-tester/SKILL.md": "08e71031d4c7d5a0572b39b2e01f1167d1cb1c3a8de8daac9652093346950341",
+    "tools/api-tester/forms.md": "17c48b124eb73d0c684376188ee06be2cce6985825added049e810ff998e9f49",
+    "tools/api-tester/reference.md": "875a4e8dc669c78674dd9ccc5b7a6de9cf87a9731ba515cfd621baef84e2a12a",
+    "tools/api-tester/scripts/test_api.py": "31966452dd96619df5b05150d3659f209bee65876be249ab2f9caf5216d6f482",
+    "tools/changelog-generator/SKILL.md": "2af3c140dda19e3da79220127197d35179be7d993bd467d4be84bc8342665e93",
+    "tools/changelog-generator/forms.md": "53e9be3f24a754e3c4b9e82429b47f8f12574a9366e5b6128181f1304e6bad2a",
+    "tools/changelog-generator/reference.md": "38dad07c4d962d261ccb327f2b4c009a36310e1d386d081be214d4cefc6d037d",
+    "tools/changelog-generator/scripts/generate_changelog.py": "5717bfa456f0e326d212944c8d982acaebe2cec5c2d34c187e9a662cbcbbd83a",
+    "tools/code-formatter/SKILL.md": "53fd9ce7ed3a2b8d8c806ae2fc688dff9f3c27b40d0b65a2d124846c98549a00",
+    "tools/code-formatter/forms.md": "1ebd9963d50a8f01f7aef50934850d37f657b24f0a84efa9ce886d619a130ba6",
+    "tools/code-formatter/reference.md": "bddb59dcbbc1a6fe1941458233ad8657eb9dc6dd5fc5a5f785f93d4499854889",
+    "tools/code-formatter/scripts/format_code.py": "2b0f54877087f993055ced67be8b7b20d89b0d4e4b5f1a1a8d3f5aeae0d3ae79",
+    "tools/dependency-analyzer/SKILL.md": "a53ebaf7aa6283880b728f6a19a2b593a8c5f908fad5d988d0088e57b8854947",
+    "tools/dependency-analyzer/forms.md": "e3571527a29fcf435a93e102f5198590f35133c1da25b4bd78534ee7be764ced",
+    "tools/dependency-analyzer/reference.md": "f29b0f263ecd4cfb2ae527650b5c49559859f08c98a155f370fb8f93c00d30c7",
+    "tools/dependency-analyzer/scripts/analyze_dependencies.py": "c35675bd75ca9c43c0edc815dada3b21e4265acd8dfd73b1270301203150345f",
+    "tools/docker-compose/SKILL.md": "7debfe2fcebe19de99c9547917d2be237ebb72d93aa5afb3826d238daf5c8f3a",
+    "tools/docker-compose/forms.md": "b880a79256b98652b804dfefb44aeb22a81b4b80c8067e712fb3d4cebf57e524",
+    "tools/docker-compose/reference.md": "a42c2ff311c1b85f727601b687ce5a4623db1fdae96c90f17b5f040c51ca60ea",
+    "tools/dockerfile-analyzer/SKILL.md": "36c93fad17b1b51e722d8d3488a5b10e8856650e88b92b4bf6690ead506cc04a",
+    "tools/dockerfile-analyzer/forms.md": "0d579ef1e2136158bc66c9731628fbc235d5bb16439aef4cf5d522d5ae099a8f",
+    "tools/dockerfile-analyzer/reference.md": "9e09d8b9a4ff36d2f3c6794d337afa001bc6c7d41caaeb780653650800ce97c5",
+    "tools/dockerfile-analyzer/scripts/analyze_dockerfile.py": "6c33469850e5a6f9b1f884d23d688f26a6d295067f6339f64d21bae8b3d750ed",
+    "tools/env-validator/SKILL.md": "419ea4156243926ab12ff12d112e9ea12b699bc916c6707569a593ebc8100b74",
+    "tools/env-validator/forms.md": "412bb8431f1ad1f90e47fd70aa7d4c6361763bc071a81229e68f7c7e354147fd",
+    "tools/env-validator/reference.md": "a64932ce154b40036e6713ac8c80b4006299f806e8a98dc7984d07a27448f524",
+    "tools/env-validator/scripts/validate_env.py": "313b85da72beb1e9963f5d99f77fd04e4c0fa6d6477f4d60e3d72e41460345c1",
+    "tools/file-analyzer/SKILL.md": "49da52d668c5a8ab4dc0cbc5e6e1b4dc5729503c14cd46c0378f0085b7b3050d",
+    "tools/file-analyzer/forms.md": "f2d09c48154ebb5417013436eb887758685a8fddf84dbcf04bc8d0513f41078b",
+    "tools/file-analyzer/reference.md": "7af06bed714a34a4283de3abe65f30583e70245bb36c8a69578e9f0fff412cdf",
+    "tools/file-analyzer/scripts/analyze_files.py": "5161fd47d3c3f54310c84db4cfa7706bb530884356f69cfee0a1bee9711b899b",
+    "tools/git-analysis/SKILL.md": "b5c5f9bdc3eedd90c16667c6f097466a764dc19237a685b7bf39af81f66c01c4",
+    "tools/git-analysis/forms.md": "7dd2589a861e599b15b0576ff470ebb901e1a4a6b73f7d69148e5c2ac76fb76d",
+    "tools/git-analysis/reference.md": "d02be7b6179892d975aa14e673cc39740f8c70518e1696b5e4abbc1e822968a6",
+    "tools/git-analysis/scripts/analyze_repo.py": "8bd82cf0012f4ead3f9c341c7b978497b3271109d207462d56a49bd58676ed10",
+    "tools/git-workflows/SKILL.md": "6570bc91e2f72bf7fb2464599054c0fbff2b6ab5b533da827f4b387581b6bf31",
+    "tools/git-workflows/forms.md": "980c4c81686fa9409cb818a9ca2232f78df53d350293abdc17dbcd016446a3d5",
+    "tools/git-workflows/reference.md": "49ad822964d8e90e50393f36730249b45d650fa8e3f4e13811b5cfa823df4c9c",
+    "tools/git-workflows/scripts/git_workflows_demo.py": "2664497f304766a53598856ccbcb6a2426300743f29153e40a068427016b08d4",
+    "tools/image-optimizer/SKILL.md": "65d26f8a6e49c5cafe5ed649553f7d202dfbda3dd17362b3f629c81b8eeabde2",
+    "tools/image-optimizer/forms.md": "9baf00a61cdb66477ab68528e4afdf3b8d0c57bbabb3878a2949eac806589636",
+    "tools/image-optimizer/reference.md": "3693f79d1b17dc30483751ade4d68d0c90a9db6b6a511fda20da7cd2ad28f5cc",
+    "tools/json-validator/SKILL.md": "626c6181778eed96aa36478ff86307adefcbfc980e155ae2d2583597a8e893b9",
+    "tools/json-validator/forms.md": "4eb03e4520608f328add0a1e5c2e1cc689ec50a2af6eb9634c784641c6877fb6",
+    "tools/json-validator/reference.md": "e15e6476405a4e9a180a752fad99fca7b89e87b7d64f19bd714b194d41fe3b0a",
+    "tools/json-validator/scripts/validate_json.py": "231c56600b300f3d217a487cedff27c3aa18f2e1dbfe3fe5daf59b5bc9b4aad2",
+    "tools/log-analyzer/SKILL.md": "2479b2d1305ddd20aba485666e7edab0c541d045ac657c654b131ff6aaa24062",
+    "tools/log-analyzer/forms.md": "26b2501fc7e9ad852efe0bb0961cd49d26a5a63778db7513ba4da207a604e89b",
+    "tools/log-analyzer/reference.md": "5efc7f1998eb4884ba5b2198ae6b1f760709517ef00e71a031d347cb2d752914",
+    "tools/log-analyzer/scripts/analyze_logs.py": "3633adedc3e7b47ab20c52cbbdffc3077fc1abfd51b492065c55006d9d46d9ef",
+    "tools/markdown-generator/SKILL.md": "1248d85bee1850d604c7f0fa02b8e7455aeebd17c1971a366a850ebed88b6b77",
+    "tools/markdown-generator/forms.md": "4f9b176110874d99a77a7f6ac0ffe128e6c0eff1d6bcc17e7ebd9f0050af01b9",
+    "tools/markdown-generator/reference.md": "883c9ceefcb0d9e8f625a07092525abe085901857255c9d1bce84d764e904080",
+    "tools/markdown-validator/SKILL.md": "2a0e9c3e83b15af87119d46417bd82143735f5f83f6278325170af2bceabdabd",
+    "tools/markdown-validator/forms.md": "7f548e309e3244ac177412c5d76d22dbcb14957b73cad0e57b18f0944ab481a3",
+    "tools/markdown-validator/reference.md": "dfa63e8c6258ff57cee16e86432c1719e63a8a910ec01cf8a71413c834cf8b0f",
+    "tools/markdown-validator/scripts/validate_markdown.py": "e5b2ce0b7091e67e2089bb5ffa3d0625db7645c17ac7a32c0039c03fd9ebfc91",
+    "tools/package-manager/SKILL.md": "9a8dd2e024d009be1616129e6f19b6ad57ed46cd9a942c2d7e72c4afc1dcfcf6",
+    "tools/package-manager/forms.md": "472a4107013a7e76208bc21496353bd29a14a28a7f670376e075d13711350c0f",
+    "tools/package-manager/reference.md": "0a61a87f4a5d4c4e47f6a851ad5c01d052af6b4227516262514e5f271184199b",
+    "tools/password-generator/SKILL.md": "bb2b1d348dac6fbce3fbba75efc9ecd3e0428a31f2a7e0f1b031bfee80ef10f7",
+    "tools/password-generator/forms.md": "f322d7751507c77aae313ddea37580fed41d9ee91eb9e638a5c19fc03f5c653a",
+    "tools/password-generator/reference.md": "6ee0138c3d079a85f6a3fe5084693c7eba97f659db2d426ac6c5e30f70e19395",
+    "tools/performance-monitor/SKILL.md": "ceb981cfc95729808b1c4ed75288894d99101b5b2c5f9e05958fce23cacde03d",
+    "tools/performance-monitor/forms.md": "55aea2b190298ffbbde9262a4fdb985489d12850d2ecd0fe64d56751e311ae5d",
+    "tools/performance-monitor/reference.md": "9c28ea2b2de4ef72a6d7794858807e6c2bff5c4c9534f5d73f2f3c3846b53d96",
+    "tools/port-scanner/SKILL.md": "92397c069f9535377e5e2bb619f4fcefe609c9448fd713e0188ec3268102026c",
+    "tools/port-scanner/forms.md": "b828a87219c560a3db86b34b3baf9439c4cb0606b88d0468b723d998aabf13e6",
+    "tools/port-scanner/reference.md": "0b1cccda211d3253a66bfa631ff4fcb4517a14af2e089a365e279bf04ef0b9e0",
+    "tools/regex-tester/SKILL.md": "37eb5fd887fe70b422cd422e15bbf173c483591689021a4ad4747925ff48d0a3",
+    "tools/regex-tester/forms.md": "ba7e0cc18cf0595514f6bbfabd0fcb549d3aacab31d0f387029b43e1087f5796",
+    "tools/regex-tester/reference.md": "5ec5b1366337f77f4ba5bbbcdb1ad5cf8a106159ae83d5cda608015e61f38947",
+    "tools/regex-tester/scripts/test_regex.py": "defe1404cc39ee450e9c4af38a3fd472462b42073bdd5fd8358755b9a50ccdff",
+    "tools/security-scanner/SKILL.md": "7daacd60cb7c011d8460458fb65423d5be1a5863f7113538fbf366eb99b428c8",
+    "tools/security-scanner/forms.md": "5ccb3520e9f550c17db6ad59aa6aacae4ccee77aaff49231ab7fd4b469557baa",
+    "tools/security-scanner/reference.md": "59141c714509a8b2451c5a4db40ed00c4bcac57ae4c47e1d0ccad3b35a5428a2",
+    "tools/security-scanner/scripts/scan_security.py": "30e0c797d5901d89e98b81571e5d3d7f17957a9d15dc71ab6f60d9a59aafc527",
+    "tools/sql-generator/SKILL.md": "e4cbc276f64a4d092cd3e55e9d4c97c635907728f47d9a0979b2c9edd77407bf",
+    "tools/sql-generator/forms.md": "c8908f62388258fa4f5de099fdfc590556ce191f28317314c5b6a611f7cbbacd",
+    "tools/sql-generator/reference.md": "75ab2ec44396561a1d19424d85bfd654bcb687a95cc46d361e4a2631e68b500b",
+    "tools/sql-generator/scripts/validate_sql.py": "f98aae6a638559fd1f768c4bba3eae669637a146eaa71eac6769d30db68cdb80",
+    "tools/stack-trace-analyzer/SKILL.md": "027ef62828985c5723da8da856090f9d3c985adb219ec6c6f86a18042d25ed9d",
+    "tools/stack-trace-analyzer/forms.md": "91bb667884b8ba48203929cc855d517d0625c77c7eaa2147f5fd567148b2ef99",
+    "tools/stack-trace-analyzer/reference.md": "7ab9202de69e09b0d93d4f0b2ae48b6f9c81db409dc8589ed597919fbc33b3c6",
+    "tools/version-manager/SKILL.md": "e2e6a057c33a1da53b3bf7e0e1dd72525c636324520c7c6ac1de93d1b33d054e",
+    "tools/version-manager/forms.md": "69c7112d85fba83d442480d23ecd1ccafdf1cc136f10104d7ab6ed245fa401df",
+    "tools/version-manager/reference.md": "7eb81e64793a84f83b9dd1abbc704236f9f0ac5bf3fca991226c3a0e989225e6",
+    "tools/version-manager/scripts/validate_version.py": "0f1193af294535b7a360ea9e8ec7b94d8b63d33ff3ff9bc7b898cb5ebb648de7",
+    "tools/yaml-validator/SKILL.md": "dbc3c7d11053141d94f55660d59541ab8cc8aa3edaaec1ccbf9bfc6201c0360a",
+    "tools/yaml-validator/forms.md": "1f5fa5879fa60c4335399f767d2e88b9ab48fbaec88b5336b6c9d83d14b8a451",
+    "tools/yaml-validator/reference.md": "a3b3bf4ea2e51cc90f5b6770e6322a28d83ccecb304da5329b94e8c4ef4bae7e",
+    "tools/yaml-validator/scripts/validate_yaml.py": "ce25d39eca9f8d57f864fbdab12b162548d7af904462408ef24ccef8514f9916"
+  }
+}
