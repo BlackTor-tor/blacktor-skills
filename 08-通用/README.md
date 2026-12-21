@@ -1,10 +1,10 @@
 # 通用 Skills
 
-本目录收录 Skill 发现、浏览器、搜索、通用工程能力、记忆系统和长任务管理工具。
+本目录收录 Skill 发现、浏览器、搜索、聊天记录归档、通用工程能力、记忆系统和长任务管理工具。
 
 ## 通用能力
 
-| 名称 | 类型/平台 | 说明 | 标记 | 链接 |
+| 名称 | 类型/平台 | 说明 | 标记 | 来源或链接 |
 | --- | --- | --- | --- | --- |
 | find-skills | Skill 发现 | 帮助 Agent 查找和安装适合当前任务的 Skills。 | 收藏 | [GitHub](https://github.com/vercel-labs/skills) |
 | agent-skills | 工程 Skills | 用 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/code-simplify`、`/ship` 覆盖开发生命周期。 | 收藏 | [GitHub](https://github.com/addyosmani/agent-skills) |
@@ -12,6 +12,7 @@
 | codex-skills | Codex Skills | 面向 Codex 的通用 Skills 集合。 | 收藏 | [GitHub](https://github.com/am-will/codex-skills) |
 | microwind/ai-skills | 编程知识与工具 Skills | 完整收录 201 个技能，覆盖 19 个分类。附全部技能索引、来源快照与安装脚本。 | 第三方收录 | [本仓库收录](./third-party/microwind-ai-skills/) · [GitHub](https://github.com/microwind/ai-skills) |
 | Claude-to-IM-skill | 消息渠道集成 | 将 Claude/Codex 等 Agent 与飞书、Telegram 等渠道连接。 | 收藏 | [GitHub](https://github.com/op7418/Claude-to-IM-skill) |
+| decryptor | 微信聊天记录归档 | 将微信会话整理为可搜索的 Markdown 文档，并归档图片和文件。 | 收藏 | 第三方本地副本，原作者、许可证和公开链接待确认 |
 | web-access | 浏览器 Skill | 为 Agent 提供浏览器访问能力，安装前需要按本机架构适配。 | 收藏 | [GitHub](https://github.com/eze-is/web-access) |
 | AnySearch | 搜索 Skill | 为 Agent 增加统一搜索能力。 | 收藏 | [安装说明](https://anysearch.com/install/skill-install.md) |
 | migrate-codex-user-data-windows | Codex / Windows | 安全迁移 Codex 持久用户数据到本地 NTFS 卷，保留验证与回滚路径。 | 原创 | [Skill](./codex/migrate-codex-user-data-windows/) |
