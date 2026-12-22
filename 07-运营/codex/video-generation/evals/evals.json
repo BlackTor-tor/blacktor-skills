@@ -1,0 +1,1 @@
+[{"id":1,"prompt":"用默认套餐生成海浪视频","expected_output":"一次异步提交，轮询后无鉴权下载"},{"id":2,"prompt":"用 sora-2 生成竖屏视频","expected_output":"multipart 提交并从 content 下载"},{"id":3,"prompt":"继续上次超时的任务","expected_output":"只执行 GET"},{"id":4,"prompt":"剪辑已有视频","expected_output":"不触发"}]

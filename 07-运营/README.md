@@ -2,6 +2,12 @@
 
 本目录收录营销、增长、内容、自媒体、视频、PPT 和办公交付相关 Skills。
 
+## 原创
+
+| 名称 | IDE/工具 | 标记 | 目录 |
+| --- | --- | --- | --- |
+| video-generation | Codex / Claude Code | 原创 | [codex/video-generation](./codex/video-generation/) |
+
 ## 营销与内容
 
 | 名称 | 说明 | 标记 | 链接 |
