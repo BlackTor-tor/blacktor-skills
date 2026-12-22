@@ -24,6 +24,8 @@ LEGACY_KEYS = {'dashscope': 'DASHSCOPE_API_KEY', 'openai': 'OPENAI_API_KEY', 'ar
 GENERIC_KEY = 'VIDEO_API_KEY'
 PLAN_KEY = 'TOKEN_PLAN_API_KEY'
 ENV_NAME = re.compile(r'[A-Za-z_][A-Za-z0-9_]*')
+SKILL_DIR = Path(__file__).resolve().parent.parent
+ENV_FILE = SKILL_DIR / '.env'
 
 
 class Stop(Exception):
@@ -36,6 +38,60 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 client = build_opener(ProxyHandler({}), NoRedirect())
+
+
+def load_dotenv(path):
+    if not path.exists():
+        return {}
+    try:
+        text = path.read_text(encoding='utf-8-sig')
+    except (OSError, UnicodeDecodeError):
+        raise Stop('Unable to read local .env file')
+    values = {}
+    for lineno, raw in enumerate(text.splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith('#'):
+            continue
+        if re.match(r'^export\s+', line) and '=' in line:
+            line = re.sub(r'^export\s+', '', line, count=1)
+        if '=' not in line:
+            raise Stop(f'Invalid syntax in local .env line {lineno}')
+        key, val = line.split('=', 1)
+        key = key.strip()
+        if not ENV_NAME.fullmatch(key):
+            raise Stop(f'Invalid variable name in local .env line {lineno}')
+        val = val.strip()
+        if val and val[0] in ('"', "'"):
+            quote = val[0]
+            chars = []
+            i = 1
+            closed = False
+            while i < len(val):
+                ch = val[i]
+                if quote == '"' and ch == '\\' and i + 1 < len(val) and val[i + 1] in ('"', '\\'):
+                    chars.append(val[i + 1])
+                    i += 2
+                    continue
+                if ch == quote:
+                    closed = True
+                    rest = val[i + 1:].strip()
+                    if rest and not rest.startswith('#'):
+                        raise Stop(f'Invalid syntax in local .env line {lineno}')
+                    val = ''.join(chars)
+                    break
+                chars.append(ch)
+                i += 1
+            if not closed:
+                raise Stop(f'Invalid quoted value in local .env line {lineno}')
+        elif val.startswith('#'):
+            val = ''
+        else:
+            val = re.split(r'\s+#', val, maxsplit=1)[0].strip()
+        if val:
+            values[key] = val
+        else:
+            values.pop(key, None)
+    return values
 
 
 def route(base, model, protocol):
@@ -65,7 +121,8 @@ def route(base, model, protocol):
     return protocol, env, root + submit, root + poll + '/'
 
 
-def select_key_env(default_env, base, requested=None, saved=None):
+def select_key_env(default_env, base, requested=None, saved=None, env=None):
+    source = os.environ if env is None else env
     key_env = requested if requested is not None else saved
     if key_env is not None:
         if not ENV_NAME.fullmatch(key_env):
@@ -73,7 +130,7 @@ def select_key_env(default_env, base, requested=None, saved=None):
         if key_env == PLAN_KEY and urlsplit(base.rstrip('/')).netloc.lower() != urlsplit(PLAN).netloc.lower():
             raise Stop('TOKEN_PLAN_API_KEY is restricted to the official Token Plan endpoint')
         return key_env
-    if GENERIC_KEY in os.environ:
+    if source.get(GENERIC_KEY):
         return GENERIC_KEY
     return default_env
 
@@ -166,10 +223,10 @@ def run(args=None):
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument('--prompt')
     group.add_argument('--task-id')
-    parser.add_argument('--base-url', default=os.getenv('VIDEO_BASE_URL', PLAN))
-    parser.add_argument('--model-id', default=os.getenv('VIDEO_MODEL_ID', 'wan3.0-video'))
+    parser.add_argument('--base-url', default=None)
+    parser.add_argument('--model-id', default=None)
     parser.add_argument('--key-env', help='Use exactly this environment variable for the bearer key; missing means no fallback')
-    parser.add_argument('--protocol', choices=['auto', *ROUTES], default='auto')
+    parser.add_argument('--protocol', choices=['auto', *ROUTES], default=None)
     parser.add_argument('--resolution', type=str.upper, default='720P')
     parser.add_argument('--ratio', default='16:9')
     parser.add_argument('--duration', type=int)
@@ -179,19 +236,32 @@ def run(args=None):
     parser.add_argument('--interval', type=int, default=5)
     parser.add_argument('--execute', action='store_true', help='Allow network and potentially billable submission')
     a = parser.parse_args(args)
+    local_env = load_dotenv(ENV_FILE)
+    env = {**local_env, **os.environ}
+    a.base_url = a.base_url if a.base_url is not None else (env.get('VIDEO_BASE_URL') or PLAN)
+    a.model_id = a.model_id if a.model_id is not None else (env.get('VIDEO_MODEL_ID') or 'wan3.0-video')
+    a.protocol = a.protocol if a.protocol is not None else (env.get('VIDEO_PROTOCOL') or 'auto')
+    if a.protocol not in ('auto', *ROUTES):
+        raise Stop('Invalid VIDEO_PROTOCOL; use auto, dashscope, openai or ark')
     kind, default_env, submit, poll = route(a.base_url, a.model_id, a.protocol)
     task = a.task_id
     state = Path(str(a.output) + '.task.json')
     saved_env = saved_key_env(state) if task is not None else None
-    key_env = select_key_env(default_env, a.base_url, a.key_env, saved_env)
+    key_env = select_key_env(default_env, a.base_url, a.key_env, saved_env, env=env)
     if min(a.interval, a.timeout) < 1 or not a.model_id.strip() or (task is None and not a.prompt.strip()):
         raise Stop('Invalid timing, prompt or model')
     if task is None:
         data, headers = encode(a, kind)
     if not a.execute:
-        print(json.dumps(dict(preview=True, protocol=kind, credential=key_env, operation='poll' if task is not None else 'submit')))
+        if key_env in os.environ:
+            cred_source = 'env' if os.environ[key_env] else 'missing'
+        elif local_env.get(key_env):
+            cred_source = '.env'
+        else:
+            cred_source = 'missing'
+        print(json.dumps(dict(preview=True, protocol=kind, credential=key_env, credential_source=cred_source, operation='poll' if task is not None else 'submit')))
         return
-    key = os.getenv(key_env)
+    key = env.get(key_env)
     if not key:
         raise Stop('Set ' + key_env)
     if os.path.lexists(a.output) or not a.output.parent.is_dir():

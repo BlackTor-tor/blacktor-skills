@@ -20,6 +20,10 @@ class Offline(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.dest = Path(self.tmp.name) / 'out.mp4'
+        self.env_file = Path(self.tmp.name) / '.env'
+        self.env_file_patch = patch.object(v, 'ENV_FILE', self.env_file)
+        self.env_file_patch.start()
+        self.addCleanup(self.env_file_patch.stop)
         self.log = io.StringIO()
         self.environment = patch.dict(v.os.environ, {'TOKEN_PLAN_API_KEY': 'fake-plan', 'DASHSCOPE_API_KEY': 'fake-dashscope', 'OPENAI_API_KEY': 'fake-open', 'ARK_API_KEY': 'fake-ark'}, clear=True)
         self.environment.start()
@@ -119,6 +123,86 @@ class Offline(unittest.TestCase):
         self.transport.side_effect = [reply({'output':{'task_status':'FAILED','message':'fake-plan'}})]
         self.assertEqual(self.call('--task-id','T'),2)
         self.assertEqual(self.transport.call_count,1)
+
+    def test_dotenv_load_and_preview(self):
+        self.env_file.write_text(
+            '\ufeff# local config\n'
+            'export VIDEO_BASE_URL="https://api.openai.com/v1" # inline comment\n'
+            "VIDEO_MODEL_ID='sora-2'\n"
+            'VIDEO_PROTOCOL=openai\n'
+            'OPENAI_API_KEY="fake-openai-dotenv"\n'
+            'VIDEO_API_KEY=\n',
+            encoding='utf8',
+        )
+        v.os.environ.clear()
+        with redirect_stdout(self.log), redirect_stderr(self.log):
+            code = v.main(['--output', str(self.dest), '--prompt', 'waves'])
+        self.assertEqual(code, 0)
+        self.assertNotIn('fake-', self.log.getvalue())
+        preview = json.loads(self.log.getvalue())
+        self.assertEqual(preview, dict(preview=True, protocol='openai', credential='OPENAI_API_KEY', credential_source='.env', operation='submit'))
+        self.transport.assert_not_called()
+        self.log = io.StringIO()
+        self.transport.side_effect = [reply({'id': 'D'}), reply({'status': 'completed'}), reply(b'video')]
+        self.assertEqual(self.call('--prompt', 'waves'), 0)
+        post = self.requests()[0]
+        self.assertEqual(post.full_url, 'https://api.openai.com/v1/videos')
+        self.assertEqual(post.get_header('Authorization'), 'Bearer fake-openai-dotenv')
+        self.assertIn(b'name="model"\r\n\r\nsora-2', post.data)
+
+    def test_env_overrides_dotenv(self):
+        self.env_file.write_text(
+            'VIDEO_BASE_URL=https://api.openai.com/v1\n'
+            'VIDEO_MODEL_ID=sora-2\n'
+            'OPENAI_API_KEY=fake-openai-dotenv\n',
+            encoding='utf8',
+        )
+        v.os.environ.clear()
+        v.os.environ.update({'VIDEO_MODEL_ID': 'sora-env', 'OPENAI_API_KEY': 'fake-openai-env'})
+        self.transport.side_effect = [reply({'id': 'E1'}), reply({'status': 'completed'}), reply(b'video')]
+        self.assertEqual(self.call('--prompt', 'waves'), 0)
+        post = self.requests()[0]
+        self.assertEqual(post.get_header('Authorization'), 'Bearer fake-openai-env')
+        self.assertIn(b'name="model"\r\n\r\nsora-env', post.data)
+        self.dest = Path(self.tmp.name) / 'cli.mp4'
+        self.transport.reset_mock()
+        self.transport.side_effect = [reply({'id': 'E2'}), reply({'status': 'completed'}), reply(b'video')]
+        self.assertEqual(self.call('--prompt', 'waves', '--model-id', 'sora-cli'), 0)
+        self.assertIn(b'name="model"\r\n\r\nsora-cli', self.requests()[0].data)
+        v.os.environ['OPENAI_API_KEY'] = ''
+        self.log = io.StringIO()
+        with redirect_stdout(self.log), redirect_stderr(self.log):
+            code = v.main(['--output', str(Path(self.tmp.name) / 'shadow.mp4'), '--prompt', 'waves'])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(self.log.getvalue())['credential_source'], 'missing')
+
+    def test_dotenv_empty_generic_does_not_override_dedicated(self):
+        self.env_file.write_text('TOKEN_PLAN_API_KEY=fake-plan-dotenv\nVIDEO_API_KEY=\n', encoding='utf8')
+        v.os.environ.clear()
+        self.transport.side_effect = [reply({'output': {'task_status': 'SUCCEEDED', 'video_url': 'https://cdn.invalid/v'}}), reply(b'video')]
+        self.assertEqual(self.call('--task-id', 'T1'), 0)
+        self.assertEqual(self.requests()[0].get_header('Authorization'), 'Bearer fake-plan-dotenv')
+
+    def test_dotenv_plan_key_still_isolated(self):
+        self.env_file.write_text('TOKEN_PLAN_API_KEY=fake-plan-dotenv\n', encoding='utf8')
+        v.os.environ.clear()
+        self.assertEqual(self.call('--task-id', 'T', '--base-url', 'https://api.openai.com/v1', '--model-id', 'sora-2', '--key-env', 'TOKEN_PLAN_API_KEY'), 2)
+        self.transport.assert_not_called()
+
+    def test_dotenv_invalid_syntax_no_leak(self):
+        self.env_file.write_text('fake-secret-token\n', encoding='utf8')
+        v.os.environ.clear()
+        with redirect_stdout(self.log), redirect_stderr(self.log):
+            code = v.main(['--output', str(self.dest), '--prompt', 'waves'])
+        self.assertEqual(code, 2)
+        self.assertNotIn('fake-secret-token', self.log.getvalue())
+        self.transport.assert_not_called()
+
+    def test_dotenv_invalid_protocol(self):
+        self.env_file.write_text('VIDEO_PROTOCOL=unknown\n', encoding='utf8')
+        v.os.environ.clear()
+        self.assertEqual(self.call('--prompt', 'waves'), 2)
+        self.transport.assert_not_called()
 
 
 if __name__ == '__main__':
