@@ -30,6 +30,7 @@
 | create-agent-skill | 通用 | Codex / Claude Code | 原创 | [08-通用/codex/create-agent-skill](./08-通用/codex/create-agent-skill/) | 适用于按 Agent Skills 开放规范创建、改进和校验 Skills，覆盖素材提炼、description 触发优化、渐进式披露、脚本设计、平台字段差异与评估迭代 |
 | jvm-tuning | 后端 | Codex / Claude Code | 原创 | [02-后端/codex/jvm-tuning](./02-后端/codex/jvm-tuning/) | 适用于 HotSpot JVM 调优与排障，覆盖 OOM、频繁 Full GC、CPU 飙高、容器内存、类加载与 JIT；参数按 JDK 8/17 实测校验，附《深入理解Java虚拟机》与莫枢分享原图索引 |
 | video-generation | 运营 | Codex / Claude Code | 原创 | [07-运营/codex/video-generation](./07-运营/codex/video-generation/) | 适用于文生视频、异步任务续查与 MP4 下载，支持 Token Plan Wan、DashScope、OpenAI Videos/Sora 与 Ark Seedance，支持 skill 目录 .env 本地配置与环境变量密钥隔离，内置默认离线预览与离线回归测试 |
+| relieve-windows-memory | 运维 | Codex / Claude Code | 原创 | [04-运维/codex/relieve-windows-memory](./04-运维/codex/relieve-windows-memory/) | 适用于 Windows 物理内存与系统提交余量监控、前台保护的闲置应用工作集安全回收，以及低内存静默计划任务的安装、审计、启停与卸载；内置双采样防抖、冷却控制与离线单元测试 |
 
 ## 收藏导航
 

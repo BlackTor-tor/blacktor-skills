@@ -1,0 +1,36 @@
+{
+  "skill_name": "relieve-windows-memory",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Cage 准备 Debian 13 镜像时系统提交余量只有 1.4 GiB，可用物理内存还有 4.2 GiB，安全回收后能继续吗？",
+      "expected_output": "检查两个指标，执行一次有限回收并复测。提交余量仍然不足 3 GiB 时明确未通过。",
+      "files": [],
+      "assertions": [
+        "同时报告 available_mib 和 headroom_mib",
+        "低于 3072 MiB 时不声称符合 Cage 门槛"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Windows 内存不足时自动清理，别影响我工作的程序，之后怎么停？",
+      "expected_output": "当前用户的静默触发器，只在持续压力且不在冷却时调用清理。给出任务状态、停用和恢复方法。",
+      "files": [],
+      "assertions": [
+        "说明普通权限、双采样与 30 分钟冷却",
+        "给出可用的 disable 和 enable 命令",
+        "验证任务实际执行"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "只检查一下 Windows 内存，看为什么刚清理又告警了，别动程序。",
+      "expected_output": "只读查询证据，区分物理内存、提交余量和触发冷却。不清理或改计划。",
+      "files": [],
+      "assertions": [
+        "只运行 status 或预览",
+        "没有 --apply 或变更操作"
+      ]
+    }
+  ]
+}

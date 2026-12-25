@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Windows 显示提交余量不足怎么清理",
+    "should_trigger": true
+  },
+  {
+    "query": "Cage 装 Debian 报可用内存还有 4G 但提交不足 3G",
+    "should_trigger": true
+  },
+  {
+    "query": "内存不足时帮我自动回收，不关窗口",
+    "should_trigger": true
+  },
+  {
+    "query": "笔记本 Win11 内存见底了，后台安静点清理",
+    "should_trigger": true
+  },
+  {
+    "query": "检查这台电脑内存自动清理任务上次有用吗",
+    "should_trigger": true
+  },
+  {
+    "query": "Windows 提交量 98%，先查再回收",
+    "should_trigger": true
+  },
+  {
+    "query": "关闭 Windows 自动清理内存任务",
+    "should_trigger": true
+  },
+  {
+    "query": "看看这台 Windows 的可用 RAM 和提交上限",
+    "should_trigger": true
+  },
+  {
+    "query": "电脑卡，安全回收闲置进程工作集",
+    "should_trigger": true
+  },
+  {
+    "query": "Win 本机分页文件已经改了，复测提交额度能否启动虚拟机",
+    "should_trigger": true
+  },
+  {
+    "query": "Linux 服务器内存不足要扩 swap",
+    "should_trigger": false
+  },
+  {
+    "query": "清理浏览器磁盘缓存",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我清除长期记忆",
+    "should_trigger": false
+  },
+  {
+    "query": "Java 堆泄漏怎么分析",
+    "should_trigger": false
+  },
+  {
+    "query": "Cage ISP 代理握手超时",
+    "should_trigger": false
+  },
+  {
+    "query": "手机内存不足删照片",
+    "should_trigger": false
+  },
+  {
+    "query": "清理 E 盘大文件",
+    "should_trigger": false
+  },
+  {
+    "query": "Redis 内存淘汰策略",
+    "should_trigger": false
+  },
+  {
+    "query": "显卡爆显存怎么减 batch",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我优化 Windows 开机自启",
+    "should_trigger": false
+  }
+]

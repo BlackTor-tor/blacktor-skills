@@ -2,6 +2,12 @@
 
 本目录收录 Git、CI/CD、部署、环境维护和工程自动化相关 Skills。
 
+## 原创
+
+| 名称 | IDE/工具 | 标记 | 目录 |
+| --- | --- | --- | --- |
+| relieve-windows-memory | Codex / Claude Code | 原创 | [codex/relieve-windows-memory](./codex/relieve-windows-memory/) |
+
 ## 收藏
 
 | 名称 | 说明 | 标记 | 链接 |
